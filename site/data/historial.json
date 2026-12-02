@@ -38072,5 +38072,5441 @@
     ]
    }
   ]
+ },
+ {
+  "id": "edenor",
+  "detectado": "2026-12-02T11:09:59+00:00",
+  "sha256": "f5e387c02b537856988af4c3ef600ce30a2a088ae44b5f2eaaff46bdf0253c1b",
+  "url": "https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/B47DFEB7A1D1149003258EBF006AA67F?opendocument",
+  "titulo": "Cuadro Tarifario del 12-2026",
+  "vigencia": null,
+  "tablas": [
+   {
+    "titulo": "R1 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 0-150",
+      "unidad": "$/mes",
+      "valores": [
+       1911.82
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 0-150",
+      "unidad": "$/kWh",
+      "valores": [
+       168.768
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R2 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 151-400",
+      "unidad": "$/mes",
+      "valores": [
+       4077.62
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 151-400",
+      "unidad": "$/kWh",
+      "valores": [
+       169.465
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R3 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 401-500",
+      "unidad": "$/mes",
+      "valores": [
+       13390.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 401-500",
+      "unidad": "$/kWh",
+      "valores": [
+       182.353
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R4 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 501-600",
+      "unidad": "$/mes",
+      "valores": [
+       21420.99
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 501-600",
+      "unidad": "$/kWh",
+      "valores": [
+       186.547
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R5 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 601-700",
+      "unidad": "$/mes",
+      "valores": [
+       45149.38
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 601-700",
+      "unidad": "$/kWh",
+      "valores": [
+       186.862
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R6 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo +700",
+      "unidad": "$/mes",
+      "valores": [
+       70422.26
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable +700",
+      "unidad": "$/kWh",
+      "valores": [
+       203.681
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R1 — Tarifa 1 - R con subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 0-150",
+      "unidad": "$/mes",
+      "valores": [
+       1911.82
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 0-150",
+      "unidad": "$/kWh",
+      "valores": [
+       70.908
+      ],
+      "columnas": null
+     }
+    ],
+    "consumo_base": [
+     300,
+     300,
+     150,
+     150,
+     300,
+     300,
+     300,
+     300,
+     150,
+     150,
+     150,
+     300
+    ]
+   },
+   {
+    "titulo": "R2 — Tarifa 1 - R con subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 151-400",
+      "unidad": "$/mes",
+      "valores": [
+       4077.62
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       71.604
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable excedente a consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       169.465
+      ],
+      "columnas": null
+     }
+    ],
+    "consumo_base": [
+     300,
+     300,
+     150,
+     150,
+     300,
+     300,
+     300,
+     300,
+     150,
+     150,
+     150,
+     300
+    ]
+   },
+   {
+    "titulo": "R3 — Tarifa 1 - R con subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 401-500",
+      "unidad": "$/mes",
+      "valores": [
+       13390.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       84.493
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable excedente a consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       182.353
+      ],
+      "columnas": null
+     }
+    ],
+    "consumo_base": [
+     300,
+     300,
+     150,
+     150,
+     300,
+     300,
+     300,
+     300,
+     150,
+     150,
+     150,
+     300
+    ]
+   },
+   {
+    "titulo": "R4",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 501-600",
+      "unidad": "$/mes",
+      "valores": [
+       21420.99
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       88.687
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable excedente a consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       186.547
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R5",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 601-700",
+      "unidad": "$/mes",
+      "valores": [
+       45149.38
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       89.001
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable excedente a consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       186.862
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R6",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo +700",
+      "unidad": "$/mes",
+      "valores": [
+       70422.26
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       105.82
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable excedente a consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       203.681
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "G1 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 0-800",
+      "unidad": "$/mes",
+      "valores": [
+       21018.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 0-800",
+      "unidad": "$/kWh",
+      "valores": [
+       296.826
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "G2 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 801-2000",
+      "unidad": "$/mes",
+      "valores": [
+       21018.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 801-2000",
+      "unidad": "$/kWh",
+      "valores": [
+       324.498
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "G3 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo + 2000",
+      "unidad": "$/mes",
+      "valores": [
+       21018.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable + 2000",
+      "unidad": "$/kWh",
+      "valores": [
+       327.511
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 1 -AP — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       274.591
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 2 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       51558.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       24161.43
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       13288.69
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable",
+      "unidad": "$/kW",
+      "valores": [
+       153.653
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - BT < 300 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       21534.42
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       13949.08
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       157.77
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       152.803
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       151.856
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - MT < 300 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       10182.83
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       15315.39
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       149.937
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       145.217
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       144.317
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - AT < 300 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       2673.05
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       12426.92
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       143.783
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       139.257
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       138.393
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - BT > 300 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       21534.42
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       13949.08
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       180.832
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       175.013
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       173.902
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - MT > 300",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       10182.83
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       15315.39
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       171.854
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       166.324
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       165.268
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - AT > 300",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       2673.05
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       12426.92
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       164.801
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       159.497
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       158.485
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 2 — TARIFAS SERVICIO DE PEAJE",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       51558.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/MW-mes",
+      "valores": [
+       24161430.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/MW-mes",
+      "valores": [
+       1662539.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable",
+      "unidad": "$/MWh",
+      "valores": [
+       17436.0
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - BT < 300 — TARIFAS SERVICIO DE PEAJE",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/MW-mes",
+      "valores": [
+       21534421.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/MW-mes",
+      "valores": [
+       1745160.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       17902.98
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       17339.39
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       17231.87
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - MT < 300 — TARIFAS SERVICIO DE PEAJE",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/MW-mes",
+      "valores": [
+       10182829.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/MW-mes",
+      "valores": [
+       1121330.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       10070.42
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       9753.41
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       9692.93
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - AT < 300 — TARIFAS SERVICIO DE PEAJE",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/MW-mes",
+      "valores": [
+       2673049.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/MW-mes",
+      "valores": [
+       361949.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       3916.28
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       3792.99
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       3769.47
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - BT > 300 — TARIFAS SERVICIO DE PEAJE",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/MW-mes",
+      "valores": [
+       21534421.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/MW-mes",
+      "valores": [
+       1745160.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       20519.94
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       19859.58
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       19733.5
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - MT > 300",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/MW-mes",
+      "valores": [
+       10182829.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/MW-mes",
+      "valores": [
+       1121330.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       11542.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       11171.02
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       11100.1
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - AT > 300",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/MW-mes",
+      "valores": [
+       2673049.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/MW-mes",
+      "valores": [
+       361949.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       4488.74
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       4344.28
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       4316.7
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Tarifa 1 - R1",
+      "unidad": "$",
+      "valores": [
+       5546.89
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Tarifa 1 - G y AP",
+      "unidad": "$",
+      "valores": [
+       33549.16
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Tarifa 2 y Tarifa 3",
+      "unidad": "$",
+      "valores": [
+       88721.17
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Comunes",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "A�reas monof�sicas",
+      "unidad": "$",
+      "valores": [
+       67545.37
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Subterr�neas",
+      "unidad": "$",
+      "valores": [
+       209802.97
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "A�reas trif�sicas",
+      "unidad": "$",
+      "valores": [
+       127819.87
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Subterr�neas Trif�sicas",
+      "unidad": "$",
+      "valores": [
+       320750.78
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Especiales",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "A�reas monof�sicas",
+      "unidad": "$",
+      "valores": [
+       177267.37
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Subterr�neas",
+      "unidad": "$",
+      "valores": [
+       570340.32
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "A�reas trif�sicas",
+      "unidad": "$",
+      "valores": [
+       312326.03
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Subterr�neas Trif�sicas",
+      "unidad": "$",
+      "valores": [
+       589638.87
+      ],
+      "columnas": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "edesur",
+  "detectado": "2026-12-02T11:09:59+00:00",
+  "sha256": "f5e387c02b537856988af4c3ef600ce30a2a088ae44b5f2eaaff46bdf0253c1b",
+  "url": "https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/B47DFEB7A1D1149003258EBF006AA67F?opendocument",
+  "titulo": "Cuadro Tarifario del 12-2026",
+  "vigencia": null,
+  "tablas": [
+   {
+    "titulo": "R1 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 0-150",
+      "unidad": "$/mes",
+      "valores": [
+       1865.4
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 0-150",
+      "unidad": "$/kWh",
+      "valores": [
+       167.804
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R2 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 151-400",
+      "unidad": "$/mes",
+      "valores": [
+       3915.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 151-400",
+      "unidad": "$/kWh",
+      "valores": [
+       168.411
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R3 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 401-500",
+      "unidad": "$/mes",
+      "valores": [
+       12816.73
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 401-500",
+      "unidad": "$/kWh",
+      "valores": [
+       181.292
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R4 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 501-600",
+      "unidad": "$/mes",
+      "valores": [
+       20900.79
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 501-600",
+      "unidad": "$/kWh",
+      "valores": [
+       185.646
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R5 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 601-700",
+      "unidad": "$/mes",
+      "valores": [
+       45191.17
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 601-700",
+      "unidad": "$/kWh",
+      "valores": [
+       198.851
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R6 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo +700",
+      "unidad": "$/mes",
+      "valores": [
+       68574.74
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable +700",
+      "unidad": "$/kWh",
+      "valores": [
+       216.769
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R1 — Tarifa 1 - R con subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 0-150",
+      "unidad": "$/mes",
+      "valores": [
+       1865.4
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 0-150",
+      "unidad": "$/kWh",
+      "valores": [
+       70.131
+      ],
+      "columnas": null
+     }
+    ],
+    "consumo_base": [
+     300,
+     300,
+     150,
+     150,
+     300,
+     300,
+     300,
+     300,
+     150,
+     150,
+     150,
+     300
+    ]
+   },
+   {
+    "titulo": "R2 — Tarifa 1 - R con subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 151-400",
+      "unidad": "$/mes",
+      "valores": [
+       3915.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       70.738
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable excedente a consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       168.411
+      ],
+      "columnas": null
+     }
+    ],
+    "consumo_base": [
+     300,
+     300,
+     150,
+     150,
+     300,
+     300,
+     300,
+     300,
+     150,
+     150,
+     150,
+     300
+    ]
+   },
+   {
+    "titulo": "R3 — Tarifa 1 - R con subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 401-500",
+      "unidad": "$/mes",
+      "valores": [
+       12816.73
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       83.619
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable excedente a consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       181.292
+      ],
+      "columnas": null
+     }
+    ],
+    "consumo_base": [
+     300,
+     300,
+     150,
+     150,
+     300,
+     300,
+     300,
+     300,
+     150,
+     150,
+     150,
+     300
+    ]
+   },
+   {
+    "titulo": "R4",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 501-600",
+      "unidad": "$/mes",
+      "valores": [
+       20900.79
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       87.973
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable excedente a consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       185.646
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R5",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 601-700",
+      "unidad": "$/mes",
+      "valores": [
+       45191.17
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       101.178
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable excedente a consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       198.851
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R6",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo +700",
+      "unidad": "$/mes",
+      "valores": [
+       68574.74
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       119.096
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable excedente a consumo base",
+      "unidad": "$/kWh",
+      "valores": [
+       216.769
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "G1 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 0-800",
+      "unidad": "$/mes",
+      "valores": [
+       20658.54
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 0-800",
+      "unidad": "$/kWh",
+      "valores": [
+       277.317
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "G2 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 801-2000",
+      "unidad": "$/mes",
+      "valores": [
+       20658.54
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 801-2000",
+      "unidad": "$/kWh",
+      "valores": [
+       303.082
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "G3 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo + 2000",
+      "unidad": "$/mes",
+      "valores": [
+       20658.54
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable + 2000",
+      "unidad": "$/kWh",
+      "valores": [
+       310.443
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 1 -AP — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       249.904
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 2 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       54865.98
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       19885.01
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       12635.21
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable",
+      "unidad": "$/kW",
+      "valores": [
+       154.812
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - BT < 300 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       217287.36
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       15014.71
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       11967.78
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       158.984
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       154.017
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       153.07
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - MT < 300 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       217287.36
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       6487.94
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       13570.83
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       151.091
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       146.371
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       145.47
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - AT < 300 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       217287.36
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       1704.32
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       12380.37
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       144.889
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       140.363
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       139.5
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - BT > 300 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       217287.36
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       15014.71
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       11967.78
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       182.046
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       176.226
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       175.115
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - MT > 300",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       217287.36
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       6487.94
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       13570.83
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       173.008
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       167.477
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       166.422
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - AT > 300",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       217287.36
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       1704.32
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       12380.37
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       165.907
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       160.603
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       159.591
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 2 — TARIFAS SERVICIO DE PEAJE",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       54865.98
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/MW-mes",
+      "valores": [
+       19885014.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/MW-mes",
+      "valores": [
+       1580783.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable",
+      "unidad": "$/MWh",
+      "valores": [
+       17567.0
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - BT < 300 — TARIFAS SERVICIO DE PEAJE",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       217287.36
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/MW-mes",
+      "valores": [
+       15014712.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/MW-mes",
+      "valores": [
+       1497281.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       18040.7
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       17477.12
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       17369.6
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - MT < 300 — TARIFAS SERVICIO DE PEAJE",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       217287.36
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/MW-mes",
+      "valores": [
+       6487938.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/MW-mes",
+      "valores": [
+       993601.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       10147.9
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       9830.88
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       9770.4
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - AT < 300 — TARIFAS SERVICIO DE PEAJE",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       217287.36
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/MW-mes",
+      "valores": [
+       1704320.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/MW-mes",
+      "valores": [
+       360593.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       3946.4
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       3823.12
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       3799.6
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - BT > 300 — TARIFAS SERVICIO DE PEAJE",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       217287.36
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/MW-mes",
+      "valores": [
+       15014712.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/MW-mes",
+      "valores": [
+       1497281.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       20657.66
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       19997.31
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       19871.23
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - MT > 300",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       217287.36
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/MW-mes",
+      "valores": [
+       6487938.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/MW-mes",
+      "valores": [
+       993601.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       11619.94
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       11248.49
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       11177.57
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - AT > 300",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       217287.36
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/MW-mes",
+      "valores": [
+       1704320.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/MW-mes",
+      "valores": [
+       360593.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       4518.86
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       4374.41
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       4346.83
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Tarifa 1 - R1",
+      "unidad": "$",
+      "valores": [
+       5469.83
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Tarifa 1 - G y AP",
+      "unidad": "$",
+      "valores": [
+       33083.01
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Tarifa 2 y Tarifa 3",
+      "unidad": "$",
+      "valores": [
+       87488.33
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Comunes",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "A�reas monof�sicas",
+      "unidad": "$",
+      "valores": [
+       66606.73
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Subterr�neas",
+      "unidad": "$",
+      "valores": [
+       206887.59
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "A�reas trif�sicas",
+      "unidad": "$",
+      "valores": [
+       126043.68
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Subterr�neas Trif�sicas",
+      "unidad": "$",
+      "valores": [
+       316293.71
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Especiales",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "A�reas monof�sicas",
+      "unidad": "$",
+      "valores": [
+       174804.12
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Subterr�neas",
+      "unidad": "$",
+      "valores": [
+       562414.93
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "A�reas trif�sicas",
+      "unidad": "$",
+      "valores": [
+       307986.02
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Subterr�neas Trif�sicas",
+      "unidad": "$",
+      "valores": [
+       581445.35
+      ],
+      "columnas": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "epec",
+  "detectado": "2026-12-02T11:09:59+00:00",
+  "sha256": "c4fc3a7c8a41c75a4be9304e1550b599ba794d4da616155483fcedfacd3dc73f",
+  "url": "https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-01122026-aplicacion-011226.pdf",
+  "titulo": "Cuadro tarifario EPEC (publicado 01/12/2026, aplicación 01/12/2026)",
+  "vigencia": "CUADRO TARIFARIO EPEC - DICIEMBRE 2026",
+  "tablas": [
+   {
+    "titulo": "Tarifa Nº 1 - Residencial",
+    "filas": [
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 120 kWh por mes, se aplicará",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       1927.2312
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 120 kWh por mes, se aplicará",
+      "concepto": "Por cada kWh consumido",
+      "unidad": "$/kWh",
+      "valores": [
+       116.11928
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       2676.3537
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "Los primeros 120 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       143.73925
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "Los siguientes 30 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       189.74859
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "Los siguientes 50 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       189.74859
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "Los siguientes 100 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       189.74859
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "El excedente de 300 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       287.05559
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       3889.1725
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "Los primeros 120 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       171.86256
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "Los siguientes 30 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       219.65194
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "Los siguientes 50 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       219.65194
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "Los siguientes 100 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       219.65194
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "El excedente de 300 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       316.95894
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       3889.1725
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "Los primeros 120 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       194.36867
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "Los siguientes 30 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       248.47479
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "Los siguientes 50 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       248.47479
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "Los siguientes 100 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       248.47479
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "El excedente de 300 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       345.78179
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 120 kWh por mes, se aplicará",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       1927.2312
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 120 kWh por mes, se aplicará",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       116.82362
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 120 kWh por mes, se aplicará",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       79.10211
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 120 kWh por mes, se aplicará",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       115.89922
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       2676.3537
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       190.45293
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       92.9121
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       189.52854
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       190.45293
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       115.91677
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       189.52854
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       190.45293
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       115.91677
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       189.52854
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       190.45293
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       115.91677
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       189.52854
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       289.87295
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       212.03485
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       286.17537
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       289.87295
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       285.47037
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       286.17537
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       3889.1725
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       220.35628
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       106.97376
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       219.43188
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       220.35628
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       130.86845
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       219.43188
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       220.35628
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       130.86845
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       219.43188
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       220.35628
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       130.86845
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       219.43188
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       319.7763
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       226.98653
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       316.07871
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       319.7763
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       315.37371
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       316.07871
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       3889.1725
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       249.17913
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       118.22681
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       248.25473
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       249.17913
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       145.27987
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       248.25473
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       249.17913
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       145.27987
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       248.25473
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       249.17913
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       145.27987
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       248.25473
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       348.59915
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       241.39795
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       344.90156
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       348.59915
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       344.19656
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       344.90156
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Para los servicios comprendidos en el acápite k) se aplicará",
+      "concepto": "Por 200 kWh al mes",
+      "unidad": "$/kWh",
+      "valores": [
+       25151.0864
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 120 kWh por mes, se aplicará",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       2173.5805
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 120 kWh por mes, se aplicará",
+      "concepto": "Por cada kWh consumido",
+      "unidad": "$/kWh",
+      "valores": [
+       222.78843
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       3018.4599
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "Los primeros 120 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       253.93894
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "El excedente de 120 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       305.82945
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       4386.3079
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "Los primeros 120 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       285.65713
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "El excedente de 120 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       339.55521
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       4386.3079
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "Los primeros 120 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       311.04009
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "El excedente de 120 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       372.06235
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 120 kWh por mes, se aplicará",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       2173.5805
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 120 kWh por mes, se aplicará",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       225.60579
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 120 kWh por mes, se aplicará",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       179.90127
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 120 kWh por mes, se aplicará",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       221.90821
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       3018.4599
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       308.64681
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       195.47653
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       304.94923
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       308.64681
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       221.42178
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       304.94923
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       308.64681
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       304.24423
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 120 kWh por mes y menores o iguales a 500 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       304.94923
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       4386.3079
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       342.37257
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       211.33562
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       338.67498
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       342.37257
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       238.28466
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       338.67498
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       342.37257
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       337.96998
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la totalidad del",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       338.67498
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       4386.3079
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       374.87971
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       224.0271
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       371.18213
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       374.87971
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       254.53823
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       371.18213
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Pico",
+      "unidad": null,
+      "valores": [
+       374.87971
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Valle",
+      "unidad": null,
+      "valores": [
+       370.47713
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de aplicación",
+      "concepto": "En Horario de Horas Restantes",
+      "unidad": null,
+      "valores": [
+       371.18213
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Para los servicios comprendidos en el acápite i) ELECTRODEPENDIENTES, se aplicará",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       0.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Para los servicios comprendidos en el acápite i) ELECTRODEPENDIENTES, se aplicará",
+      "concepto": "Por cada kWh consumido",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Sin Subsidio Energetico Focalizado — Para los servicios comprendidos en el acápite k) se aplicará",
+      "concepto": "Por 200 kWh al mes",
+      "unidad": "$/kWh",
+      "valores": [
+       46731.2667
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Para todo nivel de consumo",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       963.6156
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 500 kWh por mes, en la totalidad del consumo será de",
+      "concepto": "Los primeros 150 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       79.49842
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 500 kWh por mes, en la totalidad del consumo será de",
+      "concepto": "Los siguientes 50 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       189.74859
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 500 kWh por mes, en la totalidad del consumo será de",
+      "concepto": "Los siguientes 100 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       189.74859
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 500 kWh por mes, en la totalidad del consumo será de",
+      "concepto": "El excedente de 300 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       287.05559
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la",
+      "concepto": "Los primeros 150 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       79.49842
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la",
+      "concepto": "Los siguientes 50 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       219.65194
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la",
+      "concepto": "Los siguientes 100 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       219.65194
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la",
+      "concepto": "El excedente de 300 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       316.95894
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de",
+      "concepto": "Los primeros 150 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       79.49842
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de",
+      "concepto": "Los siguientes 50 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       248.47479
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de",
+      "concepto": "Los siguientes 100 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       248.47479
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 700 kWh por mes, en la totalidad del consumo será de",
+      "concepto": "El excedente de 300 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       345.78179
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Para todo nivel de consumo",
+      "concepto": "Cargo Fijo Mensual (CFM)",
+      "unidad": "$/mes",
+      "valores": [
+       0.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 500 kWh por mes, en la totalidad del consumo será de",
+      "concepto": "Los primeros 150 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       42.87756
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 500 kWh por mes, en la totalidad del consumo será de",
+      "concepto": "Los siguientes 50 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       189.74859
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 500 kWh por mes, en la totalidad del consumo será de",
+      "concepto": "Los siguientes 100 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       189.74859
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean menores o iguales a 500 kWh por mes, en la totalidad del consumo será de",
+      "concepto": "El excedente de 300 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       287.05559
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la",
+      "concepto": "Los primeros 150 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       42.87756
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la",
+      "concepto": "Los siguientes 50 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       219.65194
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residenciales Con Subsidio Energetico Focalizado — Suministros cuyos consumos sean mayores a 500 kWh por mes y menores o iguales a 700 kWh por mes, en la",
+      "concepto": "Los siguientes 100 kWh por mes",
+      "unidad": "$/kWh",
+      "valores": [
+       219.65194
+      ],
+      "columnas": null
+     }
+    ],
+    "energia_minima": 20
+   }
+  ]
+ },
+ {
+  "id": "edese",
+  "detectado": "2026-12-02T11:09:59+00:00",
+  "sha256": "5a242a434f3433ce045d00e2907a59751e85124b57d366a62947b0555c27e6de",
+  "url": "http://enrese.com.ar/cuadrostarifarios/2026102Expte0531122026CTEperiodoNoviembre2026.pdf",
+  "titulo": "Descargar PDF â",
+  "vigencia": null,
+  "tablas": [
+   {
+    "titulo": "Página 6 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       4526.25
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       219465.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       18332.55
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       32631.94
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       173474.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       43998.12
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "S/KWh",
+      "valores": [
+       173524.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       67830.44
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       173574.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       71130.29
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "S/KWh",
+      "valores": [
+       173604.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       93496.01
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       173834.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       119161.58
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "S/KWh",
+      "valores": [
+       174204.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       156743.3
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       174454.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       9808.78
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       420333.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       150571.78
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       514923.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       241269.0
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 7 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "Santiago del Estero",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       526697.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Por capacidad de suministro contratada",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       266359.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/bim - mes",
+      "unidad": null,
+      "valores": [
+       35665.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/KWh - mes",
+      "unidad": null,
+      "valores": [
+       21141.83
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/bim - mes",
+      "unidad": null,
+      "valores": [
+       16040.92
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/KWh - mes",
+      "unidad": null,
+      "valores": [
+       6861.98
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Baja Tensión",
+      "concepto": "- Periodo en horas Resto",
+      "unidad": "$/KWh",
+      "valores": [
+       162.396
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Baja Tensión",
+      "concepto": "- Periodo en horas Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       161.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Baja Tensión",
+      "concepto": "- Periodo en horas Pico",
+      "unidad": "S/KWh",
+      "valores": [
+       167.307
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Resto",
+      "unidad": "$/KWh",
+      "valores": [
+       154.334
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       153.444
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       159.001
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/bim - mes",
+      "unidad": null,
+      "valores": [
+       35665.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/KWh - mes",
+      "unidad": null,
+      "valores": [
+       21141.83
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/bim - mes",
+      "unidad": null,
+      "valores": [
+       16040.92
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/KWh - mes",
+      "unidad": null,
+      "valores": [
+       6861.98
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Baja Tensión",
+      "concepto": "- Periodo en horas Resto",
+      "unidad": "$/KWh",
+      "valores": [
+       177.946
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Baja Tensión",
+      "concepto": "- Periodo en horas Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       176.895
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Baja Tensión",
+      "concepto": "- Periodo en horas Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       183.457
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Resto",
+      "unidad": "$/KWh",
+      "valores": [
+       169.112
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       168.113
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       174.349
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/bim - mes",
+      "unidad": null,
+      "valores": [
+       31750.13
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Por capacidad de suministro contratada",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "S/KWh",
+      "valores": [
+       266359.0
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 8 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "$/bim - mes",
+      "unidad": null,
+      "valores": [
+       35665.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/KWh - mes",
+      "unidad": null,
+      "valores": [
+       21141.83
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/bim - mes",
+      "unidad": null,
+      "valores": [
+       16040.92
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/KWh - mes",
+      "unidad": null,
+      "valores": [
+       6861.98
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Baja Tensión",
+      "concepto": "- Periodo en horas Resto",
+      "unidad": "$/KWh",
+      "valores": [
+       18.428
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Baja Tensión",
+      "concepto": "- Periodo en horas Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       18.322
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Baja Tensión",
+      "concepto": "- Periodo en horas Pico",
+      "unidad": "S$/KWh",
+      "valores": [
+       18.985
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Resto",
+      "unidad": "$/KWh",
+      "valores": [
+       10.366
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       10.306
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       10.679
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/bim - mes",
+      "unidad": null,
+      "valores": [
+       21141.83
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/bim - mes",
+      "unidad": null,
+      "valores": [
+       6861.98
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Resto",
+      "unidad": "$/KWh",
+      "valores": [
+       11.358
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       11.291
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       11710.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Por cada servicio interrumpido por falta de pago",
+      "concepto": "Tarifa N*1 - Uso residencial",
+      "unidad": "$/Serv",
+      "valores": [
+       6799.64
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 9 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       4526.25
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       111.002
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       18332.55
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "S/KWh",
+      "valores": [
+       78.201
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       32631.94
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       78.231
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       43998.12
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       78.281
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       67830.44
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       78.331
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       71130.29
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       78.361
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       93496.01
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       78.591
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       78.961
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       156743.3
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       79.211
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 10 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       4526.25
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       0.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       18332.55
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       0.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       32631.94
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       0.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       43998.12
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       0.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       67830.44
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       0.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       71130.29
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       0.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       93496.01
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       0.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       119161.58
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       0.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       156743.3
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CUADRO TARIFARIO a aplicar por EDESE S.A.",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       0.0
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 11 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "Consumo bimestral inferior o igual a 300 KWh",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       4526.25
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Consumo bimestral inferior o igual a 300 KWh",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       111.002
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Consumo bimestral mayor_a 300 KWh e inferior igual a 650 Kwh",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       18332.55
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Consumo bimestral mayor_a 300 KWh e inferior igual a 650 Kwh",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       78.201
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Consumo bimestral mayor a 650 KWh e inferior igual a 800 Kwh",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       32631.94
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Consumo bimestral mayor a 650 KWh e inferior igual a 800 Kwh",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       78.231
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Consumo bimestral mayor_a 800 KWh e inferior igual a 900 Kwh",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       43998.12
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Consumo bimestral mayor_a 800 KWh e inferior igual a 900 Kwh",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       78.281
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Consumo bimestral mayor_a 900 KWh e inferior igual a 1000 Kwh",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       67830.44
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Consumo bimestral mayor_a 900 KWh e inferior igual a 1000 Kwh",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       78.331
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Consumo bimestral mayor _a 1000 KWh e inferior igual a 1200 Kwh",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       71130.29
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Consumo bimestral mayor _a 1000 KWh e inferior igual a 1200 Kwh",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "S/KWh",
+      "valores": [
+       78.361
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Consumo bimestral mayor_a 1200 KWh e inferior igual a 1400 Kwh",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       93496.01
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Consumo bimestral mayor_a 1200 KWh e inferior igual a 1400 Kwh",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       78.591
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Consumo bimestral mayor _a 1400 KWh e inferior igual a 2800 Kwh",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       78.961
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Consumo bimestral mayor a 2800 Kwh",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       156743.3
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Consumo bimestral mayor a 2800 Kwh",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       79.211
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1-G1 · Consumo bimestral inferior o igual a 1600 Kwh",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       9808.78
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1-G1 · Consumo bimestral inferior o igual a 1600 Kwh",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       284.605
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1-G1 · Consumo bimestral mayor a 1600 Kwh e inferior o igual a 4000 Kwh",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       150571.78
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1-G1 · Consumo bimestral mayor a 1600 Kwh e inferior o igual a 4000 Kwh",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       204.419
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1-G1 · Consumo bimestral mayor _a 4000 Kwh",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/bim",
+      "valores": [
+       514923.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1-G1 · Consumo bimestral mayor _a 4000 Kwh",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "S$/KWh",
+      "valores": [
+       117.707
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 12 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "$/bim - mes",
+      "unidad": null,
+      "valores": [
+       31750.13
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Por Capacidad de Suministro Contratada",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "S$/KWh",
+      "valores": [
+       155.135
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/bim - mes",
+      "unidad": null,
+      "valores": [
+       35665.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/KWh - mes",
+      "unidad": null,
+      "valores": [
+       21141.83
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/bim - mes",
+      "unidad": null,
+      "valores": [
+       16040.92
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/KWh - mes",
+      "unidad": null,
+      "valores": [
+       6861.98
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Baja Tensión",
+      "concepto": "- Periodo en horas Resto",
+      "unidad": "$/KWh",
+      "valores": [
+       51.569
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Baja Tensión",
+      "concepto": "- Periodo en horas Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       51.388
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Baja Tensión",
+      "concepto": "- Periodo en horas Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       52.513
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Resto",
+      "unidad": "$/KWh",
+      "valores": [
+       49.009
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       48.837
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       49.906
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/bim - mes",
+      "unidad": null,
+      "valores": [
+       35665.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/KWh - mes",
+      "unidad": null,
+      "valores": [
+       21141.83
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/bim - mes",
+      "unidad": null,
+      "valores": [
+       16040.92
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/KWh - mes",
+      "unidad": null,
+      "valores": [
+       6861.98
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Baja Tensión",
+      "concepto": "- Periodo en horas Resto",
+      "unidad": "$/KWh",
+      "valores": [
+       51.311
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Baja Tensión",
+      "concepto": "- Periodo en horas Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       51.132
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Baja Tensión",
+      "concepto": "- Periodo en horas Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       52.248
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Resto",
+      "unidad": "$/KWh",
+      "valores": [
+       48.764
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       48.594
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "- En Media Tensión",
+      "concepto": "- Periodo en horas Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       49.654
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "$/bim - mes",
+      "unidad": null,
+      "valores": [
+       31750.13
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Por Capacidad de Suministro Contratada",
+      "concepto": "Cargo Variable por Energía",
+      "unidad": "$/KWh",
+      "valores": [
+       155.135
+      ],
+      "columnas": null
+     }
+    ]
+   }
+  ]
  }
 ]

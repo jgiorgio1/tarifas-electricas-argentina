@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T11:14:33+00:00",
+ "generado": "2026-12-02T11:09:59+00:00",
  "distribuidoras": [
   {
    "id": "edenor",
@@ -9,13 +9,13 @@
    "nota": "",
    "estado": "ok",
    "documento": {
-    "url": "https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/0083D74210C6DE0303258EAD004257AD?opendocument",
-    "titulo": "Cuadro Tarifario del 11-2026",
+    "url": "https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/B47DFEB7A1D1149003258EBF006AA67F?opendocument",
+    "titulo": "Cuadro Tarifario del 12-2026",
     "pagina": "https://www.enre.gov.ar/web/TARIFASD.nsf/todoscuadros?OpenView&collapseview",
     "origen": "ENRE / ENReGE",
     "tipo": "html",
-    "sha256": "c6ad83fcee4c196e0146e4da8dcd406ca6bb657090b92e3517fd8c3bae7dfb24",
-    "bytes": 39453,
+    "sha256": "f5e387c02b537856988af4c3ef600ce30a2a088ae44b5f2eaaff46bdf0253c1b",
+    "bytes": 39461,
     "via": "búsqueda automática"
    },
    "vigencia": null,
@@ -28,7 +28,7 @@
        "concepto": "Cargo Fijo 0-150",
        "unidad": "$/mes",
        "valores": [
-        1870.51
+        1911.82
        ],
        "columnas": null
       },
@@ -37,7 +37,7 @@
        "concepto": "Cargo Variable 0-150",
        "unidad": "$/kWh",
        "valores": [
-        163.597
+        168.768
        ],
        "columnas": null
       }
@@ -51,7 +51,7 @@
        "concepto": "Cargo Fijo 151-400",
        "unidad": "$/mes",
        "valores": [
-        3989.51
+        4077.62
        ],
        "columnas": null
       },
@@ -60,7 +60,7 @@
        "concepto": "Cargo Variable 151-400",
        "unidad": "$/kWh",
        "valores": [
-        164.279
+        169.465
        ],
        "columnas": null
       }
@@ -74,7 +74,7 @@
        "concepto": "Cargo Fijo 401-500",
        "unidad": "$/mes",
        "valores": [
-        13100.68
+        13390.0
        ],
        "columnas": null
       },
@@ -83,7 +83,7 @@
        "concepto": "Cargo Variable 401-500",
        "unidad": "$/kWh",
        "valores": [
-        176.889
+        182.353
        ],
        "columnas": null
       }
@@ -97,7 +97,7 @@
        "concepto": "Cargo Fijo 501-600",
        "unidad": "$/mes",
        "valores": [
-        20958.14
+        21420.99
        ],
        "columnas": null
       },
@@ -106,7 +106,7 @@
        "concepto": "Cargo Variable 501-600",
        "unidad": "$/kWh",
        "valores": [
-        180.992
+        186.547
        ],
        "columnas": null
       }
@@ -120,7 +120,7 @@
        "concepto": "Cargo Fijo 601-700",
        "unidad": "$/mes",
        "valores": [
-        44173.81
+        45149.38
        ],
        "columnas": null
       },
@@ -129,7 +129,7 @@
        "concepto": "Cargo Variable 601-700",
        "unidad": "$/kWh",
        "valores": [
-        181.3
+        186.862
        ],
        "columnas": null
       }
@@ -143,7 +143,7 @@
        "concepto": "Cargo Fijo +700",
        "unidad": "$/mes",
        "valores": [
-        68900.6
+        70422.26
        ],
        "columnas": null
       },
@@ -152,7 +152,7 @@
        "concepto": "Cargo Variable +700",
        "unidad": "$/kWh",
        "valores": [
-        197.755
+        203.681
        ],
        "columnas": null
       }
@@ -166,7 +166,7 @@
        "concepto": "Cargo Fijo 0-150",
        "unidad": "$/mes",
        "valores": [
-        1870.51
+        1911.82
        ],
        "columnas": null
       },
@@ -175,7 +175,7 @@
        "concepto": "Cargo Variable 0-150",
        "unidad": "$/kWh",
        "valores": [
-        65.073
+        70.908
        ],
        "columnas": null
       }
@@ -203,7 +203,7 @@
        "concepto": "Cargo Fijo 151-400",
        "unidad": "$/mes",
        "valores": [
-        3989.51
+        4077.62
        ],
        "columnas": null
       },
@@ -212,7 +212,7 @@
        "concepto": "Cargo Variable consumo base",
        "unidad": "$/kWh",
        "valores": [
-        65.754
+        71.604
        ],
        "columnas": null
       },
@@ -221,7 +221,7 @@
        "concepto": "Cargo Variable excedente a consumo base",
        "unidad": "$/kWh",
        "valores": [
-        164.279
+        169.465
        ],
        "columnas": null
       }
@@ -249,7 +249,7 @@
        "concepto": "Cargo Fijo 401-500",
        "unidad": "$/mes",
        "valores": [
-        13100.68
+        13390.0
        ],
        "columnas": null
       },
@@ -258,7 +258,7 @@
        "concepto": "Cargo Variable consumo base",
        "unidad": "$/kWh",
        "valores": [
-        78.365
+        84.493
        ],
        "columnas": null
       },
@@ -267,7 +267,7 @@
        "concepto": "Cargo Variable excedente a consumo base",
        "unidad": "$/kWh",
        "valores": [
-        176.889
+        182.353
        ],
        "columnas": null
       }
@@ -295,7 +295,7 @@
        "concepto": "Cargo Fijo 501-600",
        "unidad": "$/mes",
        "valores": [
-        20958.14
+        21420.99
        ],
        "columnas": null
       },
@@ -304,7 +304,7 @@
        "concepto": "Cargo Variable consumo base",
        "unidad": "$/kWh",
        "valores": [
-        82.468
+        88.687
        ],
        "columnas": null
       },
@@ -313,7 +313,7 @@
        "concepto": "Cargo Variable excedente a consumo base",
        "unidad": "$/kWh",
        "valores": [
-        180.992
+        186.547
        ],
        "columnas": null
       }
@@ -327,7 +327,7 @@
        "concepto": "Cargo Fijo 601-700",
        "unidad": "$/mes",
        "valores": [
-        44173.81
+        45149.38
        ],
        "columnas": null
       },
@@ -336,7 +336,7 @@
        "concepto": "Cargo Variable consumo base",
        "unidad": "$/kWh",
        "valores": [
-        82.776
+        89.001
        ],
        "columnas": null
       },
@@ -345,7 +345,7 @@
        "concepto": "Cargo Variable excedente a consumo base",
        "unidad": "$/kWh",
        "valores": [
-        181.3
+        186.862
        ],
        "columnas": null
       }
@@ -359,7 +359,7 @@
        "concepto": "Cargo Fijo +700",
        "unidad": "$/mes",
        "valores": [
-        68900.6
+        70422.26
        ],
        "columnas": null
       },
@@ -368,7 +368,7 @@
        "concepto": "Cargo Variable consumo base",
        "unidad": "$/kWh",
        "valores": [
-        99.231
+        105.82
        ],
        "columnas": null
       },
@@ -377,7 +377,7 @@
        "concepto": "Cargo Variable excedente a consumo base",
        "unidad": "$/kWh",
        "valores": [
-        197.755
+        203.681
        ],
        "columnas": null
       }
@@ -391,7 +391,7 @@
        "concepto": "Cargo Fijo 0-800",
        "unidad": "$/mes",
        "valores": [
-        20563.94
+        21018.09
        ],
        "columnas": null
       },
@@ -400,7 +400,7 @@
        "concepto": "Cargo Variable 0-800",
        "unidad": "$/kWh",
        "valores": [
-        286.739
+        296.826
        ],
        "columnas": null
       }
@@ -414,7 +414,7 @@
        "concepto": "Cargo Fijo 801-2000",
        "unidad": "$/mes",
        "valores": [
-        20563.94
+        21018.09
        ],
        "columnas": null
       },
@@ -423,7 +423,7 @@
        "concepto": "Cargo Variable 801-2000",
        "unidad": "$/kWh",
        "valores": [
-        313.813
+        324.498
        ],
        "columnas": null
       }
@@ -437,7 +437,7 @@
        "concepto": "Cargo Fijo + 2000",
        "unidad": "$/mes",
        "valores": [
-        20563.94
+        21018.09
        ],
        "columnas": null
       },
@@ -446,7 +446,7 @@
        "concepto": "Cargo Variable + 2000",
        "unidad": "$/kWh",
        "valores": [
-        316.761
+        327.511
        ],
        "columnas": null
       }
@@ -460,7 +460,7 @@
        "concepto": "Cargo Variable",
        "unidad": "$/kWh",
        "valores": [
-        264.091
+        274.591
        ],
        "columnas": null
       }
@@ -474,7 +474,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        50443.95
+        51558.0
        ],
        "columnas": null
       },
@@ -483,7 +483,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/kW-mes",
        "valores": [
-        23639.36
+        24161.43
        ],
        "columnas": null
       },
@@ -492,7 +492,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/kW-mes",
        "valores": [
-        12111.72
+        13288.69
        ],
        "columnas": null
       },
@@ -501,7 +501,7 @@
        "concepto": "Cargo Variable",
        "unidad": "$/kW",
        "valores": [
-        148.772
+        153.653
        ],
        "columnas": null
       }
@@ -515,7 +515,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        199844.0
+        204257.51
        ],
        "columnas": null
       },
@@ -524,7 +524,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/kW-mes",
        "valores": [
-        21069.11
+        21534.42
        ],
        "columnas": null
       },
@@ -533,7 +533,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/kW-mes",
        "valores": [
-        12713.63
+        13949.08
        ],
        "columnas": null
       },
@@ -542,7 +542,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/kWh",
        "valores": [
-        152.843
+        157.77
        ],
        "columnas": null
       },
@@ -551,7 +551,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/kWh",
        "valores": [
-        147.933
+        152.803
        ],
        "columnas": null
       },
@@ -560,7 +560,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/kWh",
        "valores": [
-        146.996
+        151.856
        ],
        "columnas": null
       }
@@ -574,7 +574,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        199844.0
+        204257.51
        ],
        "columnas": null
       },
@@ -583,7 +583,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/kW-mes",
        "valores": [
-        9962.8
+        10182.83
        ],
        "columnas": null
       },
@@ -592,7 +592,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/kW-mes",
        "valores": [
-        13958.92
+        15315.39
        ],
        "columnas": null
       },
@@ -601,7 +601,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/kWh",
        "valores": [
-        145.255
+        149.937
        ],
        "columnas": null
       },
@@ -610,7 +610,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/kWh",
        "valores": [
-        140.589
+        145.217
        ],
        "columnas": null
       },
@@ -619,7 +619,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/kWh",
        "valores": [
-        139.699
+        144.317
        ],
        "columnas": null
       }
@@ -633,7 +633,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        199844.0
+        204257.51
        ],
        "columnas": null
       },
@@ -642,7 +642,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/kW-mes",
        "valores": [
-        2615.29
+        2673.05
        ],
        "columnas": null
       },
@@ -651,7 +651,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/kW-mes",
        "valores": [
-        11326.28
+        12426.92
        ],
        "columnas": null
       },
@@ -660,7 +660,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/kWh",
        "valores": [
-        139.293
+        143.783
        ],
        "columnas": null
       },
@@ -669,7 +669,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/kWh",
        "valores": [
-        134.818
+        139.257
        ],
        "columnas": null
       },
@@ -678,7 +678,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/kWh",
        "valores": [
-        133.965
+        138.393
        ],
        "columnas": null
       }
@@ -692,7 +692,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        199844.0
+        204257.51
        ],
        "columnas": null
       },
@@ -701,7 +701,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/kW-mes",
        "valores": [
-        21069.11
+        21534.42
        ],
        "columnas": null
       },
@@ -710,7 +710,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/kW-mes",
        "valores": [
-        12713.63
+        13949.08
        ],
        "columnas": null
       },
@@ -719,7 +719,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/kWh",
        "valores": [
-        169.075
+        180.832
        ],
        "columnas": null
       },
@@ -728,7 +728,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/kWh",
        "valores": [
-        163.565
+        175.013
        ],
        "columnas": null
       },
@@ -737,7 +737,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/kWh",
        "valores": [
-        162.513
+        173.902
        ],
        "columnas": null
       }
@@ -751,7 +751,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        199844.0
+        204257.51
        ],
        "columnas": null
       },
@@ -760,7 +760,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/kW-mes",
        "valores": [
-        9962.8
+        10182.83
        ],
        "columnas": null
       },
@@ -769,7 +769,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/kW-mes",
        "valores": [
-        13958.92
+        15315.39
        ],
        "columnas": null
       },
@@ -778,7 +778,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/kWh",
        "valores": [
-        160.681
+        171.854
        ],
        "columnas": null
       },
@@ -787,7 +787,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/kWh",
        "valores": [
-        155.444
+        166.324
        ],
        "columnas": null
       },
@@ -796,7 +796,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/kWh",
        "valores": [
-        154.445
+        165.268
        ],
        "columnas": null
       }
@@ -810,7 +810,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        199844.0
+        204257.51
        ],
        "columnas": null
       },
@@ -819,7 +819,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/kW-mes",
        "valores": [
-        2615.29
+        2673.05
        ],
        "columnas": null
       },
@@ -828,7 +828,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/kW-mes",
        "valores": [
-        11326.28
+        12426.92
        ],
        "columnas": null
       },
@@ -837,7 +837,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/kWh",
        "valores": [
-        154.086
+        164.801
        ],
        "columnas": null
       },
@@ -846,7 +846,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/kWh",
        "valores": [
-        149.064
+        159.497
        ],
        "columnas": null
       },
@@ -855,7 +855,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/kWh",
        "valores": [
-        148.106
+        158.485
        ],
        "columnas": null
       }
@@ -869,7 +869,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        50443.95
+        51558.0
        ],
        "columnas": null
       },
@@ -878,7 +878,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/MW-mes",
        "valores": [
-        23639359.0
+        24161430.0
        ],
        "columnas": null
       },
@@ -887,7 +887,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/MW-mes",
        "valores": [
-        1515290.0
+        1662539.0
        ],
        "columnas": null
       },
@@ -896,7 +896,7 @@
        "concepto": "Cargo Variable",
        "unidad": "$/MWh",
        "valores": [
-        16882.0
+        17436.0
        ],
        "columnas": null
       }
@@ -910,7 +910,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        199844.0
+        204257.51
        ],
        "columnas": null
       },
@@ -919,7 +919,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/MW-mes",
        "valores": [
-        21069114.0
+        21534421.0
        ],
        "columnas": null
       },
@@ -928,7 +928,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/MW-mes",
        "valores": [
-        1590594.0
+        1745160.0
        ],
        "columnas": null
       },
@@ -937,7 +937,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/MWh",
        "valores": [
-        17343.87
+        17902.98
        ],
        "columnas": null
       },
@@ -946,7 +946,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/MWh",
        "valores": [
-        16786.69
+        17339.39
        ],
        "columnas": null
       },
@@ -955,7 +955,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/MWh",
        "valores": [
-        16680.45
+        17231.87
        ],
        "columnas": null
       }
@@ -969,7 +969,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        199844.0
+        204257.51
        ],
        "columnas": null
       },
@@ -978,7 +978,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/MW-mes",
        "valores": [
-        9962803.0
+        10182829.0
        ],
        "columnas": null
       },
@@ -987,7 +987,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/MW-mes",
        "valores": [
-        1022016.0
+        1121330.0
        ],
        "columnas": null
       },
@@ -996,7 +996,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/MWh",
        "valores": [
-        9755.93
+        10070.42
        ],
        "columnas": null
       },
@@ -1005,7 +1005,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/MWh",
        "valores": [
-        9442.51
+        9753.41
        ],
        "columnas": null
       },
@@ -1014,7 +1014,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/MWh",
        "valores": [
-        9382.75
+        9692.93
        ],
        "columnas": null
       }
@@ -1028,7 +1028,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        199844.0
+        204257.51
        ],
        "columnas": null
       },
@@ -1037,7 +1037,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/MW-mes",
        "valores": [
-        2615291.0
+        2673049.0
        ],
        "columnas": null
       },
@@ -1046,7 +1046,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/MW-mes",
        "valores": [
-        329892.0
+        361949.0
        ],
        "columnas": null
       },
@@ -1055,7 +1055,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/MWh",
        "valores": [
-        3793.97
+        3916.28
        ],
        "columnas": null
       },
@@ -1064,7 +1064,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/MWh",
        "valores": [
-        3672.09
+        3792.99
        ],
        "columnas": null
       },
@@ -1073,7 +1073,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/MWh",
        "valores": [
-        3648.85
+        3769.47
        ],
        "columnas": null
       }
@@ -1087,7 +1087,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        199844.0
+        204257.51
        ],
        "columnas": null
       },
@@ -1096,7 +1096,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/MW-mes",
        "valores": [
-        21069114.0
+        21534421.0
        ],
        "columnas": null
       },
@@ -1105,7 +1105,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/MW-mes",
        "valores": [
-        1590594.0
+        1745160.0
        ],
        "columnas": null
       },
@@ -1114,7 +1114,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/MWh",
        "valores": [
-        19185.79
+        20519.94
        ],
        "columnas": null
       },
@@ -1123,7 +1123,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/MWh",
        "valores": [
-        18560.51
+        19859.58
        ],
        "columnas": null
       },
@@ -1132,7 +1132,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/MWh",
        "valores": [
-        18441.22
+        19733.5
        ],
        "columnas": null
       }
@@ -1146,7 +1146,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        199844.0
+        204257.51
        ],
        "columnas": null
       },
@@ -1155,7 +1155,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/MW-mes",
        "valores": [
-        9962803.0
+        10182829.0
        ],
        "columnas": null
       },
@@ -1164,7 +1164,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/MW-mes",
        "valores": [
-        1022016.0
+        1121330.0
        ],
        "columnas": null
       },
@@ -1173,7 +1173,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/MWh",
        "valores": [
-        10792.01
+        11542.46
        ],
        "columnas": null
       },
@@ -1182,7 +1182,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/MWh",
        "valores": [
-        10440.29
+        11171.02
        ],
        "columnas": null
       },
@@ -1191,7 +1191,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/MWh",
        "valores": [
-        10373.18
+        11100.1
        ],
        "columnas": null
       }
@@ -1205,7 +1205,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        199844.0
+        204257.51
        ],
        "columnas": null
       },
@@ -1214,7 +1214,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/MW-mes",
        "valores": [
-        2615291.0
+        2673049.0
        ],
        "columnas": null
       },
@@ -1223,7 +1223,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/MW-mes",
        "valores": [
-        329892.0
+        361949.0
        ],
        "columnas": null
       },
@@ -1232,7 +1232,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/MWh",
        "valores": [
-        4196.89
+        4488.74
        ],
        "columnas": null
       },
@@ -1241,7 +1241,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/MWh",
        "valores": [
-        4060.11
+        4344.28
        ],
        "columnas": null
       },
@@ -1250,7 +1250,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/MWh",
        "valores": [
-        4034.02
+        4316.7
        ],
        "columnas": null
       }
@@ -1264,7 +1264,7 @@
        "concepto": "Tarifa 1 - R1",
        "unidad": "$",
        "valores": [
-        5427.12
+        5546.89
        ],
        "columnas": null
       },
@@ -1273,7 +1273,7 @@
        "concepto": "Tarifa 1 - G y AP",
        "unidad": "$",
        "valores": [
-        32824.74
+        33549.16
        ],
        "columnas": null
       },
@@ -1282,7 +1282,7 @@
        "concepto": "Tarifa 2 y Tarifa 3",
        "unidad": "$",
        "valores": [
-        86805.44
+        88721.17
        ],
        "columnas": null
       }
@@ -1296,7 +1296,7 @@
        "concepto": "A�reas monof�sicas",
        "unidad": "$",
        "valores": [
-        66086.88
+        67545.37
        ],
        "columnas": null
       },
@@ -1305,7 +1305,7 @@
        "concepto": "Subterr�neas",
        "unidad": "$",
        "valores": [
-        205272.75
+        209802.97
        ],
        "columnas": null
       },
@@ -1314,7 +1314,7 @@
        "concepto": "A�reas trif�sicas",
        "unidad": "$",
        "valores": [
-        125059.89
+        127819.87
        ],
        "columnas": null
       },
@@ -1323,7 +1323,7 @@
        "concepto": "Subterr�neas Trif�sicas",
        "unidad": "$",
        "valores": [
-        313824.9
+        320750.78
        ],
        "columnas": null
       }
@@ -1337,7 +1337,7 @@
        "concepto": "A�reas monof�sicas",
        "unidad": "$",
        "valores": [
-        173439.68
+        177267.37
        ],
        "columnas": null
       },
@@ -1346,7 +1346,7 @@
        "concepto": "Subterr�neas",
        "unidad": "$",
        "valores": [
-        558025.12
+        570340.32
        ],
        "columnas": null
       },
@@ -1355,7 +1355,7 @@
        "concepto": "A�reas trif�sicas",
        "unidad": "$",
        "valores": [
-        305582.06
+        312326.03
        ],
        "columnas": null
       },
@@ -1364,7 +1364,7 @@
        "concepto": "Subterr�neas Trif�sicas",
        "unidad": "$",
        "valores": [
-        576906.96
+        589638.87
        ],
        "columnas": null
       }
@@ -1372,11 +1372,11 @@
     }
    ],
    "intentos": [
-    "primary: OK https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/0083D74210C6DE0303258EAD004257AD?opendocument (2026-11, 33 tablas)",
+    "primary: OK https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/B47DFEB7A1D1149003258EBF006AA67F?opendocument (2026-12, 33 tablas)",
     "extra: OK https://www.edenor.com/files/2026-11/Cuadro-Tarifario.pdf (2026-11, 32 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.edenor.com/institucional/marco-regulatorio",
@@ -1386,14 +1386,14 @@
    },
    "comparable": {
     "cargo_fijo": {
-     "valor": 1870.51,
+     "valor": 1911.82,
      "unidad": "$/mes",
      "concepto": "Cargo Fijo 0-150",
      "grupo": null,
      "columna": null
     },
     "cargo_variable": {
-     "valor": 163.597,
+     "valor": 168.768,
      "unidad": "$/kWh",
      "concepto": "Cargo Variable 0-150",
      "grupo": null,
@@ -1404,13 +1404,13 @@
    "texto": true,
    "escaneado": false,
    "ocr": false,
-   "periodo_documento": "2026-11",
+   "periodo_documento": "2026-12",
    "candidatos": [
     {
-     "url": "https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/0083D74210C6DE0303258EAD004257AD?opendocument",
-     "titulo": "Cuadro Tarifario del 11-2026",
+     "url": "https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/B47DFEB7A1D1149003258EBF006AA67F?opendocument",
+     "titulo": "Cuadro Tarifario del 12-2026",
      "origen": "ENRE / ENReGE",
-     "periodo": "2026-11",
+     "periodo": "2026-12",
      "valores": true,
      "usado": true
     },
@@ -1480,7 +1480,7 @@
      "resultado": "sin_archivo"
     }
    },
-   "mes_referencia": "2026-11",
+   "mes_referencia": "2026-12",
    "mes_referencia_origen": "título",
    "regulador": {
     "sigla": "ENReGE",
@@ -1496,66 +1496,66 @@
      {
       "nombre": "R1",
       "hasta": 150,
-      "fijo": 1870.51,
+      "fijo": 1911.82,
       "escalones": [
        [
         null,
-        163.597
+        168.768
        ]
       ]
      },
      {
       "nombre": "R2",
       "hasta": 400,
-      "fijo": 3989.51,
+      "fijo": 4077.62,
       "escalones": [
        [
         null,
-        164.279
+        169.465
        ]
       ]
      },
      {
       "nombre": "R3",
       "hasta": 500,
-      "fijo": 13100.68,
+      "fijo": 13390.0,
       "escalones": [
        [
         null,
-        176.889
+        182.353
        ]
       ]
      },
      {
       "nombre": "R4",
       "hasta": 600,
-      "fijo": 20958.14,
+      "fijo": 21420.99,
       "escalones": [
        [
         null,
-        180.992
+        186.547
        ]
       ]
      },
      {
       "nombre": "R5",
       "hasta": 700,
-      "fijo": 44173.81,
+      "fijo": 45149.38,
       "escalones": [
        [
         null,
-        181.3
+        186.862
        ]
       ]
      },
      {
       "nombre": "R6",
       "hasta": null,
-      "fijo": 68900.6,
+      "fijo": 70422.26,
       "escalones": [
        [
         null,
-        197.755
+        203.681
        ]
       ]
      }
@@ -1569,19 +1569,19 @@
       "tension": null,
       "desde_kw": 10,
       "hasta_kw": 50,
-      "fijo": 50443.95,
+      "fijo": 51558.0,
       "potencia": [
        [
         "Potencia contratada",
-        23639.36
+        24161.43
        ],
        [
         "Potencia adquirida",
-        12111.72
+        13288.69
        ]
       ],
       "energia": {
-       "unica": 148.772
+       "unica": 153.653
       }
      },
      {
@@ -1589,21 +1589,21 @@
       "tension": "BT",
       "desde_kw": 50,
       "hasta_kw": 300,
-      "fijo": 199844.0,
+      "fijo": 204257.51,
       "potencia": [
        [
         "Potencia contratada",
-        21069.11
+        21534.42
        ],
        [
         "Potencia adquirida",
-        12713.63
+        13949.08
        ]
       ],
       "energia": {
-       "pico": 152.843,
-       "resto": 147.933,
-       "valle": 146.996
+       "pico": 157.77,
+       "resto": 152.803,
+       "valle": 151.856
       }
      },
      {
@@ -1611,21 +1611,21 @@
       "tension": "MT",
       "desde_kw": 50,
       "hasta_kw": 300,
-      "fijo": 199844.0,
+      "fijo": 204257.51,
       "potencia": [
        [
         "Potencia contratada",
-        9962.8
+        10182.83
        ],
        [
         "Potencia adquirida",
-        13958.92
+        15315.39
        ]
       ],
       "energia": {
-       "pico": 145.255,
-       "resto": 140.589,
-       "valle": 139.699
+       "pico": 149.937,
+       "resto": 145.217,
+       "valle": 144.317
       }
      },
      {
@@ -1633,21 +1633,21 @@
       "tension": "AT",
       "desde_kw": 50,
       "hasta_kw": 300,
-      "fijo": 199844.0,
+      "fijo": 204257.51,
       "potencia": [
        [
         "Potencia contratada",
-        2615.29
+        2673.05
        ],
        [
         "Potencia adquirida",
-        11326.28
+        12426.92
        ]
       ],
       "energia": {
-       "pico": 139.293,
-       "resto": 134.818,
-       "valle": 133.965
+       "pico": 143.783,
+       "resto": 139.257,
+       "valle": 138.393
       }
      },
      {
@@ -1655,21 +1655,21 @@
       "tension": "BT",
       "desde_kw": 300,
       "hasta_kw": null,
-      "fijo": 199844.0,
+      "fijo": 204257.51,
       "potencia": [
        [
         "Potencia contratada",
-        21069.11
+        21534.42
        ],
        [
         "Potencia adquirida",
-        12713.63
+        13949.08
        ]
       ],
       "energia": {
-       "pico": 169.075,
-       "resto": 163.565,
-       "valle": 162.513
+       "pico": 180.832,
+       "resto": 175.013,
+       "valle": 173.902
       }
      },
      {
@@ -1677,21 +1677,21 @@
       "tension": "MT",
       "desde_kw": 300,
       "hasta_kw": null,
-      "fijo": 199844.0,
+      "fijo": 204257.51,
       "potencia": [
        [
         "Potencia contratada",
-        9962.8
+        10182.83
        ],
        [
         "Potencia adquirida",
-        13958.92
+        15315.39
        ]
       ],
       "energia": {
-       "pico": 160.681,
-       "resto": 155.444,
-       "valle": 154.445
+       "pico": 171.854,
+       "resto": 166.324,
+       "valle": 165.268
       }
      },
      {
@@ -1699,21 +1699,21 @@
       "tension": "AT",
       "desde_kw": 300,
       "hasta_kw": null,
-      "fijo": 199844.0,
+      "fijo": 204257.51,
       "potencia": [
        [
         "Potencia contratada",
-        2615.29
+        2673.05
        ],
        [
         "Potencia adquirida",
-        11326.28
+        12426.92
        ]
       ],
       "energia": {
-       "pico": 154.086,
-       "resto": 149.064,
-       "valle": 148.106
+       "pico": 164.801,
+       "resto": 159.497,
+       "valle": 158.485
       }
      }
     ]
@@ -1730,7 +1730,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 1870.51
+      "valor": 1911.82
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -1740,7 +1740,7 @@
       "concepto": "Energía",
       "tramo": "todo el consumo",
       "unidad": "$/kWh",
-      "valor": 163.597
+      "valor": 168.768
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -1750,7 +1750,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 3989.51
+      "valor": 4077.62
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -1760,7 +1760,7 @@
       "concepto": "Energía",
       "tramo": "todo el consumo",
       "unidad": "$/kWh",
-      "valor": 164.279
+      "valor": 169.465
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -1770,7 +1770,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 13100.68
+      "valor": 13390.0
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -1780,7 +1780,7 @@
       "concepto": "Energía",
       "tramo": "todo el consumo",
       "unidad": "$/kWh",
-      "valor": 176.889
+      "valor": 182.353
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -1790,7 +1790,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 20958.14
+      "valor": 21420.99
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -1800,7 +1800,7 @@
       "concepto": "Energía",
       "tramo": "todo el consumo",
       "unidad": "$/kWh",
-      "valor": 180.992
+      "valor": 186.547
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -1810,7 +1810,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 44173.81
+      "valor": 45149.38
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -1820,7 +1820,7 @@
       "concepto": "Energía",
       "tramo": "todo el consumo",
       "unidad": "$/kWh",
-      "valor": 181.3
+      "valor": 186.862
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -1830,7 +1830,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 68900.6
+      "valor": 70422.26
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -1840,7 +1840,7 @@
       "concepto": "Energía",
       "tramo": "todo el consumo",
       "unidad": "$/kWh",
-      "valor": 197.755
+      "valor": 203.681
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -1850,7 +1850,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 50443.95
+      "valor": 51558.0
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -1860,7 +1860,7 @@
       "concepto": "Potencia contratada",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 23639.36
+      "valor": 24161.43
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -1870,7 +1870,7 @@
       "concepto": "Potencia adquirida",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 12111.72
+      "valor": 13288.69
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -1880,7 +1880,7 @@
       "concepto": "Energía",
       "tramo": "todo el consumo",
       "unidad": "$/kWh",
-      "valor": 148.772
+      "valor": 153.653
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -1890,7 +1890,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 199844.0
+      "valor": 204257.51
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -1900,7 +1900,7 @@
       "concepto": "Potencia contratada",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 21069.11
+      "valor": 21534.42
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -1910,7 +1910,7 @@
       "concepto": "Potencia adquirida",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 12713.63
+      "valor": 13949.08
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -1920,7 +1920,7 @@
       "concepto": "Energía",
       "tramo": "pico",
       "unidad": "$/kWh",
-      "valor": 152.843
+      "valor": 157.77
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -1930,7 +1930,7 @@
       "concepto": "Energía",
       "tramo": "resto",
       "unidad": "$/kWh",
-      "valor": 147.933
+      "valor": 152.803
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -1940,7 +1940,7 @@
       "concepto": "Energía",
       "tramo": "valle",
       "unidad": "$/kWh",
-      "valor": 146.996
+      "valor": 151.856
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -1950,7 +1950,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 199844.0
+      "valor": 204257.51
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -1960,7 +1960,7 @@
       "concepto": "Potencia contratada",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 9962.8
+      "valor": 10182.83
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -1970,7 +1970,7 @@
       "concepto": "Potencia adquirida",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 13958.92
+      "valor": 15315.39
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -1980,7 +1980,7 @@
       "concepto": "Energía",
       "tramo": "pico",
       "unidad": "$/kWh",
-      "valor": 145.255
+      "valor": 149.937
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -1990,7 +1990,7 @@
       "concepto": "Energía",
       "tramo": "resto",
       "unidad": "$/kWh",
-      "valor": 140.589
+      "valor": 145.217
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2000,7 +2000,7 @@
       "concepto": "Energía",
       "tramo": "valle",
       "unidad": "$/kWh",
-      "valor": 139.699
+      "valor": 144.317
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2010,7 +2010,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 199844.0
+      "valor": 204257.51
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2020,7 +2020,7 @@
       "concepto": "Potencia contratada",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 2615.29
+      "valor": 2673.05
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2030,7 +2030,7 @@
       "concepto": "Potencia adquirida",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 11326.28
+      "valor": 12426.92
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2040,7 +2040,7 @@
       "concepto": "Energía",
       "tramo": "pico",
       "unidad": "$/kWh",
-      "valor": 139.293
+      "valor": 143.783
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2050,7 +2050,7 @@
       "concepto": "Energía",
       "tramo": "resto",
       "unidad": "$/kWh",
-      "valor": 134.818
+      "valor": 139.257
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2060,7 +2060,7 @@
       "concepto": "Energía",
       "tramo": "valle",
       "unidad": "$/kWh",
-      "valor": 133.965
+      "valor": 138.393
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2070,7 +2070,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 199844.0
+      "valor": 204257.51
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2080,7 +2080,7 @@
       "concepto": "Potencia contratada",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 21069.11
+      "valor": 21534.42
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2090,7 +2090,7 @@
       "concepto": "Potencia adquirida",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 12713.63
+      "valor": 13949.08
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2100,7 +2100,7 @@
       "concepto": "Energía",
       "tramo": "pico",
       "unidad": "$/kWh",
-      "valor": 169.075
+      "valor": 180.832
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2110,7 +2110,7 @@
       "concepto": "Energía",
       "tramo": "resto",
       "unidad": "$/kWh",
-      "valor": 163.565
+      "valor": 175.013
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2120,7 +2120,7 @@
       "concepto": "Energía",
       "tramo": "valle",
       "unidad": "$/kWh",
-      "valor": 162.513
+      "valor": 173.902
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2130,7 +2130,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 199844.0
+      "valor": 204257.51
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2140,7 +2140,7 @@
       "concepto": "Potencia contratada",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 9962.8
+      "valor": 10182.83
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2150,7 +2150,7 @@
       "concepto": "Potencia adquirida",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 13958.92
+      "valor": 15315.39
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2160,7 +2160,7 @@
       "concepto": "Energía",
       "tramo": "pico",
       "unidad": "$/kWh",
-      "valor": 160.681
+      "valor": 171.854
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2170,7 +2170,7 @@
       "concepto": "Energía",
       "tramo": "resto",
       "unidad": "$/kWh",
-      "valor": 155.444
+      "valor": 166.324
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2180,7 +2180,7 @@
       "concepto": "Energía",
       "tramo": "valle",
       "unidad": "$/kWh",
-      "valor": 154.445
+      "valor": 165.268
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2190,7 +2190,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 199844.0
+      "valor": 204257.51
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2200,7 +2200,7 @@
       "concepto": "Potencia contratada",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 2615.29
+      "valor": 2673.05
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2210,7 +2210,7 @@
       "concepto": "Potencia adquirida",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 11326.28
+      "valor": 12426.92
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2220,7 +2220,7 @@
       "concepto": "Energía",
       "tramo": "pico",
       "unidad": "$/kWh",
-      "valor": 154.086
+      "valor": 164.801
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2230,7 +2230,7 @@
       "concepto": "Energía",
       "tramo": "resto",
       "unidad": "$/kWh",
-      "valor": 149.064
+      "valor": 159.497
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -2240,7 +2240,7 @@
       "concepto": "Energía",
       "tramo": "valle",
       "unidad": "$/kWh",
-      "valor": 148.106
+      "valor": 158.485
      }
     ],
     "notas": [
@@ -2258,13 +2258,13 @@
    "nota": "",
    "estado": "ok",
    "documento": {
-    "url": "https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/0083D74210C6DE0303258EAD004257AD?opendocument",
-    "titulo": "Cuadro Tarifario del 11-2026",
+    "url": "https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/B47DFEB7A1D1149003258EBF006AA67F?opendocument",
+    "titulo": "Cuadro Tarifario del 12-2026",
     "pagina": "https://www.enre.gov.ar/web/TARIFASD.nsf/todoscuadros?OpenView&collapseview",
     "origen": "ENRE / ENReGE",
     "tipo": "html",
-    "sha256": "c6ad83fcee4c196e0146e4da8dcd406ca6bb657090b92e3517fd8c3bae7dfb24",
-    "bytes": 39453,
+    "sha256": "f5e387c02b537856988af4c3ef600ce30a2a088ae44b5f2eaaff46bdf0253c1b",
+    "bytes": 39461,
     "via": "búsqueda automática"
    },
    "vigencia": null,
@@ -2277,7 +2277,7 @@
        "concepto": "Cargo Fijo 0-150",
        "unidad": "$/mes",
        "valores": [
-        1826.26
+        1865.4
        ],
        "columnas": null
       },
@@ -2286,7 +2286,7 @@
        "concepto": "Cargo Variable 0-150",
        "unidad": "$/kWh",
        "valores": [
-        161.157
+        167.804
        ],
        "columnas": null
       }
@@ -2300,7 +2300,7 @@
        "concepto": "Cargo Fijo 151-400",
        "unidad": "$/mes",
        "valores": [
-        3833.37
+        3915.51
        ],
        "columnas": null
       },
@@ -2309,7 +2309,7 @@
        "concepto": "Cargo Variable 151-400",
        "unidad": "$/kWh",
        "valores": [
-        161.751
+        168.411
        ],
        "columnas": null
       }
@@ -2323,7 +2323,7 @@
        "concepto": "Cargo Fijo 401-500",
        "unidad": "$/mes",
        "valores": [
-        12547.86
+        12816.73
        ],
        "columnas": null
       },
@@ -2332,7 +2332,7 @@
        "concepto": "Cargo Variable 401-500",
        "unidad": "$/kWh",
        "valores": [
-        174.362
+        181.292
        ],
        "columnas": null
       }
@@ -2346,7 +2346,7 @@
        "concepto": "Cargo Fijo 501-600",
        "unidad": "$/mes",
        "valores": [
-        20462.33
+        20900.79
        ],
        "columnas": null
       },
@@ -2355,7 +2355,7 @@
        "concepto": "Cargo Variable 501-600",
        "unidad": "$/kWh",
        "valores": [
-        178.624
+        185.646
        ],
        "columnas": null
       }
@@ -2369,7 +2369,7 @@
        "concepto": "Cargo Fijo 601-700",
        "unidad": "$/mes",
        "valores": [
-        44243.15
+        45191.17
        ],
        "columnas": null
       },
@@ -2378,7 +2378,7 @@
        "concepto": "Cargo Variable 601-700",
        "unidad": "$/kWh",
        "valores": [
-        191.552
+        198.851
        ],
        "columnas": null
       }
@@ -2392,7 +2392,7 @@
        "concepto": "Cargo Fijo +700",
        "unidad": "$/mes",
        "valores": [
-        67136.17
+        68574.74
        ],
        "columnas": null
       },
@@ -2401,7 +2401,7 @@
        "concepto": "Cargo Variable +700",
        "unidad": "$/kWh",
        "valores": [
-        209.094
+        216.769
        ],
        "columnas": null
       }
@@ -2415,7 +2415,7 @@
        "concepto": "Cargo Fijo 0-150",
        "unidad": "$/mes",
        "valores": [
-        1826.26
+        1865.4
        ],
        "columnas": null
       },
@@ -2424,7 +2424,7 @@
        "concepto": "Cargo Variable 0-150",
        "unidad": "$/kWh",
        "valores": [
-        62.817
+        70.131
        ],
        "columnas": null
       }
@@ -2452,7 +2452,7 @@
        "concepto": "Cargo Fijo 151-400",
        "unidad": "$/mes",
        "valores": [
-        3833.37
+        3915.51
        ],
        "columnas": null
       },
@@ -2461,7 +2461,7 @@
        "concepto": "Cargo Variable consumo base",
        "unidad": "$/kWh",
        "valores": [
-        63.411
+        70.738
        ],
        "columnas": null
       },
@@ -2470,7 +2470,7 @@
        "concepto": "Cargo Variable excedente a consumo base",
        "unidad": "$/kWh",
        "valores": [
-        161.751
+        168.411
        ],
        "columnas": null
       }
@@ -2498,7 +2498,7 @@
        "concepto": "Cargo Fijo 401-500",
        "unidad": "$/mes",
        "valores": [
-        12547.86
+        12816.73
        ],
        "columnas": null
       },
@@ -2507,7 +2507,7 @@
        "concepto": "Cargo Variable consumo base",
        "unidad": "$/kWh",
        "valores": [
-        76.022
+        83.619
        ],
        "columnas": null
       },
@@ -2516,7 +2516,7 @@
        "concepto": "Cargo Variable excedente a consumo base",
        "unidad": "$/kWh",
        "valores": [
-        174.362
+        181.292
        ],
        "columnas": null
       }
@@ -2544,7 +2544,7 @@
        "concepto": "Cargo Fijo 501-600",
        "unidad": "$/mes",
        "valores": [
-        20462.33
+        20900.79
        ],
        "columnas": null
       },
@@ -2553,7 +2553,7 @@
        "concepto": "Cargo Variable consumo base",
        "unidad": "$/kWh",
        "valores": [
-        80.285
+        87.973
        ],
        "columnas": null
       },
@@ -2562,7 +2562,7 @@
        "concepto": "Cargo Variable excedente a consumo base",
        "unidad": "$/kWh",
        "valores": [
-        178.624
+        185.646
        ],
        "columnas": null
       }
@@ -2576,7 +2576,7 @@
        "concepto": "Cargo Fijo 601-700",
        "unidad": "$/mes",
        "valores": [
-        44243.15
+        45191.17
        ],
        "columnas": null
       },
@@ -2585,7 +2585,7 @@
        "concepto": "Cargo Variable consumo base",
        "unidad": "$/kWh",
        "valores": [
-        93.212
+        101.178
        ],
        "columnas": null
       },
@@ -2594,7 +2594,7 @@
        "concepto": "Cargo Variable excedente a consumo base",
        "unidad": "$/kWh",
        "valores": [
-        191.552
+        198.851
        ],
        "columnas": null
       }
@@ -2608,7 +2608,7 @@
        "concepto": "Cargo Fijo +700",
        "unidad": "$/mes",
        "valores": [
-        67136.17
+        68574.74
        ],
        "columnas": null
       },
@@ -2617,7 +2617,7 @@
        "concepto": "Cargo Variable consumo base",
        "unidad": "$/kWh",
        "valores": [
-        110.754
+        119.096
        ],
        "columnas": null
       },
@@ -2626,7 +2626,7 @@
        "concepto": "Cargo Variable excedente a consumo base",
        "unidad": "$/kWh",
        "valores": [
-        209.094
+        216.769
        ],
        "columnas": null
       }
@@ -2640,7 +2640,7 @@
        "concepto": "Cargo Fijo 0-800",
        "unidad": "$/mes",
        "valores": [
-        20225.17
+        20658.54
        ],
        "columnas": null
       },
@@ -2649,7 +2649,7 @@
        "concepto": "Cargo Variable 0-800",
        "unidad": "$/kWh",
        "valores": [
-        266.081
+        277.317
        ],
        "columnas": null
       }
@@ -2663,7 +2663,7 @@
        "concepto": "Cargo Fijo 801-2000",
        "unidad": "$/mes",
        "valores": [
-        20225.17
+        20658.54
        ],
        "columnas": null
       },
@@ -2672,7 +2672,7 @@
        "concepto": "Cargo Variable 801-2000",
        "unidad": "$/kWh",
        "valores": [
-        291.306
+        303.082
        ],
        "columnas": null
       }
@@ -2686,7 +2686,7 @@
        "concepto": "Cargo Fijo + 2000",
        "unidad": "$/mes",
        "valores": [
-        20225.17
+        20658.54
        ],
        "columnas": null
       },
@@ -2695,7 +2695,7 @@
        "concepto": "Cargo Variable + 2000",
        "unidad": "$/kWh",
        "valores": [
-        298.513
+        310.443
        ],
        "columnas": null
       }
@@ -2709,7 +2709,7 @@
        "concepto": "Cargo Variable",
        "unidad": "$/kWh",
        "valores": [
-        238.614
+        249.904
        ],
        "columnas": null
       }
@@ -2723,7 +2723,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        53714.99
+        54865.98
        ],
        "columnas": null
       },
@@ -2732,7 +2732,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/kW-mes",
        "valores": [
-        19467.86
+        19885.01
        ],
        "columnas": null
       },
@@ -2741,7 +2741,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/kW-mes",
        "valores": [
-        11229.47
+        12635.21
        ],
        "columnas": null
       },
@@ -2750,7 +2750,7 @@
        "concepto": "Cargo Variable",
        "unidad": "$/kW",
        "valores": [
-        148.887
+        154.812
        ],
        "columnas": null
       }
@@ -2764,7 +2764,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        212729.08
+        217287.36
        ],
        "columnas": null
       },
@@ -2773,7 +2773,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/kW-mes",
        "valores": [
-        14699.73
+        15014.71
        ],
        "columnas": null
       },
@@ -2782,7 +2782,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/kW-mes",
        "valores": [
-        10636.3
+        11967.78
        ],
        "columnas": null
       },
@@ -2791,7 +2791,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/kWh",
        "valores": [
-        153.011
+        158.984
        ],
        "columnas": null
       },
@@ -2800,7 +2800,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/kWh",
        "valores": [
-        148.101
+        154.017
        ],
        "columnas": null
       },
@@ -2809,7 +2809,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/kWh",
        "valores": [
-        147.165
+        153.07
        ],
        "columnas": null
       }
@@ -2823,7 +2823,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        212729.08
+        217287.36
        ],
        "columnas": null
       },
@@ -2832,7 +2832,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/kW-mes",
        "valores": [
-        6351.83
+        6487.94
        ],
        "columnas": null
       },
@@ -2841,7 +2841,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/kW-mes",
        "valores": [
-        12061.0
+        13570.83
        ],
        "columnas": null
       },
@@ -2850,7 +2850,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/kWh",
        "valores": [
-        145.415
+        151.091
        ],
        "columnas": null
       },
@@ -2859,7 +2859,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/kWh",
        "valores": [
-        140.748
+        146.371
        ],
        "columnas": null
       },
@@ -2868,7 +2868,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/kWh",
        "valores": [
-        139.858
+        145.47
        ],
        "columnas": null
       }
@@ -2882,7 +2882,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        212729.08
+        217287.36
        ],
        "columnas": null
       },
@@ -2891,7 +2891,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/kW-mes",
        "valores": [
-        1668.57
+        1704.32
        ],
        "columnas": null
       },
@@ -2900,7 +2900,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/kW-mes",
        "valores": [
-        11002.98
+        12380.37
        ],
        "columnas": null
       },
@@ -2909,7 +2909,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/kWh",
        "valores": [
-        139.446
+        144.889
        ],
        "columnas": null
       },
@@ -2918,7 +2918,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/kWh",
        "valores": [
-        134.971
+        140.363
        ],
        "columnas": null
       },
@@ -2927,7 +2927,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/kWh",
        "valores": [
-        134.118
+        139.5
        ],
        "columnas": null
       }
@@ -2941,7 +2941,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        212729.08
+        217287.36
        ],
        "columnas": null
       },
@@ -2950,7 +2950,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/kW-mes",
        "valores": [
-        14699.73
+        15014.71
        ],
        "columnas": null
       },
@@ -2959,7 +2959,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/kW-mes",
        "valores": [
-        10636.3
+        11967.78
        ],
        "columnas": null
       },
@@ -2968,7 +2968,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/kWh",
        "valores": [
-        169.243
+        182.046
        ],
        "columnas": null
       },
@@ -2977,7 +2977,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/kWh",
        "valores": [
-        163.733
+        176.226
        ],
        "columnas": null
       },
@@ -2986,7 +2986,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/kWh",
        "valores": [
-        162.681
+        175.115
        ],
        "columnas": null
       }
@@ -3000,7 +3000,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        212729.08
+        217287.36
        ],
        "columnas": null
       },
@@ -3009,7 +3009,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/kW-mes",
        "valores": [
-        6351.83
+        6487.94
        ],
        "columnas": null
       },
@@ -3018,7 +3018,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/kW-mes",
        "valores": [
-        12061.0
+        13570.83
        ],
        "columnas": null
       },
@@ -3027,7 +3027,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/kWh",
        "valores": [
-        160.841
+        173.008
        ],
        "columnas": null
       },
@@ -3036,7 +3036,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/kWh",
        "valores": [
-        155.604
+        167.477
        ],
        "columnas": null
       },
@@ -3045,7 +3045,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/kWh",
        "valores": [
-        154.605
+        166.422
        ],
        "columnas": null
       }
@@ -3059,7 +3059,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        212729.08
+        217287.36
        ],
        "columnas": null
       },
@@ -3068,7 +3068,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/kW-mes",
        "valores": [
-        1668.57
+        1704.32
        ],
        "columnas": null
       },
@@ -3077,7 +3077,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/kW-mes",
        "valores": [
-        11002.98
+        12380.37
        ],
        "columnas": null
       },
@@ -3086,7 +3086,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/kWh",
        "valores": [
-        154.239
+        165.907
        ],
        "columnas": null
       },
@@ -3095,7 +3095,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/kWh",
        "valores": [
-        149.217
+        160.603
        ],
        "columnas": null
       },
@@ -3104,7 +3104,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/kWh",
        "valores": [
-        148.259
+        159.591
        ],
        "columnas": null
       }
@@ -3118,7 +3118,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        53714.99
+        54865.98
        ],
        "columnas": null
       },
@@ -3127,7 +3127,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/MW-mes",
        "valores": [
-        19467863.0
+        19885014.0
        ],
        "columnas": null
       },
@@ -3136,7 +3136,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/MW-mes",
        "valores": [
-        1404912.0
+        1580783.0
        ],
        "columnas": null
       },
@@ -3145,7 +3145,7 @@
        "concepto": "Cargo Variable",
        "unidad": "$/MWh",
        "valores": [
-        16895.0
+        17567.0
        ],
        "columnas": null
       }
@@ -3159,7 +3159,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        212729.08
+        217287.36
        ],
        "columnas": null
       },
@@ -3168,7 +3168,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/MW-mes",
        "valores": [
-        14699732.0
+        15014712.0
        ],
        "columnas": null
       },
@@ -3177,7 +3177,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/MW-mes",
        "valores": [
-        1330700.0
+        1497281.0
        ],
        "columnas": null
       },
@@ -3186,7 +3186,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/MWh",
        "valores": [
-        17362.94
+        18040.7
        ],
        "columnas": null
       },
@@ -3195,7 +3195,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/MWh",
        "valores": [
-        16805.76
+        17477.12
        ],
        "columnas": null
       },
@@ -3204,7 +3204,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/MWh",
        "valores": [
-        16699.52
+        17369.6
        ],
        "columnas": null
       }
@@ -3218,7 +3218,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        212729.08
+        217287.36
        ],
        "columnas": null
       },
@@ -3227,7 +3227,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/MW-mes",
        "valores": [
-        6351833.0
+        6487938.0
        ],
        "columnas": null
       },
@@ -3236,7 +3236,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/MW-mes",
        "valores": [
-        883058.0
+        993601.0
        ],
        "columnas": null
       },
@@ -3245,7 +3245,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/MWh",
        "valores": [
-        9766.66
+        10147.9
        ],
        "columnas": null
       },
@@ -3254,7 +3254,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/MWh",
        "valores": [
-        9453.24
+        9830.88
        ],
        "columnas": null
       },
@@ -3263,7 +3263,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/MWh",
        "valores": [
-        9393.48
+        9770.4
        ],
        "columnas": null
       }
@@ -3277,7 +3277,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        212729.08
+        217287.36
        ],
        "columnas": null
       },
@@ -3286,7 +3286,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/MW-mes",
        "valores": [
-        1668566.0
+        1704320.0
        ],
        "columnas": null
       },
@@ -3295,7 +3295,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/MW-mes",
        "valores": [
-        320475.0
+        360593.0
        ],
        "columnas": null
       },
@@ -3304,7 +3304,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/MWh",
        "valores": [
-        3798.14
+        3946.4
        ],
        "columnas": null
       },
@@ -3313,7 +3313,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/MWh",
        "valores": [
-        3676.26
+        3823.12
        ],
        "columnas": null
       },
@@ -3322,7 +3322,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/MWh",
        "valores": [
-        3653.02
+        3799.6
        ],
        "columnas": null
       }
@@ -3336,7 +3336,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        212729.08
+        217287.36
        ],
        "columnas": null
       },
@@ -3345,7 +3345,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/MW-mes",
        "valores": [
-        14699732.0
+        15014712.0
        ],
        "columnas": null
       },
@@ -3354,7 +3354,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/MW-mes",
        "valores": [
-        1330700.0
+        1497281.0
        ],
        "columnas": null
       },
@@ -3363,7 +3363,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/MWh",
        "valores": [
-        19204.86
+        20657.66
        ],
        "columnas": null
       },
@@ -3372,7 +3372,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/MWh",
        "valores": [
-        18579.58
+        19997.31
        ],
        "columnas": null
       },
@@ -3381,7 +3381,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/MWh",
        "valores": [
-        18460.29
+        19871.23
        ],
        "columnas": null
       }
@@ -3395,7 +3395,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        212729.08
+        217287.36
        ],
        "columnas": null
       },
@@ -3404,7 +3404,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/MW-mes",
        "valores": [
-        6351833.0
+        6487938.0
        ],
        "columnas": null
       },
@@ -3413,7 +3413,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/MW-mes",
        "valores": [
-        883058.0
+        993601.0
        ],
        "columnas": null
       },
@@ -3422,7 +3422,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/MWh",
        "valores": [
-        10802.74
+        11619.94
        ],
        "columnas": null
       },
@@ -3431,7 +3431,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/MWh",
        "valores": [
-        10451.02
+        11248.49
        ],
        "columnas": null
       },
@@ -3440,7 +3440,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/MWh",
        "valores": [
-        10383.91
+        11177.57
        ],
        "columnas": null
       }
@@ -3454,7 +3454,7 @@
        "concepto": "Cargo Fijo",
        "unidad": "$/mes",
        "valores": [
-        212729.08
+        217287.36
        ],
        "columnas": null
       },
@@ -3463,7 +3463,7 @@
        "concepto": "Cargo por Potencia Contratada",
        "unidad": "$/MW-mes",
        "valores": [
-        1668566.0
+        1704320.0
        ],
        "columnas": null
       },
@@ -3472,7 +3472,7 @@
        "concepto": "Cargo por Potencia Adquirida",
        "unidad": "$/MW-mes",
        "valores": [
-        320475.0
+        360593.0
        ],
        "columnas": null
       },
@@ -3481,7 +3481,7 @@
        "concepto": "Cargo Variable Pico",
        "unidad": "$/MWh",
        "valores": [
-        4201.06
+        4518.86
        ],
        "columnas": null
       },
@@ -3490,7 +3490,7 @@
        "concepto": "Cargo Variable Resto",
        "unidad": "$/MWh",
        "valores": [
-        4064.28
+        4374.41
        ],
        "columnas": null
       },
@@ -3499,7 +3499,7 @@
        "concepto": "Cargo Variable Valle",
        "unidad": "$/MWh",
        "valores": [
-        4038.19
+        4346.83
        ],
        "columnas": null
       }
@@ -3513,7 +3513,7 @@
        "concepto": "Tarifa 1 - R1",
        "unidad": "$",
        "valores": [
-        5355.16
+        5469.83
        ],
        "columnas": null
       },
@@ -3522,7 +3522,7 @@
        "concepto": "Tarifa 1 - G y AP",
        "unidad": "$",
        "valores": [
-        32389.48
+        33083.01
        ],
        "columnas": null
       },
@@ -3531,7 +3531,7 @@
        "concepto": "Tarifa 2 y Tarifa 3",
        "unidad": "$",
        "valores": [
-        85654.29
+        87488.33
        ],
        "columnas": null
       }
@@ -3545,7 +3545,7 @@
        "concepto": "A�reas monof�sicas",
        "unidad": "$",
        "valores": [
-        65210.44
+        66606.73
        ],
        "columnas": null
       },
@@ -3554,7 +3554,7 @@
        "concepto": "Subterr�neas",
        "unidad": "$",
        "valores": [
-        202550.56
+        206887.59
        ],
        "columnas": null
       },
@@ -3563,7 +3563,7 @@
        "concepto": "A�reas trif�sicas",
        "unidad": "$",
        "valores": [
-        123401.4
+        126043.68
        ],
        "columnas": null
       },
@@ -3572,7 +3572,7 @@
        "concepto": "Subterr�neas Trif�sicas",
        "unidad": "$",
        "valores": [
-        309663.17
+        316293.71
        ],
        "columnas": null
       }
@@ -3586,7 +3586,7 @@
        "concepto": "A�reas monof�sicas",
        "unidad": "$",
        "valores": [
-        171139.66
+        174804.12
        ],
        "columnas": null
       },
@@ -3595,7 +3595,7 @@
        "concepto": "Subterr�neas",
        "unidad": "$",
        "valores": [
-        550624.9
+        562414.93
        ],
        "columnas": null
       },
@@ -3604,7 +3604,7 @@
        "concepto": "A�reas trif�sicas",
        "unidad": "$",
        "valores": [
-        301529.64
+        307986.02
        ],
        "columnas": null
       },
@@ -3613,7 +3613,7 @@
        "concepto": "Subterr�neas Trif�sicas",
        "unidad": "$",
        "valores": [
-        569256.38
+        581445.35
        ],
        "columnas": null
       }
@@ -3621,11 +3621,11 @@
     }
    ],
    "intentos": [
-    "primary: OK https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/0083D74210C6DE0303258EAD004257AD?opendocument (2026-11, 33 tablas)",
+    "primary: OK https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/B47DFEB7A1D1149003258EBF006AA67F?opendocument (2026-12, 33 tablas)",
     "extra: OK https://www.edesur.com.ar/wp-content/uploads/2026/11/CT_NOV26_WEB-1.jpg (2026-11, 0 tablas)",
     "se: ningún archivo descargable (6 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.edesur.com.ar/tarifas-cuadro-tarifario/"
@@ -3634,14 +3634,14 @@
    },
    "comparable": {
     "cargo_fijo": {
-     "valor": 1826.26,
+     "valor": 1865.4,
      "unidad": "$/mes",
      "concepto": "Cargo Fijo 0-150",
      "grupo": null,
      "columna": null
     },
     "cargo_variable": {
-     "valor": 161.157,
+     "valor": 167.804,
      "unidad": "$/kWh",
      "concepto": "Cargo Variable 0-150",
      "grupo": null,
@@ -3652,13 +3652,13 @@
    "texto": true,
    "escaneado": false,
    "ocr": false,
-   "periodo_documento": "2026-11",
+   "periodo_documento": "2026-12",
    "candidatos": [
     {
-     "url": "https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/0083D74210C6DE0303258EAD004257AD?opendocument",
-     "titulo": "Cuadro Tarifario del 11-2026",
+     "url": "https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/B47DFEB7A1D1149003258EBF006AA67F?opendocument",
+     "titulo": "Cuadro Tarifario del 12-2026",
      "origen": "ENRE / ENReGE",
-     "periodo": "2026-11",
+     "periodo": "2026-12",
      "valores": true,
      "usado": true
     },
@@ -3716,7 +3716,7 @@
      "resultado": "sin_archivo"
     }
    },
-   "mes_referencia": "2026-11",
+   "mes_referencia": "2026-12",
    "mes_referencia_origen": "título",
    "regulador": {
     "sigla": "ENReGE",
@@ -3732,66 +3732,66 @@
      {
       "nombre": "R1",
       "hasta": 150,
-      "fijo": 1826.26,
+      "fijo": 1865.4,
       "escalones": [
        [
         null,
-        161.157
+        167.804
        ]
       ]
      },
      {
       "nombre": "R2",
       "hasta": 400,
-      "fijo": 3833.37,
+      "fijo": 3915.51,
       "escalones": [
        [
         null,
-        161.751
+        168.411
        ]
       ]
      },
      {
       "nombre": "R3",
       "hasta": 500,
-      "fijo": 12547.86,
+      "fijo": 12816.73,
       "escalones": [
        [
         null,
-        174.362
+        181.292
        ]
       ]
      },
      {
       "nombre": "R4",
       "hasta": 600,
-      "fijo": 20462.33,
+      "fijo": 20900.79,
       "escalones": [
        [
         null,
-        178.624
+        185.646
        ]
       ]
      },
      {
       "nombre": "R5",
       "hasta": 700,
-      "fijo": 44243.15,
+      "fijo": 45191.17,
       "escalones": [
        [
         null,
-        191.552
+        198.851
        ]
       ]
      },
      {
       "nombre": "R6",
       "hasta": null,
-      "fijo": 67136.17,
+      "fijo": 68574.74,
       "escalones": [
        [
         null,
-        209.094
+        216.769
        ]
       ]
      }
@@ -3805,19 +3805,19 @@
       "tension": null,
       "desde_kw": 10,
       "hasta_kw": 50,
-      "fijo": 53714.99,
+      "fijo": 54865.98,
       "potencia": [
        [
         "Potencia contratada",
-        19467.86
+        19885.01
        ],
        [
         "Potencia adquirida",
-        11229.47
+        12635.21
        ]
       ],
       "energia": {
-       "unica": 148.887
+       "unica": 154.812
       }
      },
      {
@@ -3825,21 +3825,21 @@
       "tension": "BT",
       "desde_kw": 50,
       "hasta_kw": 300,
-      "fijo": 212729.08,
+      "fijo": 217287.36,
       "potencia": [
        [
         "Potencia contratada",
-        14699.73
+        15014.71
        ],
        [
         "Potencia adquirida",
-        10636.3
+        11967.78
        ]
       ],
       "energia": {
-       "pico": 153.011,
-       "resto": 148.101,
-       "valle": 147.165
+       "pico": 158.984,
+       "resto": 154.017,
+       "valle": 153.07
       }
      },
      {
@@ -3847,21 +3847,21 @@
       "tension": "MT",
       "desde_kw": 50,
       "hasta_kw": 300,
-      "fijo": 212729.08,
+      "fijo": 217287.36,
       "potencia": [
        [
         "Potencia contratada",
-        6351.83
+        6487.94
        ],
        [
         "Potencia adquirida",
-        12061.0
+        13570.83
        ]
       ],
       "energia": {
-       "pico": 145.415,
-       "resto": 140.748,
-       "valle": 139.858
+       "pico": 151.091,
+       "resto": 146.371,
+       "valle": 145.47
       }
      },
      {
@@ -3869,21 +3869,21 @@
       "tension": "AT",
       "desde_kw": 50,
       "hasta_kw": 300,
-      "fijo": 212729.08,
+      "fijo": 217287.36,
       "potencia": [
        [
         "Potencia contratada",
-        1668.57
+        1704.32
        ],
        [
         "Potencia adquirida",
-        11002.98
+        12380.37
        ]
       ],
       "energia": {
-       "pico": 139.446,
-       "resto": 134.971,
-       "valle": 134.118
+       "pico": 144.889,
+       "resto": 140.363,
+       "valle": 139.5
       }
      },
      {
@@ -3891,21 +3891,21 @@
       "tension": "BT",
       "desde_kw": 300,
       "hasta_kw": null,
-      "fijo": 212729.08,
+      "fijo": 217287.36,
       "potencia": [
        [
         "Potencia contratada",
-        14699.73
+        15014.71
        ],
        [
         "Potencia adquirida",
-        10636.3
+        11967.78
        ]
       ],
       "energia": {
-       "pico": 169.243,
-       "resto": 163.733,
-       "valle": 162.681
+       "pico": 182.046,
+       "resto": 176.226,
+       "valle": 175.115
       }
      },
      {
@@ -3913,21 +3913,21 @@
       "tension": "MT",
       "desde_kw": 300,
       "hasta_kw": null,
-      "fijo": 212729.08,
+      "fijo": 217287.36,
       "potencia": [
        [
         "Potencia contratada",
-        6351.83
+        6487.94
        ],
        [
         "Potencia adquirida",
-        12061.0
+        13570.83
        ]
       ],
       "energia": {
-       "pico": 160.841,
-       "resto": 155.604,
-       "valle": 154.605
+       "pico": 173.008,
+       "resto": 167.477,
+       "valle": 166.422
       }
      },
      {
@@ -3935,21 +3935,21 @@
       "tension": "AT",
       "desde_kw": 300,
       "hasta_kw": null,
-      "fijo": 212729.08,
+      "fijo": 217287.36,
       "potencia": [
        [
         "Potencia contratada",
-        1668.57
+        1704.32
        ],
        [
         "Potencia adquirida",
-        11002.98
+        12380.37
        ]
       ],
       "energia": {
-       "pico": 154.239,
-       "resto": 149.217,
-       "valle": 148.259
+       "pico": 165.907,
+       "resto": 160.603,
+       "valle": 159.591
       }
      }
     ]
@@ -3966,7 +3966,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 1826.26
+      "valor": 1865.4
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -3976,7 +3976,7 @@
       "concepto": "Energía",
       "tramo": "todo el consumo",
       "unidad": "$/kWh",
-      "valor": 161.157
+      "valor": 167.804
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -3986,7 +3986,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 3833.37
+      "valor": 3915.51
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -3996,7 +3996,7 @@
       "concepto": "Energía",
       "tramo": "todo el consumo",
       "unidad": "$/kWh",
-      "valor": 161.751
+      "valor": 168.411
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -4006,7 +4006,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 12547.86
+      "valor": 12816.73
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -4016,7 +4016,7 @@
       "concepto": "Energía",
       "tramo": "todo el consumo",
       "unidad": "$/kWh",
-      "valor": 174.362
+      "valor": 181.292
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -4026,7 +4026,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 20462.33
+      "valor": 20900.79
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -4036,7 +4036,7 @@
       "concepto": "Energía",
       "tramo": "todo el consumo",
       "unidad": "$/kWh",
-      "valor": 178.624
+      "valor": 185.646
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -4046,7 +4046,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 44243.15
+      "valor": 45191.17
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -4056,7 +4056,7 @@
       "concepto": "Energía",
       "tramo": "todo el consumo",
       "unidad": "$/kWh",
-      "valor": 191.552
+      "valor": 198.851
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -4066,7 +4066,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 67136.17
+      "valor": 68574.74
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -4076,7 +4076,7 @@
       "concepto": "Energía",
       "tramo": "todo el consumo",
       "unidad": "$/kWh",
-      "valor": 209.094
+      "valor": 216.769
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4086,7 +4086,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 53714.99
+      "valor": 54865.98
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4096,7 +4096,7 @@
       "concepto": "Potencia contratada",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 19467.86
+      "valor": 19885.01
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4106,7 +4106,7 @@
       "concepto": "Potencia adquirida",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 11229.47
+      "valor": 12635.21
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4116,7 +4116,7 @@
       "concepto": "Energía",
       "tramo": "todo el consumo",
       "unidad": "$/kWh",
-      "valor": 148.887
+      "valor": 154.812
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4126,7 +4126,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 212729.08
+      "valor": 217287.36
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4136,7 +4136,7 @@
       "concepto": "Potencia contratada",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 14699.73
+      "valor": 15014.71
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4146,7 +4146,7 @@
       "concepto": "Potencia adquirida",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 10636.3
+      "valor": 11967.78
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4156,7 +4156,7 @@
       "concepto": "Energía",
       "tramo": "pico",
       "unidad": "$/kWh",
-      "valor": 153.011
+      "valor": 158.984
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4166,7 +4166,7 @@
       "concepto": "Energía",
       "tramo": "resto",
       "unidad": "$/kWh",
-      "valor": 148.101
+      "valor": 154.017
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4176,7 +4176,7 @@
       "concepto": "Energía",
       "tramo": "valle",
       "unidad": "$/kWh",
-      "valor": 147.165
+      "valor": 153.07
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4186,7 +4186,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 212729.08
+      "valor": 217287.36
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4196,7 +4196,7 @@
       "concepto": "Potencia contratada",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 6351.83
+      "valor": 6487.94
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4206,7 +4206,7 @@
       "concepto": "Potencia adquirida",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 12061.0
+      "valor": 13570.83
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4216,7 +4216,7 @@
       "concepto": "Energía",
       "tramo": "pico",
       "unidad": "$/kWh",
-      "valor": 145.415
+      "valor": 151.091
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4226,7 +4226,7 @@
       "concepto": "Energía",
       "tramo": "resto",
       "unidad": "$/kWh",
-      "valor": 140.748
+      "valor": 146.371
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4236,7 +4236,7 @@
       "concepto": "Energía",
       "tramo": "valle",
       "unidad": "$/kWh",
-      "valor": 139.858
+      "valor": 145.47
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4246,7 +4246,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 212729.08
+      "valor": 217287.36
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4256,7 +4256,7 @@
       "concepto": "Potencia contratada",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 1668.57
+      "valor": 1704.32
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4266,7 +4266,7 @@
       "concepto": "Potencia adquirida",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 11002.98
+      "valor": 12380.37
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4276,7 +4276,7 @@
       "concepto": "Energía",
       "tramo": "pico",
       "unidad": "$/kWh",
-      "valor": 139.446
+      "valor": 144.889
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4286,7 +4286,7 @@
       "concepto": "Energía",
       "tramo": "resto",
       "unidad": "$/kWh",
-      "valor": 134.971
+      "valor": 140.363
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4296,7 +4296,7 @@
       "concepto": "Energía",
       "tramo": "valle",
       "unidad": "$/kWh",
-      "valor": 134.118
+      "valor": 139.5
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4306,7 +4306,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 212729.08
+      "valor": 217287.36
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4316,7 +4316,7 @@
       "concepto": "Potencia contratada",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 14699.73
+      "valor": 15014.71
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4326,7 +4326,7 @@
       "concepto": "Potencia adquirida",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 10636.3
+      "valor": 11967.78
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4336,7 +4336,7 @@
       "concepto": "Energía",
       "tramo": "pico",
       "unidad": "$/kWh",
-      "valor": 169.243
+      "valor": 182.046
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4346,7 +4346,7 @@
       "concepto": "Energía",
       "tramo": "resto",
       "unidad": "$/kWh",
-      "valor": 163.733
+      "valor": 176.226
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4356,7 +4356,7 @@
       "concepto": "Energía",
       "tramo": "valle",
       "unidad": "$/kWh",
-      "valor": 162.681
+      "valor": 175.115
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4366,7 +4366,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 212729.08
+      "valor": 217287.36
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4376,7 +4376,7 @@
       "concepto": "Potencia contratada",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 6351.83
+      "valor": 6487.94
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4386,7 +4386,7 @@
       "concepto": "Potencia adquirida",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 12061.0
+      "valor": 13570.83
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4396,7 +4396,7 @@
       "concepto": "Energía",
       "tramo": "pico",
       "unidad": "$/kWh",
-      "valor": 160.841
+      "valor": 173.008
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4406,7 +4406,7 @@
       "concepto": "Energía",
       "tramo": "resto",
       "unidad": "$/kWh",
-      "valor": 155.604
+      "valor": 167.477
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4416,7 +4416,7 @@
       "concepto": "Energía",
       "tramo": "valle",
       "unidad": "$/kWh",
-      "valor": 154.605
+      "valor": 166.422
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4426,7 +4426,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/mes",
-      "valor": 212729.08
+      "valor": 217287.36
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4436,7 +4436,7 @@
       "concepto": "Potencia contratada",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 1668.57
+      "valor": 1704.32
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4446,7 +4446,7 @@
       "concepto": "Potencia adquirida",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 11002.98
+      "valor": 12380.37
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4456,7 +4456,7 @@
       "concepto": "Energía",
       "tramo": "pico",
       "unidad": "$/kWh",
-      "valor": 154.239
+      "valor": 165.907
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4466,7 +4466,7 @@
       "concepto": "Energía",
       "tramo": "resto",
       "unidad": "$/kWh",
-      "valor": 149.217
+      "valor": 160.603
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -4476,7 +4476,7 @@
       "concepto": "Energía",
       "tramo": "valle",
       "unidad": "$/kWh",
-      "valor": 148.259
+      "valor": 159.591
      }
     ],
     "notas": [
@@ -5342,7 +5342,7 @@
     "extra: OK https://www.infoedes.com/wp-content/uploads/2026/09/EDES-Cuadro-Tarifario-Septiembre-1.pdf (2026-09, 5 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.infoedes.com/cuadro-tarifario/",
@@ -6980,7 +6980,7 @@
     "extra: OK https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202609/IF-2026-27778457-GDEBA-GMOCEBA.pdf (2026-09, 4 tablas)",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.edeaweb.com.ar/cuadro-tarifario/",
@@ -8732,7 +8732,7 @@
     ]
    },
    "desactualizado": true,
-   "ultimo_intento": "2026-12-01T11:14:33+00:00",
+   "ultimo_intento": "2026-12-02T11:09:59+00:00",
    "regulador": {
     "sigla": "OCEBA",
     "nombre": "Organismo de Control de Energía Eléctrica de la Provincia de Buenos Aires",
@@ -9598,7 +9598,7 @@
     "extra: OK https://www.edensa.com.ar/wp-content/uploads/2026/09/EDEN-Cuadro-Tarifario-Septiembre.pdf (2026-09, 5 tablas)",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.edensa.com.ar/cuadro-tarifario/",
@@ -10521,7 +10521,7 @@
     "known: OK https://www.ecsapem.com.ar/uploads/Cuadro_Tarifario_Octubre_2026_NO_SUBSIDIADO_Res_DP_341_26_6645b45857.pdf (2026-10, 1 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.ecsapem.com.ar/organization/rates"
@@ -14117,7 +14117,7 @@
     "primary: OK https://www.secheep.gob.ar/downloads/paginas/cuadros-tarifarios/Anexo-I-y-II-Cuadro-Tarifario-de-aplicacion-y-sin-subsidio-Noviembre-2026.pdf (2026-11, 9 tablas)",
     "se: ningún archivo descargable (9 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.secheep.gob.ar/cuadros-tarifarios.html"
@@ -15317,7 +15317,7 @@
    "intentos": [
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [],
     "nota": "La tabla de fuentes de referencia lista a DGSP como observación, sin links oficiales."
@@ -15346,16 +15346,16 @@
    "nota": "",
    "estado": "ok",
    "documento": {
-    "url": "https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-30102026-aplicacion-011126.pdf",
-    "titulo": "Cuadro tarifario EPEC noviembre 2026 (publicado 30/10/2026)",
-    "pagina": null,
+    "url": "https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-01122026-aplicacion-011226.pdf",
+    "titulo": "Cuadro tarifario EPEC (publicado 01/12/2026, aplicación 01/12/2026)",
+    "pagina": "https://www.epec.com.ar/cuadro-tarifario",
     "origen": "Distribuidora",
     "tipo": "pdf",
-    "sha256": "ac5f061eae3b398f2958f15c7454b72a65441e51ab6fb3939a65dac21d92bd6b",
-    "bytes": 571817,
+    "sha256": "c4fc3a7c8a41c75a4be9304e1550b599ba794d4da616155483fcedfacd3dc73f",
+    "bytes": 568756,
     "via": "fuente oficial de referencia"
    },
-   "vigencia": "CUADRO TARIFARIO EPEC - NOVIEMBRE 2026",
+   "vigencia": "CUADRO TARIFARIO EPEC - DICIEMBRE 2026",
    "tablas": [
     {
      "titulo": "Tarifa Nº 1 - Residencial",
@@ -15374,7 +15374,7 @@
        "concepto": "Por cada kWh consumido",
        "unidad": "$/kWh",
        "valores": [
-        115.60184
+        116.11928
        ],
        "columnas": null
       },
@@ -15392,7 +15392,7 @@
        "concepto": "Los primeros 120 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        143.22182
+        143.73925
        ],
        "columnas": null
       },
@@ -15401,7 +15401,7 @@
        "concepto": "Los siguientes 30 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        189.23116
+        189.74859
        ],
        "columnas": null
       },
@@ -15410,7 +15410,7 @@
        "concepto": "Los siguientes 50 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        189.23116
+        189.74859
        ],
        "columnas": null
       },
@@ -15419,7 +15419,7 @@
        "concepto": "Los siguientes 100 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        287.21252
+        189.74859
        ],
        "columnas": null
       },
@@ -15428,7 +15428,7 @@
        "concepto": "El excedente de 300 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        287.21252
+        287.05559
        ],
        "columnas": null
       },
@@ -15446,7 +15446,7 @@
        "concepto": "Los primeros 120 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        171.34513
+        171.86256
        ],
        "columnas": null
       },
@@ -15455,7 +15455,7 @@
        "concepto": "Los siguientes 30 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        219.13451
+        219.65194
        ],
        "columnas": null
       },
@@ -15464,7 +15464,7 @@
        "concepto": "Los siguientes 50 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        219.13451
+        219.65194
        ],
        "columnas": null
       },
@@ -15473,7 +15473,7 @@
        "concepto": "Los siguientes 100 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        317.11587
+        219.65194
        ],
        "columnas": null
       },
@@ -15482,7 +15482,7 @@
        "concepto": "El excedente de 300 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        317.11587
+        316.95894
        ],
        "columnas": null
       },
@@ -15500,7 +15500,7 @@
        "concepto": "Los primeros 120 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        193.85123
+        194.36867
        ],
        "columnas": null
       },
@@ -15509,7 +15509,7 @@
        "concepto": "Los siguientes 30 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        247.95736
+        248.47479
        ],
        "columnas": null
       },
@@ -15518,7 +15518,7 @@
        "concepto": "Los siguientes 50 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        247.95736
+        248.47479
        ],
        "columnas": null
       },
@@ -15527,7 +15527,7 @@
        "concepto": "Los siguientes 100 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        345.93872
+        248.47479
        ],
        "columnas": null
       },
@@ -15536,7 +15536,7 @@
        "concepto": "El excedente de 300 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        345.93872
+        345.78179
        ],
        "columnas": null
       },
@@ -15554,7 +15554,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        116.31547
+        116.82362
        ],
        "columnas": null
       },
@@ -15563,7 +15563,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        78.5793
+        79.10211
        ],
        "columnas": null
       },
@@ -15572,7 +15572,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        115.37895
+        115.89922
        ],
        "columnas": null
       },
@@ -15590,7 +15590,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        189.94479
+        190.45293
        ],
        "columnas": null
       },
@@ -15599,7 +15599,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        92.38929
+        92.9121
        ],
        "columnas": null
       },
@@ -15608,7 +15608,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        189.00826
+        189.52854
        ],
        "columnas": null
       },
@@ -15617,7 +15617,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        189.94479
+        190.45293
        ],
        "columnas": null
       },
@@ -15626,7 +15626,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        115.39396
+        115.91677
        ],
        "columnas": null
       },
@@ -15635,7 +15635,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        189.00826
+        189.52854
        ],
        "columnas": null
       },
@@ -15644,7 +15644,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        189.94479
+        190.45293
        ],
        "columnas": null
       },
@@ -15653,7 +15653,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        115.39396
+        115.91677
        ],
        "columnas": null
       },
@@ -15662,7 +15662,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        189.00826
+        189.52854
        ],
        "columnas": null
       },
@@ -15671,7 +15671,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        290.06704
+        190.45293
        ],
        "columnas": null
       },
@@ -15680,7 +15680,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        212.17029
+        115.91677
        ],
        "columnas": null
       },
@@ -15689,7 +15689,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        286.32095
+        189.52854
        ],
        "columnas": null
       },
@@ -15698,7 +15698,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        290.06704
+        289.87295
        ],
        "columnas": null
       },
@@ -15707,7 +15707,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        212.17029
+        212.03485
        ],
        "columnas": null
       },
@@ -15716,7 +15716,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        286.32095
+        286.17537
        ],
        "columnas": null
       },
@@ -15725,7 +15725,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        290.06704
+        289.87295
        ],
        "columnas": null
       },
@@ -15734,7 +15734,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        285.6058
+        285.47037
        ],
        "columnas": null
       },
@@ -15743,7 +15743,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        286.32095
+        286.17537
        ],
        "columnas": null
       },
@@ -15761,7 +15761,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        219.84813
+        220.35628
        ],
        "columnas": null
       },
@@ -15770,7 +15770,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        106.45095
+        106.97376
        ],
        "columnas": null
       },
@@ -15779,7 +15779,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        218.91161
+        219.43188
        ],
        "columnas": null
       },
@@ -15788,7 +15788,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        219.84813
+        220.35628
        ],
        "columnas": null
       },
@@ -15797,7 +15797,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        130.34564
+        130.86845
        ],
        "columnas": null
       },
@@ -15806,7 +15806,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        218.91161
+        219.43188
        ],
        "columnas": null
       },
@@ -15815,7 +15815,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        219.84813
+        220.35628
        ],
        "columnas": null
       },
@@ -15824,7 +15824,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        130.34564
+        130.86845
        ],
        "columnas": null
       },
@@ -15833,7 +15833,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        218.91161
+        219.43188
        ],
        "columnas": null
       },
@@ -15842,7 +15842,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        319.97039
+        220.35628
        ],
        "columnas": null
       },
@@ -15851,7 +15851,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        227.12196
+        130.86845
        ],
        "columnas": null
       },
@@ -15860,7 +15860,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        316.2243
+        219.43188
        ],
        "columnas": null
       },
@@ -15869,7 +15869,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        319.97039
+        319.7763
        ],
        "columnas": null
       },
@@ -15878,7 +15878,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        227.12196
+        226.98653
        ],
        "columnas": null
       },
@@ -15887,7 +15887,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        316.2243
+        316.07871
        ],
        "columnas": null
       },
@@ -15896,7 +15896,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        319.97039
+        319.7763
        ],
        "columnas": null
       },
@@ -15905,7 +15905,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        315.50915
+        315.37371
        ],
        "columnas": null
       },
@@ -15914,7 +15914,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        316.2243
+        316.07871
        ],
        "columnas": null
       },
@@ -15932,7 +15932,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        248.67098
+        249.17913
        ],
        "columnas": null
       },
@@ -15941,7 +15941,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        117.704
+        118.22681
        ],
        "columnas": null
       },
@@ -15950,7 +15950,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        247.73446
+        248.25473
        ],
        "columnas": null
       },
@@ -15959,7 +15959,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        248.67098
+        249.17913
        ],
        "columnas": null
       },
@@ -15968,7 +15968,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        144.75706
+        145.27987
        ],
        "columnas": null
       },
@@ -15977,7 +15977,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        247.73446
+        248.25473
        ],
        "columnas": null
       },
@@ -15986,7 +15986,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        248.67098
+        249.17913
        ],
        "columnas": null
       },
@@ -15995,7 +15995,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        144.75706
+        145.27987
        ],
        "columnas": null
       },
@@ -16004,7 +16004,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        247.73446
+        248.25473
        ],
        "columnas": null
       },
@@ -16013,7 +16013,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        348.79324
+        249.17913
        ],
        "columnas": null
       },
@@ -16022,7 +16022,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        241.53339
+        145.27987
        ],
        "columnas": null
       },
@@ -16031,7 +16031,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        345.04715
+        248.25473
        ],
        "columnas": null
       },
@@ -16040,7 +16040,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        348.79324
+        348.59915
        ],
        "columnas": null
       },
@@ -16049,7 +16049,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        241.53339
+        241.39795
        ],
        "columnas": null
       },
@@ -16058,7 +16058,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        345.04715
+        344.90156
        ],
        "columnas": null
       },
@@ -16067,7 +16067,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        348.79324
+        348.59915
        ],
        "columnas": null
       },
@@ -16076,7 +16076,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        344.332
+        344.19656
        ],
        "columnas": null
       },
@@ -16085,7 +16085,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        345.04715
+        344.90156
        ],
        "columnas": null
       },
@@ -16094,7 +16094,7 @@
        "concepto": "Por 200 kWh al mes",
        "unidad": "$/kWh",
        "valores": [
-        25047.5995
+        25151.0864
        ],
        "columnas": null
       },
@@ -16112,7 +16112,7 @@
        "concepto": "Por cada kWh consumido",
        "unidad": "$/kWh",
        "valores": [
-        222.94537
+        222.78843
        ],
        "columnas": null
       },
@@ -16130,7 +16130,7 @@
        "concepto": "Los primeros 120 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        254.09588
+        253.93894
        ],
        "columnas": null
       },
@@ -16139,7 +16139,7 @@
        "concepto": "El excedente de 120 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        305.98638
+        305.82945
        ],
        "columnas": null
       },
@@ -16157,7 +16157,7 @@
        "concepto": "Los primeros 120 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        285.81406
+        285.65713
        ],
        "columnas": null
       },
@@ -16166,7 +16166,7 @@
        "concepto": "El excedente de 120 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        339.71214
+        339.55521
        ],
        "columnas": null
       },
@@ -16184,7 +16184,7 @@
        "concepto": "Los primeros 120 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        311.19702
+        311.04009
        ],
        "columnas": null
       },
@@ -16193,7 +16193,7 @@
        "concepto": "El excedente de 120 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        372.21929
+        372.06235
        ],
        "columnas": null
       },
@@ -16211,7 +16211,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        225.79988
+        225.60579
        ],
        "columnas": null
       },
@@ -16220,7 +16220,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        180.03671
+        179.90127
        ],
        "columnas": null
       },
@@ -16229,7 +16229,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        222.05379
+        221.90821
        ],
        "columnas": null
       },
@@ -16247,7 +16247,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        308.8409
+        308.64681
        ],
        "columnas": null
       },
@@ -16256,7 +16256,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        195.61196
+        195.47653
        ],
        "columnas": null
       },
@@ -16265,7 +16265,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        305.09481
+        304.94923
        ],
        "columnas": null
       },
@@ -16274,7 +16274,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        308.8409
+        308.64681
        ],
        "columnas": null
       },
@@ -16283,7 +16283,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        221.55722
+        221.42178
        ],
        "columnas": null
       },
@@ -16292,7 +16292,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        305.09481
+        304.94923
        ],
        "columnas": null
       },
@@ -16301,7 +16301,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        308.8409
+        308.64681
        ],
        "columnas": null
       },
@@ -16310,7 +16310,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        304.37966
+        304.24423
        ],
        "columnas": null
       },
@@ -16319,7 +16319,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        305.09481
+        304.94923
        ],
        "columnas": null
       },
@@ -16337,7 +16337,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        342.56666
+        342.37257
        ],
        "columnas": null
       },
@@ -16346,7 +16346,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        211.47106
+        211.33562
        ],
        "columnas": null
       },
@@ -16355,7 +16355,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        338.82057
+        338.67498
        ],
        "columnas": null
       },
@@ -16364,7 +16364,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        342.56666
+        342.37257
        ],
        "columnas": null
       },
@@ -16373,7 +16373,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        238.4201
+        238.28466
        ],
        "columnas": null
       },
@@ -16382,7 +16382,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        338.82057
+        338.67498
        ],
        "columnas": null
       },
@@ -16391,7 +16391,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        342.56666
+        342.37257
        ],
        "columnas": null
       },
@@ -16400,7 +16400,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        338.10542
+        337.96998
        ],
        "columnas": null
       },
@@ -16409,7 +16409,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        338.82057
+        338.67498
        ],
        "columnas": null
       },
@@ -16427,7 +16427,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        375.0738
+        374.87971
        ],
        "columnas": null
       },
@@ -16436,7 +16436,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        224.16254
+        224.0271
        ],
        "columnas": null
       },
@@ -16445,7 +16445,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        371.32772
+        371.18213
        ],
        "columnas": null
       },
@@ -16454,7 +16454,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        375.0738
+        374.87971
        ],
        "columnas": null
       },
@@ -16463,7 +16463,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        254.67367
+        254.53823
        ],
        "columnas": null
       },
@@ -16472,7 +16472,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        371.32772
+        371.18213
        ],
        "columnas": null
       },
@@ -16481,7 +16481,7 @@
        "concepto": "En Horario de Pico",
        "unidad": null,
        "valores": [
-        375.0738
+        374.87971
        ],
        "columnas": null
       },
@@ -16490,7 +16490,7 @@
        "concepto": "En Horario de Valle",
        "unidad": null,
        "valores": [
-        370.61256
+        370.47713
        ],
        "columnas": null
       },
@@ -16499,7 +16499,7 @@
        "concepto": "En Horario de Horas Restantes",
        "unidad": null,
        "valores": [
-        371.32772
+        371.18213
        ],
        "columnas": null
       },
@@ -16526,7 +16526,7 @@
        "concepto": "Por 200 kWh al mes",
        "unidad": "$/kWh",
        "valores": [
-        46762.6537
+        46731.2667
        ],
        "columnas": null
       },
@@ -16544,7 +16544,7 @@
        "concepto": "Los primeros 150 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        78.98098
+        79.49842
        ],
        "columnas": null
       },
@@ -16553,7 +16553,7 @@
        "concepto": "Los siguientes 50 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        189.23116
+        189.74859
        ],
        "columnas": null
       },
@@ -16562,7 +16562,7 @@
        "concepto": "Los siguientes 100 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        287.21252
+        189.74859
        ],
        "columnas": null
       },
@@ -16571,7 +16571,7 @@
        "concepto": "El excedente de 300 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        287.21252
+        287.05559
        ],
        "columnas": null
       },
@@ -16580,7 +16580,7 @@
        "concepto": "Los primeros 150 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        78.98098
+        79.49842
        ],
        "columnas": null
       },
@@ -16589,7 +16589,7 @@
        "concepto": "Los siguientes 50 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        219.13451
+        219.65194
        ],
        "columnas": null
       },
@@ -16598,7 +16598,7 @@
        "concepto": "Los siguientes 100 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        317.11587
+        219.65194
        ],
        "columnas": null
       },
@@ -16607,7 +16607,7 @@
        "concepto": "El excedente de 300 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        317.11587
+        316.95894
        ],
        "columnas": null
       },
@@ -16616,7 +16616,7 @@
        "concepto": "Los primeros 150 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        78.98098
+        79.49842
        ],
        "columnas": null
       },
@@ -16625,7 +16625,7 @@
        "concepto": "Los siguientes 50 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        247.95736
+        248.47479
        ],
        "columnas": null
       },
@@ -16634,7 +16634,7 @@
        "concepto": "Los siguientes 100 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        345.93872
+        248.47479
        ],
        "columnas": null
       },
@@ -16643,7 +16643,7 @@
        "concepto": "El excedente de 300 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        345.93872
+        345.78179
        ],
        "columnas": null
       },
@@ -16661,7 +16661,7 @@
        "concepto": "Los primeros 150 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        42.36013
+        42.87756
        ],
        "columnas": null
       },
@@ -16670,7 +16670,7 @@
        "concepto": "Los siguientes 50 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        189.23116
+        189.74859
        ],
        "columnas": null
       },
@@ -16679,7 +16679,7 @@
        "concepto": "Los siguientes 100 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        287.21252
+        189.74859
        ],
        "columnas": null
       },
@@ -16688,7 +16688,7 @@
        "concepto": "El excedente de 300 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        287.21252
+        287.05559
        ],
        "columnas": null
       },
@@ -16697,7 +16697,7 @@
        "concepto": "Los primeros 150 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        42.36013
+        42.87756
        ],
        "columnas": null
       },
@@ -16706,7 +16706,7 @@
        "concepto": "Los siguientes 50 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        219.13451
+        219.65194
        ],
        "columnas": null
       },
@@ -16715,7 +16715,7 @@
        "concepto": "Los siguientes 100 kWh por mes",
        "unidad": "$/kWh",
        "valores": [
-        317.11587
+        219.65194
        ],
        "columnas": null
       }
@@ -16726,11 +16726,11 @@
    "intentos": [
     "primary: LookupError: sin enlaces candidatos en https://www.epec.com.ar/cuadro-tarifario",
     "known: OK https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-02102026-aplicacion-011026.pdf (2026-10, 1 tablas)",
-    "extra: LookupError: EPEC: no se encontró el PDF del cuadro para este mes ni el siguiente",
+    "extra: OK https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-01122026-aplicacion-011226.pdf (2026-12, 1 tablas)",
     "extra: OK https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-30102026-aplicacion-011126.pdf (2026-11, 1 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.epec.com.ar/informacion-comercial/grandes-clientes",
@@ -16743,7 +16743,7 @@
    "texto": true,
    "escaneado": false,
    "ocr": false,
-   "periodo_documento": "2026-11",
+   "periodo_documento": "2026-12",
    "candidatos": [
     {
      "url": "https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-02102026-aplicacion-011026.pdf",
@@ -16754,12 +16754,20 @@
      "usado": false
     },
     {
+     "url": "https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-01122026-aplicacion-011226.pdf",
+     "titulo": "Cuadro tarifario EPEC (publicado 01/12/2026, aplicación 01/12/2026)",
+     "origen": "Distribuidora",
+     "periodo": "2026-12",
+     "valores": true,
+     "usado": true
+    },
+    {
      "url": "https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-30102026-aplicacion-011126.pdf",
      "titulo": "Cuadro tarifario EPEC noviembre 2026 (publicado 30/10/2026)",
      "origen": "Distribuidora",
      "periodo": "2026-11",
      "valores": true,
-     "usado": true
+     "usado": false
     }
    ],
    "archivo_nacional": {
@@ -16777,7 +16785,7 @@
      "resultado": "sin_archivo"
     }
    },
-   "mes_referencia": "2026-11",
+   "mes_referencia": "2026-12",
    "mes_referencia_origen": "vigencia",
    "regulador": {
     "sigla": "ERSeP",
@@ -16797,7 +16805,7 @@
       "escalones": [
        [
         null,
-        222.94537
+        222.78843
        ]
       ]
      },
@@ -16808,11 +16816,11 @@
       "escalones": [
        [
         120,
-        254.09588
+        253.93894
        ],
        [
         null,
-        305.98638
+        305.82945
        ]
       ]
      },
@@ -16823,11 +16831,11 @@
       "escalones": [
        [
         120,
-        285.81406
+        285.65713
        ],
        [
         null,
-        339.71214
+        339.55521
        ]
       ]
      },
@@ -16838,11 +16846,11 @@
       "escalones": [
        [
         120,
-        311.19702
+        311.04009
        ],
        [
         null,
-        372.21929
+        372.06235
        ]
       ]
      }
@@ -16852,10 +16860,10 @@
    "demanda": null,
    "simulador_ocr": null,
    "inyeccion": {
-    "residencial": 115.78627,
+    "residencial": 114.52622,
     "detalle": "«Por cada kWh inyectado - Residenciales Sin Subsidio Energético Focalizado»",
     "unidad": "$/kWh",
-    "documento": "https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-30102026-aplicacion-011126.pdf"
+    "documento": "https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-01122026-aplicacion-011226.pdf"
    },
    "normalizado": {
     "filas": [
@@ -16877,7 +16885,7 @@
       "concepto": "Energía",
       "tramo": "todo el consumo",
       "unidad": "$/kWh",
-      "valor": 222.94537
+      "valor": 222.78843
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -16897,7 +16905,7 @@
       "concepto": "Energía",
       "tramo": "primeros 120 kWh/mes",
       "unidad": "$/kWh",
-      "valor": 254.09588
+      "valor": 253.93894
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -16907,7 +16915,7 @@
       "concepto": "Energía",
       "tramo": "excedente de 120 kWh/mes",
       "unidad": "$/kWh",
-      "valor": 305.98638
+      "valor": 305.82945
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -16927,7 +16935,7 @@
       "concepto": "Energía",
       "tramo": "primeros 120 kWh/mes",
       "unidad": "$/kWh",
-      "valor": 285.81406
+      "valor": 285.65713
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -16937,7 +16945,7 @@
       "concepto": "Energía",
       "tramo": "excedente de 120 kWh/mes",
       "unidad": "$/kWh",
-      "valor": 339.71214
+      "valor": 339.55521
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -16957,7 +16965,7 @@
       "concepto": "Energía",
       "tramo": "primeros 120 kWh/mes",
       "unidad": "$/kWh",
-      "valor": 311.19702
+      "valor": 311.04009
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -16967,7 +16975,7 @@
       "concepto": "Energía",
       "tramo": "excedente de 120 kWh/mes",
       "unidad": "$/kWh",
-      "valor": 372.21929
+      "valor": 372.06235
      }
     ],
     "notas": [
@@ -18681,7 +18689,7 @@
     "extra: OK https://www.dpec.com.ar/es/articulo/1500/descarga/184/Anexo-BO-29570-15-10-2026---EPRE-Dpec-pass-throughSEP-OCT2026pdf (2026-10, 0 tablas)",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.dpec.com.ar/1500/Cuadro-Tarifario"
@@ -19362,7 +19370,7 @@
     "primary: OK https://epre.gov.ar/web/wp-content/uploads/2026/11/resolucion-epre-184-26-anexo1.xlsx (2026-12, 4 tablas)",
     "se: ningún archivo descargable (4 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [],
     "nota": "El SharePoint de ENERSA no permite descargar el PDF sin iniciar sesión; el EPRE publica la misma resolución."
@@ -19586,7 +19594,7 @@
     "nota": "No se localizó un sitio web propio del EROSP.",
     "fuente": "https://www.argentina.gob.ar/energia/entes-reguladores-provinciales-de-energia-electrica-y-gas-natural"
    },
-   "ultimo_intento": "2026-12-01T11:14:33+00:00",
+   "ultimo_intento": "2026-12-02T11:09:59+00:00",
    "ultimo_intento_fallido": true,
    "inyeccion": null
   },
@@ -19994,7 +20002,7 @@
     "primary: OK https://www.ejesa.com.ar/info/pwa/blog/GetFile?fileId=UkgRLDps50w= (2026-10, 4 tablas)",
     "se: ningún archivo descargable (3 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.ejesa.com.ar/info/pwa/institucional/costos-del-servicio"
@@ -21340,7 +21348,7 @@
     "known: OK https://ejsedsa.com.ar/wp-content/uploads/2026/06/CT-EJSEDSA-WEB-_-Res-198-2026-_-Mayo-a-Octubre-2026.pdf (2026-10, 1 tablas)",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://ejsedsa.com.ar/wp-content/uploads/2026/06/CT-EJSEDSA-WEB-_-Res-198-2026-_-Mayo-a-Octubre-2026.pdf",
@@ -25277,7 +25285,7 @@
     "extra: OK docs/entregados/ape-res-42-26-usuarios-finales.pdf (2026-10, 16 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "docs/entregados/ape-res-41-26-cooperativas.pdf",
@@ -30647,7 +30655,7 @@
     "extra: OK https://www.edelar.com.ar/documentos/cuadro-tarifario.pdf (2026-04, 18 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.edelar.com.ar/clientes/pequenas-demandas",
@@ -31210,7 +31218,7 @@
     "primary: OK https://epremendoza.gob.ar/2019/informesT/cuadrosT-Vigentes/CT%20Res%20221-2026.pdf (2026-11, 2 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "pago_mensual": {
     "texto": "La factura presenta dos vencimientos, cada uno correspondiente a la mitad del monto total.",
     "url": "https://www.edemsa.com/informacion-comercial/"
@@ -32215,7 +32223,7 @@
     "extra: OK https://www.edeste.com.ar/assets/pdf/cuadro-tarifario/CT-Vigente.pdf (2026-08, 2 tablas)",
     "se: ningún archivo descargable (3 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "pago_mensual": {
     "texto": "La factura se encuentra desdoblada con 2 vencimientos, cada uno corresponde a una mitad del monto total.",
     "url": "https://www.edeste.com.ar/preguntasfrecuentes.html"
@@ -33210,7 +33218,7 @@
     "primary: OK https://www.boletindigital.misiones.gov.ar/boletines/16681.pdf (2026-08, 1 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.energiademisiones.com.ar/cuadros-tarifarios-vigentes/"
@@ -34576,7 +34584,7 @@
     "primary: OK https://www.epen.gov.ar/wp-content/uploads/2026/11/CT-consumos-09-2026.pdf (2026-09, 6 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.epen.gov.ar/index.php/cuadros-tarifarios/"
@@ -35480,7 +35488,7 @@
     "primary: OK https://www.edersa.com.ar/wp-content/uploads/2026/11/Cuadro-Tarifario-EdERSA-NOVIEMBRE-2026.pdf (2026-11, 1 tablas)",
     "se: ningún archivo descargable (4 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.edersa.com.ar/usuarios/cuadro-tarifario/"
@@ -35866,7 +35874,7 @@
     "extra: LookupError: sin enlaces candidatos en https://ente.gob.ar/cuadros-tarifarios/",
     "se: ningún archivo descargable (5 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.edesa.com.ar/cuadros-tarifarios/",
@@ -36552,7 +36560,7 @@
     "primary: OK https://www.naturgysj.com.ar/wp-content/uploads/2026/11/CT-01-11-2026-al-22-01-2027-ESJ.pdf (2027-01, 3 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "pago_mensual": {
     "texto": "Medición bimestral; se emiten dos facturas mensuales (cuota 1 y cuota 2) que en conjunto representan el costo total del período.",
     "url": "https://www.naturgysj.com.ar/info-util/preguntas-frecuentes/"
@@ -37801,11 +37809,11 @@
     }
    ],
    "intentos": [
-    "primary: HTTPError: 404 Client Error: Not Found for url: https://edesalenergia.com.ar/eener/cuadro_tarifario.html",
+    "primary: HTTPError: 403 Client Error: Forbidden for url: https://edesalenergia.com.ar/eener/cuadro_tarifario.html",
     "extra: OK docs/entregados/edesal-cuadro-tarifario-2026-09.pdf (2026-09, 3 tablas)",
     "se: ningún archivo descargable (9 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://oficinavirtualedesal.com.ar/ove/upload/CuadroTarifario.pdf"
@@ -38971,7 +38979,7 @@
     "extra: OK docs/entregados/spse-cuadro-tarifario-web-2026-11-04.pdf (2026-09, 5 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://spse.ar/atencion-cliente#cuadroTarifario"
@@ -39204,7 +39212,7 @@
     "primary: OK https://epe.santafe.gov.ar/institucional-api/download/cb6055c2-3e76-48ef-ad63-f8e0452a4183 (2026-11, 0 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [],
     "nota": "En las páginas de EPE hay que ir a Tarifas y después a Cuadro Tarifario (usuarios y grandes usuarios) o a Transparencia y después a Comparativas Tarifarias."
@@ -40348,9 +40356,9 @@
    ],
    "intentos": [
     "primary: OK https://www.edese.com.ar/public/assets/archivos/CuadroTarifarioVigente.pdf (2026-11, 5 tablas)",
-    "parser: ValueError: no se encontró la sección /T1 R Residencial/",
-    "extra: OK http://enrese.com.ar/cuadrostarifarios/CUADROTARIFARIOOctubre2026.pdf (2026-10, 0 tablas)",
-    "se: ningún archivo descargable (9 enlaces con error)"
+    "extra: OK http://enrese.com.ar/cuadrostarifarios/2026102Expte0531122026CTEperiodoNoviembre2026.pdf (2026-11, 7 tablas)",
+    "se: ningún archivo descargable (9 enlaces con error)",
+    "se mantiene el documento publicado (2026-11, texto extraíble): la fuente nueva es del mismo período y solo se lee por OCR"
    ],
    "verificado": "2026-12-01T11:14:33+00:00",
    "oficiales": {
@@ -41096,7 +41104,8 @@
      "Medianas y grandes demandas (T2 y T3): Límites de potencia del cuadro EDESE; el cuadro no tiene cargo fijo en T2/T3"
     ]
    },
-   "desactualizado": false
+   "desactualizado": false,
+   "ultimo_intento": "2026-12-02T11:09:59+00:00"
   },
   {
    "id": "dpe",
@@ -42054,7 +42063,7 @@
     "extra: OK https://drive.usercontent.google.com/download?id=1BsRmjbJiGuBky0H5a1-vjgWG8S95g8YW&export=download&confirm=t (2026-10, 14 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.dpe.com.ar/usuarios/cuadro_tarifario/",
@@ -43711,7 +43720,7 @@
     "primary: OK https://www.edetsa.com/info/pwa/blog/GetFile?fileId=gUDk5szwrI0= (sin fecha, 44 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-01T11:14:33+00:00",
+   "verificado": "2026-12-02T11:09:59+00:00",
    "oficiales": {
     "links": [
      "https://www.edetsa.com/info/pwa/institucional/costos-del-servicio",
