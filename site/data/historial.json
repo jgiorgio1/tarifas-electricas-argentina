@@ -43508,5 +43508,251 @@
     ]
    }
   ]
+ },
+ {
+  "id": "enersa",
+  "detectado": "2026-12-03T11:17:03+00:00",
+  "sha256": "6f6aa511346ccb81a0b9725b935b44cfa245f4efe54b85ea81f10cfcfdb20f13",
+  "url": "https://epre.gov.ar/web/wp-content/uploads/2026/12/resolucion-epre-204-26-anexo1.xlsx",
+  "titulo": "actualizacion-cuadro-tarifario-diciembre-2026",
+  "vigencia": "Vigente a partir del 1° de Diciembre de 2026 al 31 de Diciembre de 2026",
+  "tablas": [
+   {
+    "titulo": "T 1-R Uso residencial — Sin Subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo fijo (haya o no consumo)",
+      "unidad": "$/mes",
+      "valores": [
+       3279.44
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Primeros 100 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       247.26
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Siguientes 100 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       280.05
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Siguientes 100 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       324.39
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Excedente de 300 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       350.45
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T 1-R Uso residencial — Con Subsidio Provincial y Nacional",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo fijo (haya o no consumo)",
+      "unidad": "$/mes",
+      "valores": [
+       3082.68
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Primeros 100 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       118.95
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Siguientes 50 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       149.77
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Siguientes 50 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       149.77
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Siguientes 100 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       191.45
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Siguientes 70 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       226.06
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Excedente de 370 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       350.45
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T 1-R Uso residencial — Con Subsidio Nacional",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo fijo (haya o no consumo)",
+      "unidad": "$/mes",
+      "valores": [
+       3279.44
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Primeros 100 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       122.87
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Siguientes 50 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       155.66
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Siguientes 50 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       155.66
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Siguientes 100 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       200.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Siguientes 70 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       226.06
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Excedente de 370 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       350.45
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T 1-R Uso residencial — Electrodependientes",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo fijo (haya o no consumo)",
+      "unidad": "$/mes",
+      "valores": [
+       3279.44
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Primeros 100 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       67.67
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Siguientes 100 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       100.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Siguientes 100 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       144.8
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Excedente de 300 kWh/mes",
+      "unidad": "$/kWh",
+      "valores": [
+       170.86
+      ],
+      "columnas": null
+     }
+    ]
+   }
+  ]
  }
 ]

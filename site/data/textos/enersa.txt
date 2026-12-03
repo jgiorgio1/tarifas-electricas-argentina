@@ -1,5 +1,5 @@
 === Hoja: Anexo CT-T1-T2 ===
- |  |  | ANEXO |  |  |  |  |  |  |  | RESOLUCIÓN EPRE Nº 184/26
+ |  |  | ANEXO |  |  |  |  |  |  |  | RESOLUCIÓN EPRE Nº 204/26
  |  |  | CUADRO TARIFARIO PROVINCIAL
  |  |  | Vigente a partir del  1° de Diciembre de 2026 al 31 de Diciembre de 2026
 TARIFA 1 - PEQUEÑAS DEMANDAS |  |  | Residencial
@@ -8,44 +8,44 @@ TARIFA 1 - PEQUEÑAS DEMANDAS |  |  | Residencial
 T 1-R Uso residencial
  | Cargo fijo (haya o no consumo) $/mes |  | 3279.44 |  | Cargo fijo (haya o no consumo) $/mes | 3082.68 | 3082.68 | Cargo fijo (haya o no consumo) $/mes | 3279.44 | 3279.44 | Cargo fijo (haya o no consumo) $/mes | 3279.44
  | Cargo Variable por energía:       $/kWh |  |  |  | Cargo Variable por energía:          $/kWh |  |  | Cargo Variable por energía:          $/kWh |  |  | Cargo Variable por energía:          $/kWh
- | Primeros 100 kWh/mes |  | 247.3 |  | Primeros 100 kWh/mes | 159.98 | 159.98 | Primeros 100 kWh/mes | 163.91 | 163.91 | Primeros 100 kWh/mes | 67.67
- | Siguientes 100 kWh/mes |  | 280.09 |  | Siguientes 50 kWh/mes | 190.8 | 190.8 | Siguientes 50 kWh/mes | 196.7 | 196.7 | Siguientes 100 kWh/mes | 100.46
- | Siguientes 100 kWh/mes |  | 324.43 |  | Siguientes 50 kWh/mes | 190.8 | 190.8 | Siguientes 50 kWh/mes | 196.7 | 196.7 | Siguientes 100 kWh/mes | 144.8
- | Excedente de 300 kWh/mes |  | 350.49 |  | Siguientes 100 kWh/mes | 232.48 | 232.48 | Siguientes 100 kWh/mes | 241.04 | 241.04 | Excedente de 300 kWh/mes | 170.86
- |  |  |  |  | Siguientes 70 kWh/mes | 267.09 | 350.49 | Siguientes 70 kWh/mes | 267.09 | 350.49
- |  |  |  |  | Excedente de 370 kWh/mes | 350.49 | 350.49 | Excedente de 370 kWh/mes | 350.49 | 350.49
+ | Primeros 100 kWh/mes |  | 247.26 |  | Primeros 100 kWh/mes | 118.95 | 118.95 | Primeros 100 kWh/mes | 122.87 | 122.87 | Primeros 100 kWh/mes | 67.67
+ | Siguientes 100 kWh/mes |  | 280.05 |  | Siguientes 50 kWh/mes | 149.77 | 149.77 | Siguientes 50 kWh/mes | 155.66 | 155.66 | Siguientes 100 kWh/mes | 100.46
+ | Siguientes 100 kWh/mes |  | 324.39 |  | Siguientes 50 kWh/mes | 149.77 | 149.77 | Siguientes 50 kWh/mes | 155.66 | 155.66 | Siguientes 100 kWh/mes | 144.8
+ | Excedente de 300 kWh/mes |  | 350.45 |  | Siguientes 100 kWh/mes | 191.45 | 191.45 | Siguientes 100 kWh/mes | 200 | 200 | Excedente de 300 kWh/mes | 170.86
+ |  |  |  |  | Siguientes 70 kWh/mes | 226.06 | 350.45 | Siguientes 70 kWh/mes | 226.06 | 350.45
+ |  |  |  |  | Excedente de 370 kWh/mes | 350.45 | 350.45 | Excedente de 370 kWh/mes | 350.45 | 350.45
  |  |  | Sin Subsidio |  | Con Subsidio Provincial y Nacional |  |  | Con Subsidio Nacional |  |  | Electrodependientes
  |  |  |  |  |  | ZONA CÁLIDA1 | ZONA RESTO2 |  | ZONA CÁLIDA1 | ZONA RESTO2
 T 1-Rural Residencial
  | Cargo fijo (haya o no consumo) $/mes |  | 9085.69 |  | Cargo fijo (haya o no consumo) $/mes | 8540.55 | 8540.55 | Cargo fijo (haya o no consumo) $/mes | 9085.69 | 9085.69 | Cargo fijo (haya o no consumo) $/mes | 9085.69
  | Cargo Variable por energía:       $/kWh |  |  |  | Cargo Variable por energía:          $/kWh |  |  | Cargo Variable por energía:          $/kWh |  |  | Cargo Variable por energía:       $/kWh
- | Primeros 150 kWh/mes |  | 287.93 |  | Primeros 150 kWh/mes | 197.78 | 197.78 | Primeros 150 kWh/mes | 204.09 | 204.09 | Primeros 150 kWh/mes | 107.4
- | Siguientes 150 kWh/mes |  | 351.04 |  | Siguientes 50 kWh/mes | 257.1 | 257.1 | Siguientes 50 kWh/mes | 267.19 | 267.19 | Siguientes 150 kWh/mes | 170.51
- | Excedente de 300 kWh/mes |  | 419.39 |  | Siguientes 100 kWh/mes | 257.1 | 257.1 | Siguientes 100 kWh/mes | 267.19 | 267.19 | Excedente de 300 kWh/mes | 238.87
- |  |  |  |  | Siguientes 70 kWh/mes | 335.55 | 419.39 | Siguientes 70 kWh/mes | 335.55 | 419.39
- |  |  |  |  | Excedente de 370 kWh/mes | 419.39 | 419.39 | Excedente de 370 kWh/mes | 419.39 | 419.39
+ | Primeros 150 kWh/mes |  | 287.9 |  | Primeros 150 kWh/mes | 156.53 | 156.53 | Primeros 150 kWh/mes | 162.83 | 162.83 | Primeros 150 kWh/mes | 107.4
+ | Siguientes 150 kWh/mes |  | 351.01 |  | Siguientes 50 kWh/mes | 215.85 | 215.85 | Siguientes 50 kWh/mes | 225.94 | 225.94 | Siguientes 150 kWh/mes | 170.51
+ | Excedente de 300 kWh/mes |  | 419.37 |  | Siguientes 100 kWh/mes | 215.85 | 215.85 | Siguientes 100 kWh/mes | 225.94 | 225.94 | Excedente de 300 kWh/mes | 238.87
+ |  |  |  |  | Siguientes 70 kWh/mes | 294.29 | 419.37 | Siguientes 70 kWh/mes | 294.29 | 419.37
+ |  |  |  |  | Excedente de 370 kWh/mes | 419.37 | 419.37 | Excedente de 370 kWh/mes | 419.37 | 419.37
  |  |  | No Residencial
 T 1-Rural General |  |  | Sin Subsidio |  |  |  |  | T1-Entidades de Bien Público y Clubes de Barrio  Nacionales
  | Cargo fijo (haya o no consumo) $/mes |  | 9085.69 |  |  |  |  | Cargo fijo (haya o no consumo) $/mes | 9085.69
  | Cargo Variable por energía:       $/kWh |  |  |  |  |  |  | Cargo Variable por energía:       $/kWh
- | Primeros 150 kWh/mes |  | 324.86 |  |  |  |  | Primeros 150 kWh/mes | 204.09
- | Siguientes 150 kWh/mes |  | 387.97 |  |  |  |  | Siguientes 150 kWh/mes | 267.19
- | Excedente de 300 kWh/mes |  | 423.46 |  |  |  |  | Excedente de 300 kWh/mes | 335.55
+ | Primeros 150 kWh/mes |  | 328.21 |  |  |  |  | Primeros 150 kWh/mes | 162.83
+ | Siguientes 150 kWh/mes |  | 391.31 |  |  |  |  | Siguientes 150 kWh/mes | 225.94
+ | Excedente de 300 kWh/mes |  | 426.81 |  |  |  |  | Excedente de 300 kWh/mes | 294.29
 T 1-G Uso General |  |  | Sin Subsidio |  |  |  |  | T1-Entidades de Bien Público y Clubes de Barrio  Nacionales |  |  | Bomberos Voluntarios Nacionales
  | Cargo fijo (haya o no consumo) $/mes |  | 8094.11 |  |  |  |  | Cargo fijo (haya o no consumo) $/mes | 3279.44 |  | Cargo fijo (haya o no consumo) $/mes | 8094.11
  | Cargo Variable por energía:       $/kWh |  |  |  |  |  |  | Cargo Variable por energía:       $/kWh |  |  | Cargo Variable por energía:       $/kWh
- | Primeros 125 kWh/mes |  | 313.99 |  |  |  |  | Primeros 100 kWh/mes | 163.91 |  | Primeros 125 kWh/mes | 99.81
- | Siguientes 225 kWh/mes |  | 335.71 |  |  |  |  | Siguientes 100 kWh/mes | 196.7 |  | Siguientes 225 kWh/mes | 121.53
- | Excedente de 350 kWh/mes |  | 357.43 |  |  |  |  | Siguientes 100 kWh/mes | 241.04 |  | Excedente de 350 kWh/mes | 143.25
- |  |  |  |  |  |  |  | Excedente de 300 kWh/mes | 267.09
+ | Primeros 125 kWh/mes |  | 317.29 |  |  |  |  | Primeros 100 kWh/mes | 122.87 |  | Primeros 125 kWh/mes | 99.81
+ | Siguientes 225 kWh/mes |  | 339.01 |  |  |  |  | Siguientes 100 kWh/mes | 155.66 |  | Siguientes 225 kWh/mes | 121.53
+ | Excedente de 350 kWh/mes |  | 360.73 |  |  |  |  | Siguientes 100 kWh/mes | 200 |  | Excedente de 350 kWh/mes | 143.25
+ |  |  |  |  |  |  |  | Excedente de 300 kWh/mes | 226.06
 TARIFA 2 - MEDIANAS DEMANDAS |  |  | T2
  |  |  | Sin Subsidio |  | T2-Entidades de Bien Público y Clubes de Barrio  Nacionales
-Por capacidad de suministro contratada $/kW-mes |  |  | 24368.23 |  | 19185.67
- | Cargo Variable por energía:            $/kWh |  | 250.96 |  | 148.72
+Por capacidad de suministro contratada $/kW-mes |  |  | 24537.05 |  | 16636.6
+ | Cargo Variable por energía:            $/kWh |  | 253.71 |  | 116.54
 1:     Colón, Concordia, Diamante, Federal, Federación, Feliciano, La Paz, Nogoyá, Paraná, San Salvador, Tala, Uruguay  y Villaguay
 2:  Victoria, Gualeguay, Gualeguaychú, Islas del Ibicuy
 === Hoja: Anexo CT-T3-T4-T5 ===
- |  |  |  | ANEXO |  |  |  | RESOLUCIÓN EPRE Nº 184/26
+ |  |  |  | ANEXO |  |  |  | RESOLUCIÓN EPRE Nº 204/26
  |  |  |  | CUADRO TARIFARIO PROVINCIAL
  |  |  |  | Vigente a partir del  1° de Diciembre de 2026 al 31 de Diciembre de 2026
  |  |  |  |  | No Residencial
@@ -56,216 +56,216 @@ Por capacidad de suministro contratada en hs de punta |  |  |  | $/kW-mes |  |  
 Por capacidad de suministro contratada en hs fuera de punta
  | Por capacidad de suministro
 Por capacidad de suministro contratada en hs fuera de punta |  |  |  | $/kW-mes |  |  |  |  | 1839.22 | 1839.22
- | Cargo fijo por potencia adquirida |  |  | $/kW-mes |  |  |  |  | 11009.36 | 11009.36
+ | Cargo fijo por potencia adquirida |  |  | $/kW-mes |  |  |  |  | 11178 | 11178
  | Por consumo de energía |  |  | $/kWh
- |  | Período horas restantes |  |  |  |  |  |  | 150.94 | 166.82
- |  | Período horas de valle nocturno |  |  |  |  |  |  | 149.98 | 165.75
- |  | Período horas de punta |  |  |  |  |  |  | 155.93 | 172.42
+ |  | Período horas restantes |  |  |  |  |  |  | 153.24 | 175.81
+ |  | Período horas de valle nocturno |  |  |  |  |  |  | 152.27 | 174.68
+ |  | Período horas de punta |  |  |  |  |  |  | 158.28 | 181.72
 Vinculación Inferior en Alta Tensión
  | Cargo fijo |  |  | $/mes |  |  |  |  | 510683.21 | 510683.21
 Por capacidad de suministro contratada en hs de punta |  |  |  | $/kW-mes |  |  |  |  | 8056.49 | 8056.49
 Por capacidad de suministro contratada en hs fuera de punta |  |  |  | $/kW-mes |  |  |  |  | 8056.49 | 8056.49
- | Cargo fijo por potencia adquirida |  |  | $/kW-mes |  |  |  |  | 11333.49 | 11333.49
+ | Cargo fijo por potencia adquirida |  |  | $/kW-mes |  |  |  |  | 11507.09 | 11507.09
  | Por consumo de energía |  |  | $/kWh
- |  | Período horas restantes |  |  |  |  |  |  | 154.79 | 171.09
- |  | Período horas de valle nocturno |  |  |  |  |  |  | 153.82 | 169.99
- |  | Período horas de punta |  |  |  |  |  |  | 159.91 | 176.83
+ |  | Período horas restantes |  |  |  |  |  |  | 157.15 | 180.3
+ |  | Período horas de valle nocturno |  |  |  |  |  |  | 156.17 | 179.14
+ |  | Período horas de punta |  |  |  |  |  |  | 162.33 | 186.37
 Vinculación Inferior en Media Tensión
  | Cargo fijo |  |  | $/mes |  |  |  |  | 510683.21 | 510683.21
 Por capacidad de suministro contratada en hs de punta |  |  |  | $/kW-mes |  |  |  |  | 8056.49 | 8056.49
 Por capacidadde suministro contratada en hs fuera de punta |  |  |  | $/kW-mes |  |  |  |  | 8056.49 | 8056.49
- | Cargo fijo por potencia adquirida |  |  | $/kW-mes |  |  |  |  | 11333.49 | 11333.49
+ | Cargo fijo por potencia adquirida |  |  | $/kW-mes |  |  |  |  | 11507.09 | 11507.09
  | Por consumo de energía |  |  | $/kWh
- |  | Período horas restantes |  |  |  |  |  |  | 154.79 | 171.09
- |  | Período horas de valle nocturno |  |  |  |  |  |  | 153.82 | 169.99
- |  | Período horas de punta |  |  |  | Clubes de Barrio Nacionales |  |  | 159.91 | 176.83
+ |  | Período horas restantes |  |  |  |  |  |  | 157.15 | 180.3
+ |  | Período horas de valle nocturno |  |  |  |  |  |  | 156.17 | 179.14
+ |  | Período horas de punta |  |  |  | Clubes de Barrio Nacionales |  |  | 162.33 | 186.37
 Vinculación Inferior en Baja Tensión
  | Cargo fijo |  |  | $/mes |  | 160593.15 |  |  | 160593.15 | 160593.15
 Por capacidad de suministro contratada en hs de punta |  |  |  | $/kW-mes |  | 12575.33 |  |  | 12575.33 | 12575.33
 Por capacidadde suministro contratada en hs fuera de punta |  |  |  | $/kW-mes |  | 12575.33 |  |  | 12575.33 | 12575.33
- | Cargo fijo por potencia adquirida |  |  | $/kW-mes |  | 7079.98 |  |  | 13364.65 | 13364.65
+ | Cargo fijo por potencia adquirida |  |  | $/kW-mes |  | 3988.82 |  |  | 13569.37 | 13569.37
  | Por consumo de energía |  |  | $/kWh
- |  | Período horas restantes |  |  |  | 77.83 |  |  | 179.43 | 198.31
- |  | Período horas de valle nocturno |  |  |  | 77.4 |  |  | 178.3 | 197.04
- |  | Período horas de punta |  |  |  | 80.09 |  |  | 185.36 | 204.97
+ |  | Período horas restantes |  |  |  | 45.85 |  |  | 182.17 | 209
+ |  | Período horas de valle nocturno |  |  |  | 45.64 |  |  | 181.02 | 207.65
+ |  | Período horas de punta |  |  |  | 46.97 |  |  | 188.17 | 216.03
  |  |  |  |  | Residencial |  |  |  | No Residencial
 Usuario  Generador -  T1, T2 y T3 |  |  |  |  | Sin Subsidio Nacional | Con Subsidio Nacional |  |  | (<300 kW) | GUDIs (>= 300 kW)
-Credito por Energia Ingresada a la Red |  |  |  | $/kWh | 102.68 | 54.99 |  |  | 129.55 | 143.41
+Credito por Energia Ingresada a la Red |  |  |  | $/kWh | 101.57 | 30.87 |  |  | 130.9 | 150.59
 TARIFA 4 - ALUMBRADO PÚBLICO
  | T 4-AP1 Suministro de energía
- |  | Cargo variable por energía |  | $/kWh |  |  |  |  | 356.33
+ |  | Cargo variable por energía |  | $/kWh |  |  |  |  | 359.73
  |  |  |  |  | Residencial |  |  |  | No Residencial
 TARIFA 5 - OTROS DISTRIBUIDORES PROVINCIALES |  |  |  |  | Sin Subsidio Nacional | Con Subsidio Nacional |  | Electrodependientes(ED) | ( < 300 KW ) | GUDIs( >= 300 KW)
 Vinculación Superior
  | Cargo fijo |  |  | $/mes | 635622.98 | 635622.98 |  | 635622.98 | 635622.98 | 635622.98
  | Por potencia registrada en hs de punta |  |  | $/kW-mes | 1728.91 | 1728.91 |  | 1728.91 | 1728.91 | 1728.91
  | Por potencia registrada en hs fuera de punta |  |  | $/kW-mes | 1728.91 | 1728.91 |  | 1728.91 | 1728.91 | 1728.91
- | Cargo fijo por potencia adquirida |  |  | $/kW-mes | 10349.06 | 5482.46 |  | 615.86 | 10349.06 | 10349.06
+ | Cargo fijo por potencia adquirida |  |  | $/kW-mes | 10507.58 | 3088.79 |  | 615.86 | 10507.58 | 10507.58
  | Por consumo de energía |  |  | $/kWh
- |  | Período horas restantes |  |  | 112.93 | 61.54 |  | 0 | 141.88 | 156.82
- |  | Período horas de valle nocturno |  |  | 112.25 | 61.2 |  | 0 | 140.99 | 155.81
- |  | Período horas de punta |  |  | 116.51 | 63.33 |  | 0 | 146.57 | 162.08
+ |  | Período horas restantes |  |  | 112.45 | 36.26 |  | 0 | 144.05 | 165.26
+ |  | Período horas de valle nocturno |  |  | 111.77 | 36.09 |  | 0 | 143.14 | 164.2
+ |  | Período horas de punta |  |  | 115.98 | 37.14 |  | 0 | 148.79 | 170.82
 Vinculación Inferior en Alta Tensión
  | Cargo fijo |  |  | $/mes | 480053.99 | 480053.99 |  | 480053.99 | 480053.99 | 480053.99
  | Por potencia registrada en hs de punta |  |  | $/kW-mes | 7573.29 | 7573.29 |  | 7573.29 | 7573.29 | 7573.29
  | Por potencia registrada en hs fuera de punta |  |  | $/kW-mes | 7573.29 | 7573.29 |  | 7573.29 | 7573.29 | 7573.29
- | Cargo fijo por potencia adquirida |  |  | $/kW-mes | 10653.74 | 5643.86 |  | 633.99 | 10653.74 | 10653.74
+ | Cargo fijo por potencia adquirida |  |  | $/kW-mes | 10816.93 | 3179.72 |  | 633.99 | 10816.93 | 10816.93
  | Por consumo de energía |  |  | $/kWh
- |  | Período horas restantes |  |  | 115.82 | 63.12 |  | 0 | 145.51 | 160.82
- |  | Período horas de valle nocturno |  |  | 115.12 | 62.77 |  | 0 | 144.59 | 159.79
- |  | Período horas de punta |  |  | 119.49 | 64.95 |  | 0 | 150.32 | 166.22
+ |  | Período horas restantes |  |  | 115.32 | 37.19 |  | 0 | 147.73 | 169.49
+ |  | Período horas de valle nocturno |  |  | 114.63 | 37.01 |  | 0 | 146.8 | 168.4
+ |  | Período horas de punta |  |  | 118.94 | 38.09 |  | 0 | 152.59 | 175.19
 Vinculación Inferior en Media Tensión
  | Cargo fijo |  |  | $/mes | 480053.99 | 480053.99 |  | 480053.99 | 480053.99 | 480053.99
  | Por potencia registrada en hs de punta |  |  | $/kW-mes | 7573.29 | 7573.29 |  | 7573.29 | 7573.29 | 7573.29
  | Por potencia registrada en hs fuera de punta |  |  | $/kW-mes | 7573.29 | 7573.29 |  | 7573.29 | 7573.29 | 7573.29
- | Cargo fijo por potencia adquirida |  |  | $/kW-mes | 10653.74 | 5643.86 |  | 633.99 | 10653.74 | 10653.74
+ | Cargo fijo por potencia adquirida |  |  | $/kW-mes | 10816.93 | 3179.72 |  | 633.99 | 10816.93 | 10816.93
  | Por consumo de energía |  |  | $/kWh
- |  | Período horas restantes |  |  | 115.82 | 63.12 |  | 0 | 145.51 | 160.82
- |  | Período horas de valle nocturno |  |  | 115.12 | 62.77 |  | 0 | 144.59 | 159.79
- |  | Período horas de punta |  |  | 119.49 | 64.95 |  | 0 | 150.32 | 166.22
+ |  | Período horas restantes |  |  | 115.32 | 37.19 |  | 0 | 147.73 | 169.49
+ |  | Período horas de valle nocturno |  |  | 114.63 | 37.01 |  | 0 | 146.8 | 168.4
+ |  | Período horas de punta |  |  | 118.94 | 38.09 |  | 0 | 152.59 | 175.19
 Vinculación Inferior en Baja Tensión, Potencia Registrada >= 50
  | Cargo fijo |  |  | $/mes | 150961.27 | 150961.27 |  | 150961.27 | 150961.27 | 150961.27
  | Por potencia registrada en hs de punta |  |  | $/kW-mes | 11821.1 | 11821.1 |  | 11821.1 | 11821.1 | 11821.1
  | Por potencia registrada en hs fuera de punta |  |  | $/kW-mes | 11821.1 | 11821.1 |  | 11821.1 | 11821.1 | 11821.1
- | Cargo fijo por potencia adquirida |  |  | $/kW-mes | 12563.08 | 6655.35 |  | 747.61 | 12563.08 | 12563.08
+ | Cargo fijo por potencia adquirida |  |  | $/kW-mes | 12755.52 | 3749.59 |  | 747.61 | 12755.52 | 12755.52
  | Por consumo de energía |  |  | $/kWh
- |  | Período horas restantes |  |  | 134.25 | 73.16 |  | 0 | 168.67 | 186.42
- |  | Período horas de valle nocturno |  |  | 133.44 | 72.75 |  | 0 | 167.61 | 185.23
- |  | Período horas de punta |  |  | 138.5 | 75.29 |  | 0 | 174.25 | 192.68
+ |  | Período horas restantes |  |  | 133.68 | 43.1 |  | 0 | 171.24 | 196.46
+ |  | Período horas de valle nocturno |  |  | 132.87 | 42.9 |  | 0 | 170.17 | 195.2
+ |  | Período horas de punta |  |  | 137.87 | 44.15 |  | 0 | 176.88 | 203.07
 Vinculación Inferior en Baja Tensión, Potencia Registrada < 50
  | Cargo fijo |  |  | $/mes | 24734.01 | 24734.01 |  | 24734.01 | 24734.01 | 24734.01
  | Por potencia registrada en hs de punta |  |  | $/kW-mes | 11821.1 | 11821.1 |  | 11821.1 | 11821.1 | 11821.1
  | Por potencia registrada en hs fuera de punta |  |  | $/kW-mes | 11821.1 | 11821.1 |  | 11821.1 | 11821.1 | 11821.1
- | Cargo fijo por potencia adquirida |  |  | $/kW-mes | 12563.08 | 6655.35 |  | 747.61 | 12563.08 | 12563.08
+ | Cargo fijo por potencia adquirida |  |  | $/kW-mes | 12755.52 | 3749.59 |  | 747.61 | 12755.52 | 12755.52
  | Por consumo de energía |  |  | $/kWh
- |  | Período horas restantes |  |  | 134.25 | 73.16 |  | 0 | 168.67 | 186.42
- |  | Período horas de valle nocturno |  |  | 133.44 | 72.75 |  | 0 | 167.61 | 185.23
- |  | Período horas de punta |  |  | 138.5 | 75.29 |  | 0 | 174.25 | 192.68
+ |  | Período horas restantes |  |  | 133.68 | 43.1 |  | 0 | 171.24 | 196.46
+ |  | Período horas de valle nocturno |  |  | 132.87 | 42.9 |  | 0 | 170.17 | 195.2
+ |  | Período horas de punta |  |  | 137.87 | 44.15 |  | 0 | 176.88 | 203.07
 TARIFA DE PEAJE COOPERATIVAS |  |  |  |  | Sin Subsidio Nacional | Con Subsidio Nacional |  | Electrodependientes(ED) | ( < 300 KW ) | GUDIs( >= 300 KW)
 Vinculación Superior
  | Cargo fijo |  |  | $/mes | 635622.98 | 635622.98 |  | 635622.98 | 635622.98 | 635622.98
  | Por capacidad de transporte en hs de punta |  |  | $/kW-mes | 1728.91 | 1728.91 |  | 1728.91 | 1728.91 | 1728.91
  | Por capacidad de transporte en hs fuera de punta |  |  | $/kW-mes | 1728.91 | 1728.91 |  | 1728.91 | 1728.91 | 1728.91
- | Cargo fijo por potencia transportada |  |  | $/kW-mes | 797.34 | 706.6 |  | 615.86 | 797.34 | 797.34
+ | Cargo fijo por potencia transportada |  |  | $/kW-mes | 800.29 | 661.97 |  | 615.86 | 800.29 | 800.29
  | Cargo variable por energía |  |  | $/kWh
- |  | Período horas restantes |  |  | 1.89 | 1.03 |  | 0 | 2.37 | 2.62
- |  | Período horas de valle nocturno |  |  | 1.88 | 1.02 |  | 0 | 2.36 | 2.6
- |  | Período horas de punta |  |  | 1.95 | 1.06 |  | 0 | 2.45 | 2.71
+ |  | Período horas restantes |  |  | 1.88 | 0.61 |  | 0 | 2.41 | 2.76
+ |  | Período horas de valle nocturno |  |  | 1.87 | 0.6 |  | 0 | 2.39 | 2.74
+ |  | Período horas de punta |  |  | 1.94 | 0.62 |  | 0 | 2.49 | 2.86
 Vinculación Inferior en Alta Tensión
  | Cargo fijo |  |  | $/mes | 480053.99 | 480053.99 |  | 480053.99 | 480053.99 | 480053.99
  | Por capacidad de transporte en hs de punta |  |  | $/kW-mes | 7573.29 | 7573.29 |  | 7573.29 | 7573.29 | 7573.29
  | Por capacidad de transporte en hs fuera de punta |  |  | $/kW-mes | 7573.29 | 7573.29 |  | 7573.29 | 7573.29 | 7573.29
- | Cargo fijo por potencia transportada |  |  | $/kW-mes | 1102.02 | 868 |  | 633.99 | 1102.02 | 1102.02
+ | Cargo fijo por potencia transportada |  |  | $/kW-mes | 1109.64 | 752.9 |  | 633.99 | 1109.64 | 1109.64
  | Cargo variable por energía |  |  | $/kWh
- |  | Período horas restantes |  |  | 4.77 | 2.6 |  | 0 | 6 | 6.63
- |  | Período horas de valle nocturno |  |  | 4.75 | 2.59 |  | 0 | 5.96 | 6.59
- |  | Período horas de punta |  |  | 4.93 | 2.68 |  | 0 | 6.2 | 6.85
+ |  | Período horas restantes |  |  | 4.75 | 1.53 |  | 0 | 6.09 | 6.99
+ |  | Período horas de valle nocturno |  |  | 4.73 | 1.53 |  | 0 | 6.05 | 6.94
+ |  | Período horas de punta |  |  | 4.9 | 1.57 |  | 0 | 6.29 | 7.22
 Vinculación Inferior en Media Tensión
  | Cargo fijo |  |  | $/mes | 480053.99 | 480053.99 |  | 480053.99 | 480053.99 | 480053.99
  | Por capacidad de transporte en hs de punta |  |  | $/kW-mes | 7573.29 | 7573.29 |  | 7573.29 | 7573.29 | 7573.29
  | Por capacidad de transporte en hs fuera de punta |  |  | $/kW-mes | 7573.29 | 7573.29 |  | 7573.29 | 7573.29 | 7573.29
- | Cargo fijo por potencia transportada |  |  | $/kW-mes | 1102.02 | 868 |  | 633.99 | 1102.02 | 1102.02
+ | Cargo fijo por potencia transportada |  |  | $/kW-mes | 1109.64 | 752.9 |  | 633.99 | 1109.64 | 1109.64
  | Cargo variable por energía |  |  | $/kWh
- |  | Período horas restantes |  | $/kWh | 4.77 | 2.6 |  | 0 | 6 | 6.63
- |  | Período horas de valle nocturno |  | $/kWh | 4.75 | 2.59 |  | 0 | 5.96 | 6.59
- |  | Período horas de punta |  | $/kWh | 4.93 | 2.68 |  | 0 | 6.2 | 6.85
+ |  | Período horas restantes |  | $/kWh | 4.75 | 1.53 |  | 0 | 6.09 | 6.99
+ |  | Período horas de valle nocturno |  | $/kWh | 4.73 | 1.53 |  | 0 | 6.05 | 6.94
+ |  | Período horas de punta |  | $/kWh | 4.9 | 1.57 |  | 0 | 6.29 | 7.22
 Vinculación Inferior en Baja Tensión
  | Cargo fijo |  |  | $/mes | 150961.27 | 150961.27 |  | 150961.27 | 150961.27 | 150961.27
  | Por capacidad de transporte en hs de punta |  |  | $/kW-mes | 11821.1 | 11821.1 |  | 11821.1 | 11821.1 | 11821.1
  | Por capacidad de transporte en hs fuera de punta |  |  | $/kW-mes | 11821.1 | 11821.1 |  | 11821.1 | 11821.1 | 11821.1
- | Cargo fijo por potencia transportada |  |  | $/kW-mes | 3011.37 | 1879.49 |  | 747.61 | 3011.37 | 3011.37
+ | Cargo fijo por potencia transportada |  |  | $/kW-mes | 3048.24 | 1322.77 |  | 747.61 | 3048.24 | 3048.24
  | Cargo variable por energía |  |  | $/kWh
- |  | Período horas restantes |  | $/kWh | 23.21 | 12.65 |  | 0 | 29.16 | 32.23
- |  | Período horas de valle nocturno |  | $/kWh | 23.07 | 12.58 |  | 0 | 28.97 | 32.02
- |  | Período horas de punta |  | $/kWh | 23.94 | 13.01 |  | 0 | 30.12 | 33.31
+ |  | Período horas restantes |  | $/kWh | 23.11 | 7.45 |  | 0 | 29.6 | 33.96
+ |  | Período horas de valle nocturno |  | $/kWh | 22.97 | 7.42 |  | 0 | 29.42 | 33.74
+ |  | Período horas de punta |  | $/kWh | 23.83 | 7.63 |  | 0 | 30.58 | 35.1
  |  |  |  |  | Residencial |  |  |  | No Residencial
 TARIFA DE PEAJE GRANDES DEMANDAS |  |  |  |  |  |  |  |  | No Residencial  (<300 kW) | GUDIs (>= 300 kW)
 Vinculación Superior
  | Cargo fijo |  |  | $/mes |  |  |  |  | 676178.07 | 676178.07
  | Por capacidad de transporte en hs de punta |  |  | $/kW-mes |  |  |  |  | 1839.22 | 1839.22
  | Por capacidad de transporte en hs fuera de punta |  |  | $/kW-mes |  |  |  |  | 1839.22 | 1839.22
- | Cargo fijo por potencia transportada |  |  | $/kW-mes |  |  |  |  | 848.21 | 848.21
+ | Cargo fijo por potencia transportada |  |  | $/kW-mes |  |  |  |  | 851.36 | 851.36
  | Cargo variable por energía |  |  | $/kWh
- |  | Período horas restantes | Período horas restantes |  |  |  |  |  | 2.52 | 2.79
- |  | Período horas de valle nocturno | Período horas de valle nocturno |  |  |  |  |  | 2.51 | 2.77
- |  | Período horas de punta | Período horas de punta |  |  |  |  |  | 2.61 | 2.88
+ |  | Período horas restantes | Período horas restantes |  |  |  |  |  | 2.56 | 2.94
+ |  | Período horas de valle nocturno | Período horas de valle nocturno |  |  |  |  |  | 2.55 | 2.92
+ |  | Período horas de punta | Período horas de punta |  |  |  |  |  | 2.65 | 3.04
 Vinculación Inferior en Alta Tensión
  | Cargo fijo |  |  | $/mes |  |  |  |  | 510683.21 | 510683.21
  | Por capacidad de transporte en hs de punta |  |  | $/kW-mes |  |  |  |  | 8056.49 | 8056.49
  | Por capacidad de transporte en hs fuera de punta |  |  | $/kW-mes |  |  |  |  | 8056.49 | 8056.49
- | Cargo fijo por potencia transportada |  |  | $/kW-mes |  |  |  |  | 1172.33 | 1172.33
+ | Cargo fijo por potencia transportada |  |  | $/kW-mes |  |  |  |  | 1180.44 | 1180.44
  | Cargo variable por energía |  |  | $/kWh
- |  | Período horas restantes | Período horas restantes |  |  |  |  |  | 6.38 | 7.05
- |  | Período horas de valle nocturno | Período horas de valle nocturno |  |  |  |  |  | 6.34 | 7.01
- |  | Período horas de punta | Período horas de punta |  |  |  |  |  | 6.59 | 7.29
+ |  | Período horas restantes | Período horas restantes |  |  |  |  |  | 6.48 | 7.43
+ |  | Período horas de valle nocturno | Período horas de valle nocturno |  |  |  |  |  | 6.44 | 7.39
+ |  | Período horas de punta | Período horas de punta |  |  |  |  |  | 6.69 | 7.68
 Vinculación Inferior en Media Tensión
  | Cargo fijo |  |  | $/mes |  |  |  |  | 510683.21 | 510683.21
  | Por capacidad de transporte en hs de punta |  |  | $/kW-mes |  |  |  |  | 8056.49 | 8056.49
  | Por capacidad de transporte en hs fuera de punta |  |  | $/kW-mes |  |  |  |  | 8056.49 | 8056.49
- | Cargo fijo por potencia transportada |  |  | $/kW-mes |  |  |  |  | 1172.33 | 1172.33
+ | Cargo fijo por potencia transportada |  |  | $/kW-mes |  |  |  |  | 1180.44 | 1180.44
  | Cargo variable por energía |  |  | $/kWh
- |  | Período horas restantes | Período horas restantes | $/kWh |  |  |  |  | 6.38 | 7.05
- |  | Período horas de valle nocturno | Período horas de valle nocturno | $/kWh |  |  |  |  | 6.34 | 7.01
- |  | Período horas de punta | Período horas de punta | $/kWh |  |  |  |  | 6.59 | 7.29
+ |  | Período horas restantes | Período horas restantes | $/kWh |  |  |  |  | 6.48 | 7.43
+ |  | Período horas de valle nocturno | Período horas de valle nocturno | $/kWh |  |  |  |  | 6.44 | 7.39
+ |  | Período horas de punta | Período horas de punta | $/kWh |  |  |  |  | 6.69 | 7.68
 Vinculación Inferior en Baja Tensión
  | Cargo fijo |  |  | $/mes |  |  |  |  | 160593.15 | 160593.15
  | Por capacidad de transporte en hs de punta |  |  | $/kW-mes |  |  |  |  | 12575.33 | 12575.33
  | Por capacidad de transporte en hs fuera de punta |  |  | $/kW-mes |  |  |  |  | 12575.33 | 12575.33
- | Cargo fijo por potencia transportada |  |  | $/kW-mes |  |  |  |  | 3203.5 | 3203.5
+ | Cargo fijo por potencia transportada |  |  | $/kW-mes |  |  |  |  | 3242.72 | 3242.72
  | Cargo variable por energía |  |  | $/kWh
- |  | Período horas restantes | Período horas restantes | $/kWh |  |  |  |  | 31.02 | 34.28
- |  | Período horas de valle nocturno | Período horas de valle nocturno | $/kWh |  |  |  |  | 30.82 | 34.06
- |  | Período horas de punta | Período horas de punta | $/kWh |  |  |  |  | 32.04 | 35.43
+ |  | Período horas restantes | Período horas restantes | $/kWh |  |  |  |  | 31.49 | 36.13
+ |  | Período horas de valle nocturno | Período horas de valle nocturno | $/kWh |  |  |  |  | 31.29 | 35.9
+ |  | Período horas de punta | Período horas de punta | $/kWh |  |  |  |  | 32.53 | 37.34
  |  |  |  |  | Residencial |  |  |  | No Residencial
 TARIFA PARA LA PRESTACIÓN DE LA FUNCIÓN TÉCNICA DE TRANSPORTE (PFTT) REALIZADA MEDIANTE LA UTILIZACIÓN DE INSTALACIONES CORRESPONDIENTES A UN SOLO NIVEL DE TENSIÓN A OTROS DISTRIBUIDORES. |  |  |  |  | Sin Subsidio Nacional | Con Subsidio Nacional |  | Electrodependientes(ED) | ( <300 KW ) | GUDIs (>= 300 KW)
 PFTT solo en Alta Tensión
  | Cargo fijo |  |  | $/mes | 480053.99 | 480053.99 |  | 480053.99 | 480053.99 | 480053.99
  | Por capacidad de transporte en hs de punta |  |  | $/kW-mes | 5844.38 | 5844.38 |  | 5844.38 | 5844.38 | 5844.38
  | Por capacidad de transporte en hs fuera de punta |  |  | $/kW-mes | 5844.38 | 5844.38 |  | 5844.38 | 5844.38 | 5844.38
- | Cargo fijo por potencia transportada |  |  | $/kW-mes | 304.68 | 161.41 |  | 18.13 | 304.68 | 304.68
+ | Cargo fijo por potencia transportada |  |  | $/kW-mes | 309.35 | 90.94 |  | 18.13 | 309.35 | 309.35
  | Cargo variable por energía |  |  | $/kWh
- |  | Período horas restantes |  | $/kWh | 2.89 | 1.57 |  | 0 | 3.63 | 4.01
- |  | Período horas de valle nocturno |  | $/kWh | 2.87 | 1.56 |  | 0 | 3.6 | 3.98
- |  | Período horas de punta |  | $/kWh | 2.98 | 1.62 |  | 0 | 3.75 | 4.14
+ |  | Período horas restantes |  | $/kWh | 2.87 | 0.93 |  | 0 | 3.68 | 4.22
+ |  | Período horas de valle nocturno |  | $/kWh | 2.86 | 0.92 |  | 0 | 3.66 | 4.2
+ |  | Período horas de punta |  | $/kWh | 2.97 | 0.95 |  | 0 | 3.8 | 4.37
 PFTT solo en Media Tensión
  | Cargo fijo |  |  | $/mes | 480053.99 | 480053.99 |  | 480053.99 | 480053.99 | 480053.99
  | Por capacidad de transporte en hs de punta |  |  | $/kW-mes | 5844.38 | 5844.38 |  | 5844.38 | 5844.38 | 5844.38
  | Por capacidad de transporte en hs fuera de punta |  |  | $/kW-mes | 5844.38 | 5844.38 |  | 5844.38 | 5844.38 | 5844.38
- | Cargo fijo por potencia transportada |  |  | $/kW-mes | 304.68 | 161.41 |  | 18.13 | 304.68 | 304.68
+ | Cargo fijo por potencia transportada |  |  | $/kW-mes | 309.35 | 90.94 |  | 18.13 | 309.35 | 309.35
  | Cargo variable por energía |  |  | $/kWh
- |  | Período horas restantes |  | $/kWh | 2.89 | 1.57 |  | 0 | 3.63 | 4.01
- |  | Período horas de valle nocturno |  | $/kWh | 2.87 | 1.56 |  | 0 | 3.6 | 3.98
- |  | Período horas de punta |  | $/kWh | 2.98 | 1.62 |  | 0 | 3.75 | 4.14
+ |  | Período horas restantes |  | $/kWh | 2.87 | 0.93 |  | 0 | 3.68 | 4.22
+ |  | Período horas de valle nocturno |  | $/kWh | 2.86 | 0.92 |  | 0 | 3.66 | 4.2
+ |  | Período horas de punta |  | $/kWh | 2.97 | 0.95 |  | 0 | 3.8 | 4.37
 PFTT solo en Baja Tensión
  | Cargo fijo |  |  | $/mes | 150961.27 | 150961.27 |  | 150961.27 | 150961.27 | 150961.27
  | Por capacidad de transporte en hs de punta |  |  | $/kW-mes | 4247.81 | 4247.81 |  | 4247.81 | 4247.81 | 4247.81
  | Por capacidad de transporte en hs fuera de punta |  |  | $/kW-mes | 4247.81 | 4247.81 |  | 4247.81 | 4247.81 | 4247.81
- | Cargo fijo por potencia transportada |  |  | $/kW-mes | 1909.34 | 1011.48 |  | 113.62 | 1909.34 | 1909.34
+ | Cargo fijo por potencia transportada |  |  | $/kW-mes | 1938.59 | 569.86 |  | 113.62 | 1938.59 | 1938.59
  | Cargo variable por energía |  |  | $/kWh
- |  | Período horas restantes |  | $/kWh | 18.43 | 10.05 |  | 0 | 23.16 | 25.6
- |  | Período horas de valle nocturno |  | $/kWh | 18.32 | 9.99 |  | 0 | 23.01 | 25.43
- |  | Período horas de punta |  | $/kWh | 19.02 | 10.34 |  | 0 | 23.92 | 26.46
+ |  | Período horas restantes |  | $/kWh | 18.35 | 5.92 |  | 0 | 23.51 | 26.97
+ |  | Período horas de valle nocturno |  | $/kWh | 18.24 | 5.89 |  | 0 | 23.36 | 26.8
+ |  | Período horas de punta |  | $/kWh | 18.93 | 6.06 |  | 0 | 24.29 | 27.88
  |  |  |  |  | Residencial |  |  |  | No Residencial
 TARIFA OTROS DISTRIBUIDORES PROVINCIALES PARA CONEXIONES EN BORNES DE ESTACIONES TRANSFORMADORAS |  |  |  |  | Sin Subsidio Nacional | Con Subsidio Nacional |  | Electrodependientes(ED) | ( <300 KW ) | GUDIs (>= 300 KW)
 T5 -  Vinculación Inferior en Alta  y Media Tensión (Conexión en bornes de EETT)
  | Cargo fijo |  |  | $/mes | 480053.99 | 480053.99 |  | 480053.99 | 480053.99 | 480053.99
  | Por potencia registrada en hs de punta |  |  | $/kW-mes | 3962.12 | 3962.12 |  | 3962.12 | 3962.12 | 3962.12
  | Por potencia registrada en hs fuera de punta |  |  | $/kW-mes | 3962.12 | 3962.12 |  | 3962.12 | 3962.12 | 3962.12
- | Cargo fijo por potencia adquirida |  |  | $/kW-mes | 10653.74 | 5643.86 |  | 633.99 | 10653.74 | 10653.74
+ | Cargo fijo por potencia adquirida |  |  | $/kW-mes | 10816.93 | 3179.72 |  | 633.99 | 10816.93 | 10816.93
  | Por consumo de energía |  |  | $/kWh
- |  | Período horas restantes |  |  | 115.82 | 63.12 |  | 0 | 145.51 | 160.82
- |  | Período horas de valle nocturno |  |  | 115.12 | 62.77 |  | 0 | 144.59 | 159.79
- |  | Período horas de punta |  |  | 119.49 | 64.95 |  | 0 | 150.32 | 166.22
+ |  | Período horas restantes |  |  | 115.32 | 37.19 |  | 0 | 147.73 | 169.49
+ |  | Período horas de valle nocturno |  |  | 114.63 | 37.01 |  | 0 | 146.8 | 168.4
+ |  | Período horas de punta |  |  | 118.94 | 38.09 |  | 0 | 152.59 | 175.19
 Peaje OTROS DISTRIBUIDORES PROVINCIALES
 - Vinculación Inferior en Alta  y Media Tensión (Conexión en bornes de EETT)
  | Cargo fijo |  |  | $/mes | 480053.99 | 480053.99 |  | 480053.99 | 480053.99 | 480053.99
  | Por capacidad de transporte en hs de punta |  |  | $/kW-mes | 3962.12 | 3962.12 |  | 3962.12 | 3962.12 | 3962.12
  | Por capacidad de transporte en hs fuera de punta |  |  | $/kW-mes | 3962.12 | 3962.12 |  | 3962.12 | 3962.12 | 3962.12
- | Cargo fijo por potencia transportada |  |  | $/kW-mes | 1102.02 | 868 |  | 633.99 | 1102.02 | 1102.02
+ | Cargo fijo por potencia transportada |  |  | $/kW-mes | 1109.64 | 752.9 |  | 633.99 | 1102.02 | 1102.02
  | Cargo variable por energía |  |  | $/kWh
- |  | Período horas restantes | Período horas restantes |  | 4.77 | 2.6 |  | 0 | 6 | 6.63
- |  | Período horas de valle nocturno | Período horas de valle nocturno |  | 4.75 | 2.59 |  | 0 | 5.96 | 6.59
- |  | Período horas de punta | Período horas de punta |  | 4.93 | 2.68 |  | 0 | 6.2 | 6.85
+ |  | Período horas restantes | Período horas restantes |  | 4.75 | 1.53 |  | 0 | 6 | 6.63
+ |  | Período horas de valle nocturno | Período horas de valle nocturno |  | 4.73 | 1.53 |  | 0 | 5.96 | 6.59
+ |  | Período horas de punta | Período horas de punta |  | 4.9 | 1.57 |  | 0 | 6.2 | 6.85
  |  |  |  |  | Valores
 TASAS DE CONEXIÓN, COLOCACIÓN DE MEDIDOR, REHABILITACIÓN, ENVÍOS DE AVISOS DE SUSPENSIÓN Y GASTOS DE VERIFICACIÓN DEL SERVICIO.
 Cargos Varios
@@ -288,15 +288,15 @@ VALORES TARIFARIOS PARA EL CÁLCULO DE LOS REINTEGROS (Res.EPRE N° 210/97 y 235
  |  |  |  |  | Residencial |  |  |  | No Residencial
 VALORES TARIFARIOS PARA EL CÁLCULO DE LOS REINTEGROS (Res.EPRE N° 210/97 y 235/02 ) |  |  |  |  | Sin Subsidio Nacional | Con Subsidio Nacional |  | Electrodependientes(ED) | ( <300 KW ) | GUDIs (>= 300 KW)
 Valores Vigentes
-Ppm * FV |  |  |  | $/KW | 11277.75 | 5974.44 |  | 671.12 | 11277.75 | 11277.75
+Ppm * FV |  |  |  | $/KW | 11450.5 | 3365.97 |  | 671.12 | 11450.5 | 11450.5
 T 1-R Uso residencial
-Cargo Variable bonificado por energía : |  |  |  | $/KWh-mes | 237.96 | 153.73 |  | 56.66
+Cargo Variable bonificado por energía : |  |  |  | $/KWh-mes | 237.94 | 112.28 |  | 56.66
 T 1-Rural Residencial
-Cargo Variable bonificado por energía : |  |  |  | $/KWh-mes | 237.98 | 153.74 |  | 56.66
+Cargo Variable bonificado por energía : |  |  |  | $/KWh-mes | 237.96 | 112.29 |  | 56.66
 T 1-G Uso General
-Cargo Variable bonificado por energía : |  |  |  | $/KWh-mes |  |  |  |  | 274.85
+Cargo Variable bonificado por energía : |  |  |  | $/KWh-mes |  |  |  |  | 278.22
 T 1-Rural General
-Cargo Variable bonificado por energía : |  |  |  | $/KWh-mes |  |  |  |  | 274.91
+Cargo Variable bonificado por energía : |  |  |  | $/KWh-mes |  |  |  |  | 278.27
 T 2
 Cargo Fijo mensual por capac. de suministro contratada |  |  |  | $/KW-mes |  |  |  |  | 7197.36
 T 3 - Vinculación Inferior en Alta Tensión
@@ -315,28 +315,28 @@ T 3 - Vinculación Inferior en Baja Tensión
  | Cargo fijo mensual bonificado por unidad de potencia
  | contratada en hs fuera de punta |  |  | $/KW-mes |  |  |  |  | 9500.37
 T 4-AP1 Suministro de energía
- | Cargo variable bonificado por energía |  |  | $/KWh-mes |  |  |  |  | 295.05
+ | Cargo variable bonificado por energía |  |  | $/KWh-mes |  |  |  |  | 298.44
 PARÁMETRO TARIFARIO PARA EL CÁLCULO DE ESTACIONALIDAD
 Según el Régimen Tarifario Punto 4.8
 T 2
  | Costo propio de distribución asignado al cargo fijo de esta tarifa (CDFMD * FV) |  |  | $/kW-mes |  |  |  |  | 13347.28
 === Hoja:  Anexo CT -T1 SIN SUBSIDIO PROV ===
- |  |  |  | ANEXO |  |  |  | RESOLUCIÓN EPRE Nº 184/26
+ |  |  |  | ANEXO |  |  |  | RESOLUCIÓN EPRE Nº 204/26
  |  |  |  | Cuadro Tarifario                                                                                                                                                     Valores sin Subsidio Provincial
  |  |  |  | Vigente a partir del  1° de Diciembre de 2026 al 31 de Diciembre de 2026
  | TARIFA 1 - PEQUEÑAS DEMANDAS
  | T 1-R Uso residencial |  |  |  |  | ZONA CÁLIDA1 | ZONA RESTO2
  |  |  |  |  | Cargo fijo (haya o no consumo) $/mes | 3279.44 | 3279.44
- |  |  |  |  | Primeros 100 kWh/mes | 163.91 | 163.91
- |  |  |  |  | Siguientes 50 kWh/mes | 196.7 | 196.7
- |  |  |  |  | Siguientes 50 kWh/mes | 196.7 | 196.7
- |  |  |  |  | Siguientes 100 kWh/mes | 241.04 | 241.04
- |  |  |  |  | Siguientes 70 kWh/mes | 267.09 | 350.49
- |  |  |  |  | Excedente de 370 kWh/mes | 350.49 | 350.49
+ |  |  |  |  | Primeros 100 kWh/mes | 122.87 | 122.87
+ |  |  |  |  | Siguientes 50 kWh/mes | 155.66 | 155.66
+ |  |  |  |  | Siguientes 50 kWh/mes | 155.66 | 155.66
+ |  |  |  |  | Siguientes 100 kWh/mes | 200 | 200
+ |  |  |  |  | Siguientes 70 kWh/mes | 226.06 | 350.45
+ |  |  |  |  | Excedente de 370 kWh/mes | 350.45 | 350.45
  | T 1-Rural Residencial |  |  |  |  | ZONA CÁLIDA1 | ZONA RESTO2
  |  |  |  |  | Cargo fijo (haya o no consumo) $/mes | 9085.69 | 9085.69
- |  |  |  |  | Primeros 150 kWh/mes | 204.09 | 204.09
- |  |  |  |  | Siguientes 50 kWh/mes | 267.19 | 267.19
- |  |  |  |  | Siguientes 100 kWh/mes | 267.19 | 267.19
- |  |  |  |  | Siguientes 70 kWh/mes | 335.55 | 419.39
- |  |  |  |  | Excedente de 370 kWh/mes | 419.39 | 419.39
+ |  |  |  |  | Primeros 150 kWh/mes | 162.83 | 162.83
+ |  |  |  |  | Siguientes 50 kWh/mes | 225.94 | 225.94
+ |  |  |  |  | Siguientes 100 kWh/mes | 225.94 | 225.94
+ |  |  |  |  | Siguientes 70 kWh/mes | 294.29 | 419.37
+ |  |  |  |  | Excedente de 370 kWh/mes | 419.37 | 419.37
