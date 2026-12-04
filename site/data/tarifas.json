@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T11:17:03+00:00",
+ "generado": "2026-12-04T10:01:33+00:00",
  "distribuidoras": [
   {
    "id": "edenor",
@@ -1373,10 +1373,10 @@
    ],
    "intentos": [
     "primary: OK https://www.enre.gov.ar/web/tarifasd.nsf/todoscuadros/B47DFEB7A1D1149003258EBF006AA67F?opendocument (2026-12, 33 tablas)",
-    "extra: OK https://www.edenor.com/files/2026-11/Cuadro-Tarifario.pdf (2026-11, 32 tablas)",
+    "extra: OK https://www.edenor.com/files/2026-12/Cuadro-Tarifario.pdf (2026-12, 32 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.edenor.com/institucional/marco-regulatorio",
@@ -1415,10 +1415,10 @@
      "usado": true
     },
     {
-     "url": "https://www.edenor.com/files/2026-11/Cuadro-Tarifario.pdf",
-     "titulo": "Cuadro tarifario EDENOR (11-2026)",
+     "url": "https://www.edenor.com/files/2026-12/Cuadro-Tarifario.pdf",
+     "titulo": "Cuadro tarifario EDENOR (12-2026)",
      "origen": "Distribuidora",
-     "periodo": "2026-11",
+     "periodo": "2026-12",
      "valores": true,
      "usado": false
     }
@@ -3625,7 +3625,7 @@
     "extra: OK https://www.edesur.com.ar/wp-content/uploads/2026/12/CT_DIC26_web.jpg (2026-12, 0 tablas)",
     "se: ningún archivo descargable (6 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.edesur.com.ar/tarifas-cuadro-tarifario/"
@@ -5342,7 +5342,7 @@
     "extra: OK https://www.infoedes.com/wp-content/uploads/2026/09/EDES-Cuadro-Tarifario-Septiembre-1.pdf (2026-09, 5 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.infoedes.com/cuadro-tarifario/",
@@ -6980,7 +6980,7 @@
     "extra: OK https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202609/IF-2026-27778457-GDEBA-GMOCEBA.pdf (2026-09, 4 tablas)",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.edeaweb.com.ar/cuadro-tarifario/",
@@ -8732,7 +8732,7 @@
     ]
    },
    "desactualizado": true,
-   "ultimo_intento": "2026-12-03T11:17:03+00:00",
+   "ultimo_intento": "2026-12-04T10:01:33+00:00",
    "regulador": {
     "sigla": "OCEBA",
     "nombre": "Organismo de Control de Energía Eléctrica de la Provincia de Buenos Aires",
@@ -9598,7 +9598,7 @@
     "extra: OK https://www.edensa.com.ar/wp-content/uploads/2026/09/EDEN-Cuadro-Tarifario-Septiembre.pdf (2026-09, 5 tablas)",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.edensa.com.ar/cuadro-tarifario/",
@@ -10521,7 +10521,7 @@
     "known: OK https://www.ecsapem.com.ar/uploads/Cuadro_Tarifario_Octubre_2026_NO_SUBSIDIADO_Res_DP_341_26_6645b45857.pdf (2026-10, 1 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.ecsapem.com.ar/organization/rates"
@@ -14117,7 +14117,7 @@
     "primary: OK https://www.secheep.gob.ar/downloads/paginas/cuadros-tarifarios/Anexo-I-y-II-Cuadro-Tarifario-de-aplicacion-y-sin-subsidio-Noviembre-2026.pdf (2026-11, 9 tablas)",
     "se: ningún archivo descargable (9 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.secheep.gob.ar/cuadros-tarifarios.html"
@@ -15317,7 +15317,7 @@
    "intentos": [
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [],
     "nota": "La tabla de fuentes de referencia lista a DGSP como observación, sin links oficiales."
@@ -16728,9 +16728,9 @@
     "known: OK https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-02102026-aplicacion-011026.pdf (2026-10, 1 tablas)",
     "extra: OK https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-01122026-aplicacion-011226.pdf (2026-12, 1 tablas)",
     "extra: OK https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-30102026-aplicacion-011126.pdf (2026-11, 1 tablas)",
-    "se: ningún archivo descargable (1 enlaces con error)"
+    "se: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.epec.com.ar/informacion-comercial/grandes-clientes",
@@ -16770,21 +16770,6 @@
      "usado": false
     }
    ],
-   "archivo_nacional": {
-    "url": null,
-    "pagina": "https://www.argentina.gob.ar/economia/energia/energia-electrica/estadisticas/cuadros-tarifarios-epec-0",
-    "no_disponibles": [
-     {
-      "periodo": "2026-06",
-      "titulo": "Cuadro Tarifario del 06-2026",
-      "url": "https://www.energia.gob.ar/contenidos/archivos/Reorganizacion/informacion_del_mercado/publicaciones/mercado_electrico/cuadros_tarifarios_desde_2025/EPEC/2026_06_EPEC.pdf",
-      "error": "ConnectTimeout"
-     }
-    ],
-    "comparacion": {
-     "resultado": "sin_archivo"
-    }
-   },
    "mes_referencia": "2026-12",
    "mes_referencia_origen": "vigencia",
    "regulador": {
@@ -18689,7 +18674,7 @@
     "extra: OK https://www.dpec.com.ar/es/articulo/1500/descarga/184/Anexo-BO-29570-15-10-2026---EPRE-Dpec-pass-throughSEP-OCT2026pdf (2026-10, 0 tablas)",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.dpec.com.ar/1500/Cuadro-Tarifario"
@@ -19370,7 +19355,7 @@
     "primary: OK https://epre.gov.ar/web/wp-content/uploads/2026/12/resolucion-epre-204-26-anexo1.xlsx (2026-12, 4 tablas)",
     "se: ningún archivo descargable (4 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [],
     "nota": "El SharePoint de ENERSA no permite descargar el PDF sin iniciar sesión; el EPRE publica la misma resolución."
@@ -19594,7 +19579,7 @@
     "nota": "No se localizó un sitio web propio del EROSP.",
     "fuente": "https://www.argentina.gob.ar/energia/entes-reguladores-provinciales-de-energia-electrica-y-gas-natural"
    },
-   "ultimo_intento": "2026-12-03T11:17:03+00:00",
+   "ultimo_intento": "2026-12-04T10:01:33+00:00",
    "ultimo_intento_fallido": true,
    "inyeccion": null
   },
@@ -20002,7 +19987,7 @@
     "primary: OK https://www.ejesa.com.ar/info/pwa/blog/GetFile?fileId=UkgRLDps50w= (2026-10, 4 tablas)",
     "se: ningún archivo descargable (3 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.ejesa.com.ar/info/pwa/institucional/costos-del-servicio"
@@ -21348,7 +21333,7 @@
     "known: OK https://ejsedsa.com.ar/wp-content/uploads/2026/06/CT-EJSEDSA-WEB-_-Res-198-2026-_-Mayo-a-Octubre-2026.pdf (2026-10, 1 tablas)",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://ejsedsa.com.ar/wp-content/uploads/2026/06/CT-EJSEDSA-WEB-_-Res-198-2026-_-Mayo-a-Octubre-2026.pdf",
@@ -25285,7 +25270,7 @@
     "extra: OK docs/entregados/ape-res-42-26-usuarios-finales.pdf (2026-10, 16 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "docs/entregados/ape-res-41-26-cooperativas.pdf",
@@ -30655,7 +30640,7 @@
     "extra: OK https://www.edelar.com.ar/documentos/cuadro-tarifario.pdf (2026-04, 18 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.edelar.com.ar/clientes/pequenas-demandas",
@@ -31218,7 +31203,7 @@
     "primary: OK https://epremendoza.gob.ar/2019/informesT/cuadrosT-Vigentes/CT%20Res%20221-2026.pdf (2026-11, 2 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "pago_mensual": {
     "texto": "La factura presenta dos vencimientos, cada uno correspondiente a la mitad del monto total.",
     "url": "https://www.edemsa.com/informacion-comercial/"
@@ -32223,7 +32208,7 @@
     "extra: OK https://www.edeste.com.ar/assets/pdf/cuadro-tarifario/CT-Vigente.pdf (2026-08, 2 tablas)",
     "se: ningún archivo descargable (3 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "pago_mensual": {
     "texto": "La factura se encuentra desdoblada con 2 vencimientos, cada uno corresponde a una mitad del monto total.",
     "url": "https://www.edeste.com.ar/preguntasfrecuentes.html"
@@ -33218,7 +33203,7 @@
     "primary: OK https://www.boletindigital.misiones.gov.ar/boletines/16681.pdf (2026-08, 1 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.energiademisiones.com.ar/cuadros-tarifarios-vigentes/"
@@ -34584,7 +34569,7 @@
     "primary: OK https://www.epen.gov.ar/wp-content/uploads/2026/11/CT-consumos-09-2026.pdf (2026-09, 6 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.epen.gov.ar/index.php/cuadros-tarifarios/"
@@ -35488,7 +35473,7 @@
     "primary: OK https://www.edersa.com.ar/wp-content/uploads/2026/11/Cuadro-Tarifario-EdERSA-NOVIEMBRE-2026.pdf (2026-11, 1 tablas)",
     "se: ningún archivo descargable (4 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.edersa.com.ar/usuarios/cuadro-tarifario/"
@@ -35874,7 +35859,7 @@
     "extra: LookupError: sin enlaces candidatos en https://ente.gob.ar/cuadros-tarifarios/",
     "se: ningún archivo descargable (5 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.edesa.com.ar/cuadros-tarifarios/",
@@ -36141,7 +36126,7 @@
    "estado": "ok",
    "documento": {
     "url": "https://www.naturgysj.com.ar/wp-content/uploads/2026/11/CT-01-11-2026-al-22-01-2027-ESJ.pdf",
-    "titulo": "01/11/2026 al 22/01/2027",
+    "titulo": "01/11/2026 al 30/11/2026",
     "pagina": "https://www.naturgysj.com.ar/hogar/cuadro-tarifario/",
     "origen": "Distribuidora",
     "tipo": "pdf",
@@ -36557,10 +36542,10 @@
     }
    ],
    "intentos": [
-    "primary: OK https://www.naturgysj.com.ar/wp-content/uploads/2026/11/CT-01-11-2026-al-22-01-2027-ESJ.pdf (2027-01, 3 tablas)",
+    "primary: OK https://www.naturgysj.com.ar/wp-content/uploads/2026/11/CT-01-11-2026-al-22-01-2027-ESJ.pdf (2026-11, 3 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "pago_mensual": {
     "texto": "Medición bimestral; se emiten dos facturas mensuales (cuota 1 y cuota 2) que en conjunto representan el costo total del período.",
     "url": "https://www.naturgysj.com.ar/info-util/preguntas-frecuentes/"
@@ -36591,7 +36576,7 @@
    "texto": true,
    "escaneado": false,
    "ocr": false,
-   "periodo_documento": "2027-01",
+   "periodo_documento": "2026-11",
    "archivo_nacional": {
     "url": null,
     "pagina": "https://www.argentina.gob.ar/economia/energia/energia-electrica/estadisticas/cuadros-tarifarios-esj-0",
@@ -36607,7 +36592,7 @@
      "resultado": "sin_archivo"
     }
    },
-   "mes_referencia": "2027-01",
+   "mes_referencia": "2026-11",
    "mes_referencia_origen": "título",
    "regulador": {
     "sigla": "EPRE San Juan",
@@ -37813,7 +37798,7 @@
     "extra: OK docs/entregados/edesal-cuadro-tarifario-2026-09.pdf (2026-09, 3 tablas)",
     "se: ningún archivo descargable (9 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://oficinavirtualedesal.com.ar/ove/upload/CuadroTarifario.pdf"
@@ -38979,7 +38964,7 @@
     "extra: OK docs/entregados/spse-cuadro-tarifario-web-2026-11-04.pdf (2026-09, 5 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://spse.ar/atencion-cliente#cuadroTarifario"
@@ -39212,7 +39197,7 @@
     "primary: OK https://epe.santafe.gov.ar/institucional-api/download/cb6055c2-3e76-48ef-ad63-f8e0452a4183 (2026-11, 0 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [],
     "nota": "En las páginas de EPE hay que ir a Tarifas y después a Cuadro Tarifario (usuarios y grandes usuarios) o a Transparencia y después a Comparativas Tarifarias."
@@ -41105,7 +41090,7 @@
     ]
    },
    "desactualizado": false,
-   "ultimo_intento": "2026-12-03T11:17:03+00:00"
+   "ultimo_intento": "2026-12-04T10:01:33+00:00"
   },
   {
    "id": "dpe",
@@ -42063,7 +42048,7 @@
     "extra: OK https://drive.usercontent.google.com/download?id=1BsRmjbJiGuBky0H5a1-vjgWG8S95g8YW&export=download&confirm=t (2026-10, 14 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.dpe.com.ar/usuarios/cuadro_tarifario/",
@@ -43720,7 +43705,7 @@
     "primary: OK https://www.edetsa.com/info/pwa/blog/GetFile?fileId=gUDk5szwrI0= (sin fecha, 44 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-03T11:17:03+00:00",
+   "verificado": "2026-12-04T10:01:33+00:00",
    "oficiales": {
     "links": [
      "https://www.edetsa.com/info/pwa/institucional/costos-del-servicio",
