@@ -43754,5 +43754,1567 @@
     ]
    }
   ]
+ },
+ {
+  "id": "edenor",
+  "detectado": "2026-12-05T09:47:01+00:00",
+  "sha256": "e8283d8d7e51ef733991addffbb44a1daf66a587a79bc7985d44c2ff9fed19d4",
+  "url": "https://www.edenor.com/files/2026-12/Cuadro-Tarifario.pdf",
+  "titulo": "Cuadro tarifario EDENOR (12-2026)",
+  "vigencia": "Resolución ENReGE N° 1035/2026 vigente a partir del 01/12/2026",
+  "tablas": [
+   {
+    "titulo": "R1 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 0-150",
+      "unidad": "$/mes",
+      "valores": [
+       1911.82
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 0-150",
+      "unidad": "$/kWh",
+      "valores": [
+       168.768
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R2 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 151-400",
+      "unidad": "$/mes",
+      "valores": [
+       4077.62
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 151-400",
+      "unidad": "$/kWh",
+      "valores": [
+       169.465
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R3 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 401-500",
+      "unidad": "$/kWh",
+      "valores": [
+       182.353
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R4 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 501-600",
+      "unidad": "$/mes",
+      "valores": [
+       21420.99
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 501-600",
+      "unidad": "$/kWh",
+      "valores": [
+       186.547
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R5 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 601-700",
+      "unidad": "$/mes",
+      "valores": [
+       45149.38
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 601-700",
+      "unidad": "$/kWh",
+      "valores": [
+       186.862
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R6 — Tarifa 1 - R sin subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo +700",
+      "unidad": "$/mes",
+      "valores": [
+       70422.26
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable +700",
+      "unidad": "$/kWh",
+      "valores": [
+       203.681
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R1 — Tarifa 1 - R con subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 0-150",
+      "unidad": "$/mes",
+      "valores": [
+       1911.82
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 0-150",
+      "unidad": "$/kWh",
+      "valores": [
+       70.908
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R2 — Tarifa 1 - R con subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 151-400",
+      "unidad": "$/mes",
+      "valores": [
+       4077.62
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       71.604
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable excedente a 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       169.465
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R3 — Tarifa 1 - R con subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       84.493
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable excedente a 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       182.353
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R4 — Tarifa 1 - R con subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 501-600",
+      "unidad": "$/mes",
+      "valores": [
+       21420.99
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       88.687
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable excedente a 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       186.547
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R5 — Tarifa 1 - R con subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 601-700",
+      "unidad": "$/mes",
+      "valores": [
+       45149.38
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       89.001
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable excedente a 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       186.862
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R6 — Tarifa 1 - R con subsidio",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo +700",
+      "unidad": "$/mes",
+      "valores": [
+       70422.26
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       105.82
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable excedente a 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       203.681
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "G1 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 0-800",
+      "unidad": "$/mes",
+      "valores": [
+       21018.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 0-800",
+      "unidad": "$/kWh",
+      "valores": [
+       296.826
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "G2 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 801-2000",
+      "unidad": "$/mes",
+      "valores": [
+       21018.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 801-2000",
+      "unidad": "$/kWh",
+      "valores": [
+       324.498
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "G3 — Tarifa 1 - G",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo +2000",
+      "unidad": "$/mes",
+      "valores": [
+       21018.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable +2000",
+      "unidad": "$/kWh",
+      "valores": [
+       327.511
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R1 — Tarifa 1 - R CBN (club de barrio)",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 0-150",
+      "unidad": "$/mes",
+      "valores": [
+       1911.82
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 0-150",
+      "unidad": "$/kWh",
+      "valores": [
+       70.908
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R2 — Tarifa 1 - R CBN (club de barrio)",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 151-400",
+      "unidad": "$/mes",
+      "valores": [
+       4077.62
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 151-400",
+      "unidad": "$/kWh",
+      "valores": [
+       71.604
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R3 — Tarifa 1 - R CBN (club de barrio)",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 401-500",
+      "unidad": "$/kWh",
+      "valores": [
+       84.493
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R4 — Tarifa 1 - R CBN (club de barrio)",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 501-600",
+      "unidad": "$/mes",
+      "valores": [
+       21420.99
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 501-600",
+      "unidad": "$/kWh",
+      "valores": [
+       88.687
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R5 — Tarifa 1 - R CBN (club de barrio)",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 601-700",
+      "unidad": "$/mes",
+      "valores": [
+       45149.38
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 601-700",
+      "unidad": "$/kWh",
+      "valores": [
+       89.001
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "R6 — Tarifa 1 - R CBN (club de barrio)",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo +700",
+      "unidad": "$/mes",
+      "valores": [
+       70422.26
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable +700",
+      "unidad": "$/kWh",
+      "valores": [
+       105.82
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "G1 — Tarifa 1 - G CBN (club de barrio)",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 0-800",
+      "unidad": "$/mes",
+      "valores": [
+       21018.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 0-800",
+      "unidad": "$/kWh",
+      "valores": [
+       165.141
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "G2 — Tarifa 1 - G CBN (club de barrio)",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 801-2000",
+      "unidad": "$/mes",
+      "valores": [
+       21018.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 801-2000",
+      "unidad": "$/kWh",
+      "valores": [
+       192.813
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "G3 — Tarifa 1 - G CBN (club de barrio)",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo +2000",
+      "unidad": "$/mes",
+      "valores": [
+       21018.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable +2000",
+      "unidad": "$/kWh",
+      "valores": [
+       195.826
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 1 -AP",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       274.591
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 2",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       51558.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       24161.43
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       13288.69
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       153.653
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - BT < 300",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       21534.42
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       13949.08
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       157.77
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       152.803
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       151.856
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - BT > 300",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       21534.42
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       13949.08
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       180.832
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       175.013
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       173.902
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - MT < 300",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       10182.83
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       15315.39
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       149.937
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       145.217
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       144.317
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - MT > 300",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       10182.83
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       15315.39
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       171.854
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       166.324
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       165.268
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - AT < 300",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       2673.05
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       12426.92
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       143.783
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       139.257
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       138.393
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 3 - AT > 300",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       204257.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Contratada",
+      "unidad": "$/kW-mes",
+      "valores": [
+       2673.05
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Potencia Adquirida",
+      "unidad": "$/kW-mes",
+      "valores": [
+       12426.92
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kWh",
+      "valores": [
+       164.801
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kWh",
+      "valores": [
+       159.497
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kWh",
+      "valores": [
+       158.485
+      ],
+      "columnas": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "edesur",
+  "detectado": "2026-12-05T09:47:01+00:00",
+  "sha256": "a194159b80f246eeb4dd8e773e376b8f1729b396b8fc0c1f75361c2f73a54f50",
+  "url": "https://www.edesur.com.ar/wp-content/uploads/2026/12/CT_DIC26_web.jpg",
+  "titulo": "Cuadro tarifario EDESUR (imagen CT_DIC26_web)",
+  "vigencia": "Vigente a partir del 1 de diciembre de 2026",
+  "tablas": []
+ },
+ {
+  "id": "edemsa",
+  "detectado": "2026-12-05T09:47:01+00:00",
+  "sha256": "d7b0fac4aa00babf96417438d57eba69077690e82ed6442e244fc26561fd5307",
+  "url": "https://epremendoza.gob.ar/2019/informesT/cuadrosT-Vigentes/CT%20Res%20248-2026.pdf",
+  "titulo": "CUADROS TARIFARIOS. Vigencia 01 Diciembre 2026",
+  "vigencia": "desde el 01 de Diciembre 2026",
+  "tablas": [
+   {
+    "titulo": "Residencial (R) y General",
+    "filas": [
+     {
+      "grupo": "Residencial 1 (Hasta 299 kWh/Bim)",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/Bim",
+      "valores": [
+       8526621.0,
+       7893019.0,
+       7681791.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residencial 2 (entre 300 y 599 kWh/Bim)",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/Bim",
+      "valores": [
+       9299861.0,
+       7640151.0,
+       9299861.0,
+       7086843.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residencial 1 (Hasta 299 kWh/Bim)",
+      "concepto": "Cargo Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       2973010.0,
+       1833257.0,
+       1297573.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residencial 2 (entre 300 y 599 kWh/Bim)",
+      "concepto": "Cargo Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       2889091.0,
+       1827595.0,
+       2889091.0,
+       1318000.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residencial 3 (Mayor o igual a 600 kWh/Bim)",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/Bim",
+      "valores": [
+       54659736.0,
+       41234213.0,
+       54659736.0,
+       36758465.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "GENERAL (G)",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/Bim",
+      "valores": [
+       19954529.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residencial 3 (Mayor o igual a 600 kWh/Bim)",
+      "concepto": "Cargo Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       2588566.0,
+       1655373.0,
+       2588566.0,
+       1188551.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "GENERAL (G)",
+      "concepto": "C. Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       3371091.0
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 2 (T2) - Grandes demandas (más de 10 kW), conectado a la red",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "CARGO COMERCIALIZACIÓN",
+      "unidad": "$/mes",
+      "valores": [
+       44163855.0,
+       44163855.0,
+       65293666.0,
+       65293666.0,
+       643319909.0,
+       643319909.0,
+       868409562.0,
+       868409562.0,
+       2834182484.0,
+       2834182484.0
+      ],
+      "columnas": [
+       "T2 R BT 10–300 kW",
+       "T2 R BT ≥ 300 kW",
+       "T2 B MT/BT 10–300 kW",
+       "T2 B MT/BT ≥ 300 kW",
+       "T2 R MT 10–300 kW",
+       "T2 R MT ≥ 300 kW",
+       "T2 B AT/MT 10–300 kW",
+       "T2 B AT/MT ≥ 300 kW",
+       "T2 R AT 10–300 kW",
+       "T2 R AT ≥ 300 kW"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "USO DE RED",
+      "unidad": "$/kW-mes",
+      "valores": [
+       65474663.0,
+       65474663.0,
+       55075170.0,
+       55075170.0,
+       50809195.0,
+       50809195.0,
+       39095629.0,
+       39095629.0,
+       28017405.0,
+       28017405.0
+      ],
+      "columnas": [
+       "T2 R BT 10–300 kW",
+       "T2 R BT ≥ 300 kW",
+       "T2 B MT/BT 10–300 kW",
+       "T2 B MT/BT ≥ 300 kW",
+       "T2 R MT 10–300 kW",
+       "T2 R MT ≥ 300 kW",
+       "T2 B AT/MT 10–300 kW",
+       "T2 B AT/MT ≥ 300 kW",
+       "T2 R AT 10–300 kW",
+       "T2 R AT ≥ 300 kW"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "CONSUMO DE POTENCIA",
+      "unidad": "$/kW-mes",
+      "valores": [
+       10454284.0,
+       10454284.0,
+       10233507.0,
+       10233507.0,
+       10038096.0,
+       10038096.0,
+       9781617.0,
+       9781617.0,
+       9633820.0,
+       9633820.0
+      ],
+      "columnas": [
+       "T2 R BT 10–300 kW",
+       "T2 R BT ≥ 300 kW",
+       "T2 B MT/BT 10–300 kW",
+       "T2 B MT/BT ≥ 300 kW",
+       "T2 R MT 10–300 kW",
+       "T2 R MT ≥ 300 kW",
+       "T2 B AT/MT 10–300 kW",
+       "T2 B AT/MT ≥ 300 kW",
+       "T2 R AT 10–300 kW",
+       "T2 R AT ≥ 300 kW"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "PICO (P) - 18 a 23hs.",
+      "unidad": "$/kWh",
+      "valores": [
+       1616035.0,
+       1849269.0,
+       1528600.0,
+       1749216.0,
+       1511038.0,
+       1729119.0,
+       1472413.0,
+       1684920.0,
+       1451770.0,
+       1661298.0
+      ],
+      "columnas": [
+       "T2 R BT 10–300 kW",
+       "T2 R BT ≥ 300 kW",
+       "T2 B MT/BT 10–300 kW",
+       "T2 B MT/BT ≥ 300 kW",
+       "T2 R MT 10–300 kW",
+       "T2 R MT ≥ 300 kW",
+       "T2 B AT/MT 10–300 kW",
+       "T2 B AT/MT ≥ 300 kW",
+       "T2 R AT 10–300 kW",
+       "T2 R AT ≥ 300 kW"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "RESTO (R) - 05 a 18hs.",
+      "unidad": "$/kWh",
+      "valores": [
+       1565805.0,
+       1790416.0,
+       1481088.0,
+       1693547.0,
+       1464073.0,
+       1674090.0,
+       1426648.0,
+       1631297.0,
+       1406647.0,
+       1608426.0
+      ],
+      "columnas": [
+       "T2 R BT 10–300 kW",
+       "T2 R BT ≥ 300 kW",
+       "T2 B MT/BT 10–300 kW",
+       "T2 B MT/BT ≥ 300 kW",
+       "T2 R MT 10–300 kW",
+       "T2 R MT ≥ 300 kW",
+       "T2 B AT/MT 10–300 kW",
+       "T2 B AT/MT ≥ 300 kW",
+       "T2 R AT 10–300 kW",
+       "T2 R AT ≥ 300 kW"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "VALLE (V) - 23 a 05hs.",
+      "unidad": "$/kWh",
+      "valores": [
+       1556223.0,
+       1779179.0,
+       1472024.0,
+       1682918.0,
+       1455113.0,
+       1663583.0,
+       1417917.0,
+       1621059.0,
+       1398038.0,
+       1598332.0
+      ],
+      "columnas": [
+       "T2 R BT 10–300 kW",
+       "T2 R BT ≥ 300 kW",
+       "T2 B MT/BT 10–300 kW",
+       "T2 B MT/BT ≥ 300 kW",
+       "T2 R MT 10–300 kW",
+       "T2 R MT ≥ 300 kW",
+       "T2 B AT/MT 10–300 kW",
+       "T2 B AT/MT ≥ 300 kW",
+       "T2 R AT 10–300 kW",
+       "T2 R AT ≥ 300 kW"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "edeste",
+  "detectado": "2026-12-05T09:47:01+00:00",
+  "sha256": "d7b0fac4aa00babf96417438d57eba69077690e82ed6442e244fc26561fd5307",
+  "url": "https://epremendoza.gob.ar/2019/informesT/cuadrosT-Vigentes/CT%20Res%20248-2026.pdf",
+  "titulo": "CUADROS TARIFARIOS. Vigencia 01 Diciembre 2026",
+  "vigencia": "desde el 01 de Diciembre 2026",
+  "tablas": [
+   {
+    "titulo": "Residencial (R) y General",
+    "filas": [
+     {
+      "grupo": "Residencial 1 (Hasta 299 kWh/Bim)",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/Bim",
+      "valores": [
+       8526621.0,
+       7893019.0,
+       7681791.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residencial 2 (entre 300 y 599 kWh/Bim)",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/Bim",
+      "valores": [
+       9299861.0,
+       7640151.0,
+       9299861.0,
+       7086843.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residencial 1 (Hasta 299 kWh/Bim)",
+      "concepto": "Cargo Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       2973010.0,
+       1833257.0,
+       1297573.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residencial 2 (entre 300 y 599 kWh/Bim)",
+      "concepto": "Cargo Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       2889091.0,
+       1827595.0,
+       2889091.0,
+       1318000.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residencial 3 (Mayor o igual a 600 kWh/Bim)",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/Bim",
+      "valores": [
+       54659736.0,
+       41234213.0,
+       54659736.0,
+       36758465.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "GENERAL (G)",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/Bim",
+      "valores": [
+       19954529.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Residencial 3 (Mayor o igual a 600 kWh/Bim)",
+      "concepto": "Cargo Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       2588566.0,
+       1655373.0,
+       2588566.0,
+       1188551.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "GENERAL (G)",
+      "concepto": "C. Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       3371091.0
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 2 (T2) - Grandes demandas (más de 10 kW), conectado a la red",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "CARGO COMERCIALIZACIÓN",
+      "unidad": "$/mes",
+      "valores": [
+       44163855.0,
+       44163855.0,
+       65293666.0,
+       65293666.0,
+       643319909.0,
+       643319909.0,
+       868409562.0,
+       868409562.0,
+       2834182484.0,
+       2834182484.0
+      ],
+      "columnas": [
+       "T2 R BT 10–300 kW",
+       "T2 R BT ≥ 300 kW",
+       "T2 B MT/BT 10–300 kW",
+       "T2 B MT/BT ≥ 300 kW",
+       "T2 R MT 10–300 kW",
+       "T2 R MT ≥ 300 kW",
+       "T2 B AT/MT 10–300 kW",
+       "T2 B AT/MT ≥ 300 kW",
+       "T2 R AT 10–300 kW",
+       "T2 R AT ≥ 300 kW"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "USO DE RED",
+      "unidad": "$/kW-mes",
+      "valores": [
+       65474663.0,
+       65474663.0,
+       55075170.0,
+       55075170.0,
+       50809195.0,
+       50809195.0,
+       39095629.0,
+       39095629.0,
+       28017405.0,
+       28017405.0
+      ],
+      "columnas": [
+       "T2 R BT 10–300 kW",
+       "T2 R BT ≥ 300 kW",
+       "T2 B MT/BT 10–300 kW",
+       "T2 B MT/BT ≥ 300 kW",
+       "T2 R MT 10–300 kW",
+       "T2 R MT ≥ 300 kW",
+       "T2 B AT/MT 10–300 kW",
+       "T2 B AT/MT ≥ 300 kW",
+       "T2 R AT 10–300 kW",
+       "T2 R AT ≥ 300 kW"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "CONSUMO DE POTENCIA",
+      "unidad": "$/kW-mes",
+      "valores": [
+       10454284.0,
+       10454284.0,
+       10233507.0,
+       10233507.0,
+       10038096.0,
+       10038096.0,
+       9781617.0,
+       9781617.0,
+       9633820.0,
+       9633820.0
+      ],
+      "columnas": [
+       "T2 R BT 10–300 kW",
+       "T2 R BT ≥ 300 kW",
+       "T2 B MT/BT 10–300 kW",
+       "T2 B MT/BT ≥ 300 kW",
+       "T2 R MT 10–300 kW",
+       "T2 R MT ≥ 300 kW",
+       "T2 B AT/MT 10–300 kW",
+       "T2 B AT/MT ≥ 300 kW",
+       "T2 R AT 10–300 kW",
+       "T2 R AT ≥ 300 kW"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "PICO (P) - 18 a 23hs.",
+      "unidad": "$/kWh",
+      "valores": [
+       1616035.0,
+       1849269.0,
+       1528600.0,
+       1749216.0,
+       1511038.0,
+       1729119.0,
+       1472413.0,
+       1684920.0,
+       1451770.0,
+       1661298.0
+      ],
+      "columnas": [
+       "T2 R BT 10–300 kW",
+       "T2 R BT ≥ 300 kW",
+       "T2 B MT/BT 10–300 kW",
+       "T2 B MT/BT ≥ 300 kW",
+       "T2 R MT 10–300 kW",
+       "T2 R MT ≥ 300 kW",
+       "T2 B AT/MT 10–300 kW",
+       "T2 B AT/MT ≥ 300 kW",
+       "T2 R AT 10–300 kW",
+       "T2 R AT ≥ 300 kW"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "RESTO (R) - 05 a 18hs.",
+      "unidad": "$/kWh",
+      "valores": [
+       1565805.0,
+       1790416.0,
+       1481088.0,
+       1693547.0,
+       1464073.0,
+       1674090.0,
+       1426648.0,
+       1631297.0,
+       1406647.0,
+       1608426.0
+      ],
+      "columnas": [
+       "T2 R BT 10–300 kW",
+       "T2 R BT ≥ 300 kW",
+       "T2 B MT/BT 10–300 kW",
+       "T2 B MT/BT ≥ 300 kW",
+       "T2 R MT 10–300 kW",
+       "T2 R MT ≥ 300 kW",
+       "T2 B AT/MT 10–300 kW",
+       "T2 B AT/MT ≥ 300 kW",
+       "T2 R AT 10–300 kW",
+       "T2 R AT ≥ 300 kW"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "VALLE (V) - 23 a 05hs.",
+      "unidad": "$/kWh",
+      "valores": [
+       1556223.0,
+       1779179.0,
+       1472024.0,
+       1682918.0,
+       1455113.0,
+       1663583.0,
+       1417917.0,
+       1621059.0,
+       1398038.0,
+       1598332.0
+      ],
+      "columnas": [
+       "T2 R BT 10–300 kW",
+       "T2 R BT ≥ 300 kW",
+       "T2 B MT/BT 10–300 kW",
+       "T2 B MT/BT ≥ 300 kW",
+       "T2 R MT 10–300 kW",
+       "T2 R MT ≥ 300 kW",
+       "T2 B AT/MT 10–300 kW",
+       "T2 B AT/MT ≥ 300 kW",
+       "T2 R AT 10–300 kW",
+       "T2 R AT ≥ 300 kW"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
