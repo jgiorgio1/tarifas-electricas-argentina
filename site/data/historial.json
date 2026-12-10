@@ -45562,5 +45562,3790 @@
     ]
    }
   ]
+ },
+ {
+  "id": "secheep",
+  "detectado": "2026-12-10T10:42:06+00:00",
+  "sha256": "5082a5864496c2c5152e14d9a5c7aea2f125e35179f190eae37fcbc066324176",
+  "url": "https://www.secheep.gob.ar/downloads/paginas/cuadros-tarifarios/Anexo-I-y-II-Cuadro-Tarifario-de-aplicacion-y-sin-subsidio-Diciembre-2026.pdf",
+  "titulo": "Anexo I y II Cuadro Tarifario de aplicaciÃ³n y sin subsidio - Diciembre 2026",
+  "vigencia": null,
+  "tablas": [
+   {
+    "titulo": "Página 1 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "Cargo Variable Lros. 50 KWh-mes",
+      "concepto": "Cargo Variable stes. 100 KWh-mes",
+      "unidad": "$/KWh",
+      "valores": [
+       173.4119,
+       48.3844,
+       221.7963
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 300 KWh-mes",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/MES",
+      "valores": [
+       null,
+       3631.72,
+       3631.72
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 300 KWh-mes",
+      "concepto": "Cargo Variable Lros. 50 KWh-mes",
+      "unidad": "$/KWh",
+      "valores": [
+       59.9304,
+       30.75,
+       90.6804
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable stes. 100 KWh-mes",
+      "concepto": "Cargo Variable stes. 150 KWh-mes",
+      "unidad": "$/Kwh",
+      "valores": [
+       59.9304
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable stes. 100 KWh-mes",
+      "concepto": "Cargo Variable stes. 200 KWh-mes",
+      "unidad": "$/Kwh",
+      "valores": [
+       59.9304
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Excedente s/Res. Sech. 9759",
+      "unidad": "$/KWh",
+      "valores": [
+       43.353,
+       32.6696,
+       76.0225
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Excedente s/Res. Sech. 9759",
+      "unidad": "$/KWh",
+      "valores": [
+       43.353,
+       32.6696,
+       76.0225
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Cargo Variable 1ros. 50 KWh-mes",
+      "unidad": "$/KWh",
+      "valores": [
+       173.4119,
+       30.75,
+       204.1619
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Cargo Variable exc. 50 KWh-mes",
+      "unidad": "$/Kwh",
+      "valores": [
+       173.4119,
+       48.3844,
+       221.7963
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Cargo Variable 1ros, 50 KWh-mes",
+      "unidad": "$/KwWh",
+      "valores": [
+       59.9304,
+       30.75,
+       90.6804
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Cargo Variable exc. 50 KWh-mes",
+      "unidad": "$/KwWh",
+      "valores": [
+       59.9304,
+       48.3844,
+       108.3148
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Cargo Variable 1ros. 50 KWh-mes",
+      "unidad": "$/KwWh",
+      "valores": [
+       3.0287,
+       30.75,
+       33.7787
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Cargo Variable stes. 100 KWh-mes",
+      "unidad": "$/KWh",
+      "valores": [
+       3.0287,
+       48.3844,
+       51.4131
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Cargo Variable stes. 150 KWh-mes",
+      "unidad": "$/KWh",
+      "valores": [
+       3.0287
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Cargo Variable exc. 300 KWh-mes",
+      "unidad": "$/Kwh",
+      "valores": [
+       3.0287
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Siguientes 50 Kwh",
+      "unidad": "$/KWh",
+      "valores": [
+       29.9652,
+       24.1922,
+       54.1574
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Primeros 50 Kwh",
+      "unidad": "$/KwWh",
+      "valores": [
+       59.9304,
+       30.75
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Siguientes 100 Kwh",
+      "unidad": "$/KWh",
+      "valores": [
+       59.9304
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Siguientes 30 Kwh",
+      "unidad": "$/KWh",
+      "valores": [
+       59.9304
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Primeros 50 Kwh",
+      "unidad": "$/KWh",
+      "valores": [
+       59.9304,
+       30.75,
+       90.6804
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "RESIDENCIAL SIN MEDICIÓN",
+      "concepto": "¡Siguientes 100 Kwh",
+      "unidad": "$/KWh",
+      "valores": [
+       59.9304
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Siguientes 100 Kwh",
+      "unidad": "$/Kwh",
+      "valores": [
+       59.9304
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable KWh-mes",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/MES",
+      "valores": [
+       null,
+       9947.88,
+       9947.88
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable KWh-mes",
+      "concepto": "Cargo Variable exc. KWh-mes",
+      "unidad": "$/KwWh",
+      "valores": [
+       170.0427
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable KWh-mes",
+      "concepto": "Cargo Variable KWh-mes",
+      "unidad": "$/KWh",
+      "valores": [
+       3.21
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable KWh-mes",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/MES",
+      "valores": [
+       null,
+       8156.77,
+       8156.77
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 2 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "Energía del Chaco",
+      "concepto": "Cargo Variable iros. 1? 1000kwh . |$/KWh",
+      "unidad": null,
+      "valores": [
+       204.947
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "INDUSTRIAL PEQUEÑO 2B",
+      "concepto": "Cargo Variable stes. 1000 kwh",
+      "unidad": "$/KwWh",
+      "valores": [
+       204.947,
+       91.7377,
+       296.6847
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable KWh-mes",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/MES",
+      "valores": [
+       null,
+       8156.77,
+       8156.77
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable KWh-mes",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       9275.47,
+       null,
+       9275.47
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable KWh-mes",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       6638.81,
+       6638.81
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable KWh-mes",
+      "concepto": "Cargo Potencia Contratada Fuera Punta [$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       7769.96,
+       7769.96
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/Kwh | 203,6500",
+      "concepto": "$/KWh | 166,1413",
+      "unidad": null,
+      "valores": [
+       4.6989,
+       170.8402
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       160.2115,
+       4.6989,
+       164.9104
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       9275.47,
+       null,
+       9275.47
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KwW",
+      "valores": [
+       null,
+       6638.81,
+       6638.81
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       8032.96,
+       8032.96
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/KWwh | 161,1615 | 7,9989 | 169,1604",
+      "concepto": "$/KWh 160,2115",
+      "unidad": null,
+      "valores": [
+       7.9989,
+       168.2104
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       2318.87,
+       null,
+       2318.87
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KWwW",
+      "valores": [
+       null,
+       6638.81,
+       6638.81
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       7769.96,
+       7769.96
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Energía Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       48.9499,
+       4.6989,
+       53.6488
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       47.8463,
+       4.6989,
+       52.5452
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       4637.74,
+       null,
+       4637.74
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KwW",
+      "valores": [
+       null,
+       3319.41,
+       3319.41
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       3884.98,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       160.2115,
+       4.6989,
+       164.9104
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       null,
+       9297.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       5103.46,
+       5103.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/kwh | 1611615 | 46989 | 165,8604",
+      "concepto": "$/Kwh | 161,7343",
+      "unidad": null,
+      "valores": [
+       3.8347,
+       165.569
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       155.9618,
+       3.8347,
+       159.7965
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       9297.23,
+       null,
+       9297.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       5103.46,
+       5103.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada Fuera Punta j$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       7170.37,
+       7170.37
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/Kwh | 1568866 | 3,8347 | 160,7213",
+      "concepto": "$/Kwh | 161,7343",
+      "unidad": null,
+      "valores": [
+       7.1347,
+       168.869
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 3 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "GRANDES POTENCIAS",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       2324.31,
+       null,
+       2324.31
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CLUBES - Ley N* 27.098",
+      "concepto": "Cargo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       6907.37,
+       6907.37
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "MEDIA TENSIÓN<300 KW",
+      "concepto": "Cargo Energía Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       47.6514,
+       3.8347,
+       51.4861
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "MEDIA TENSIÓN<300 KW",
+      "concepto": "Cargo Energía Resto",
+      "unidad": "$/Kwh",
+      "valores": [
+       46.7491,
+       3.8347,
+       50.5838
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "MEDIA TENSIÓN<300 KW",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/Kwh",
+      "valores": [
+       46.5772,
+       3.8347,
+       50.4119
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "GRANDES POTENCIAS",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       4648.62,
+       null,
+       4648.62
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "GRANDES POTENCIAS",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       2551.73,
+       2551.73
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "GRANDES POTENCIAS",
+      "concepto": "Cargo Potencia Contratada Fuera Punta [$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       3453.69,
+       3453.69
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KwWh",
+      "valores": [
+       155.9618,
+       3.8347,
+       159.7965
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KwW",
+      "valores": [
+       9275.47,
+       null,
+       9275.47
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       6638.81,
+       6638.81
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada Fuera Punta [$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       7769.96,
+       7769.96
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/Kwh",
+      "valores": [
+       182.3157,
+       4.6989,
+       187.0146
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       9275.47,
+       null,
+       9275.47
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       6638.81,
+       6638.81
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada Fuera Punta $/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       8032.96,
+       8032.96
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       182.3157,
+       7.9989,
+       190.3146
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       2318.87,
+       null,
+       2318.87
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       6638.81,
+       6638.81
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       7769.96,
+       7769.96
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/xwh | 183,4298 | 7,9989 | 191,4287",
+      "concepto": "5/Kwh | 48,9499",
+      "unidad": null,
+      "valores": [
+       4.6989,
+       53.6488
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       47.8463,
+       4.6989,
+       52.5452
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       4637.74,
+       null,
+       4637.74
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       3319.41,
+       3319.41
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/xwh | 183,4298 | 7,9989 | 191,4287",
+      "concepto": "$/KWh | 189,2646",
+      "unidad": null,
+      "valores": [
+       4.6989,
+       193.9635
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/Kwh",
+      "valores": [
+       182.3157,
+       4.6989,
+       187.0146
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       9297.23,
+       null,
+       9297.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       5103.46,
+       5103.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/Kwh",
+      "valores": [
+       177.4797,
+       3.8347,
+       181.3144
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KwW",
+      "valores": [
+       9297.23,
+       null,
+       9297.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       5103.46,
+       5103.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada Fuera Punta [$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       7170.37,
+       7170.37
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 4 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "GRANDES POTENCIAS",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       2324.31,
+       null,
+       2324.31
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CLUBES - Ley N* 27.098",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       5103.46,
+       5103.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CLUBES - Ley N* 27.098",
+      "concepto": "Cargo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       6907.37,
+       6907.37
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "2026 - Año del 1002 Aniversario de la sanción de la Ley de Derechos Civiles de la",
+      "concepto": "$/KWwh | 46,5772",
+      "unidad": null,
+      "valores": [
+       3.8347,
+       50.4119
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       4648.62,
+       null,
+       4648.62
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       2551.73,
+       2551.73
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       3453.69,
+       3453.69
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/Kwh",
+      "valores": [
+       177.4797,
+       3.8347,
+       181.3144
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       9138.23,
+       null,
+       9138.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "MEDIA TENSIÓN2300 KW",
+      "concepto": "COOPERATIVA ELECTRIFICACIÓN |Cargo Potencia Contratada en Punta",
+      "unidad": "$/KWwW",
+      "valores": [
+       null,
+       3994.63,
+       3994.63
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada Fuera Punta |5/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       4139.09,
+       4139.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Pico",
+      "unidad": "$/KWwWh",
+      "valores": [
+       159.3839,
+       3.62,
+       163.0039
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Resto",
+      "unidad": "$/Kwh",
+      "valores": [
+       154.6067,
+       3.62,
+       158.2267
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/Kwh | 1785642 | 3,8347 | 182,3989",
+      "concepto": "$/Kwh 153,6953",
+      "unidad": null,
+      "valores": [
+       3.62,
+       157.3153
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "RURAL Y DISTRBUIDOR",
+      "concepto": "COOPERATIVA ELECTRIFICACIÓN [Cargo Potencia Adquirida",
+      "unidad": "$/Kw",
+      "valores": [
+       2284.56,
+       null,
+       2284.56
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       3994.63,
+       3994.63
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Energía Pico",
+      "unidad": "$/Kwh",
+      "valores": [
+       46.959,
+       3.62,
+       50.579
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Energía Resto",
+      "unidad": "$/KwWh",
+      "valores": [
+       46.0699,
+       3.62,
+       49.6899
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       45.9004,
+       3.62,
+       49.5204
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CONSUMOS HASTA 500 KWH-",
+      "concepto": "COOPERATIVA ELECTRIFICACIÓN |cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       9138.23,
+       null,
+       9138.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       null,
+       4139.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Energía Pico",
+      "unidad": "$/Kwh",
+      "valores": [
+       126.3435,
+       3.62,
+       129.9635
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/Kwh | 1785642 | 3,8347 | 182,3989",
+      "concepto": "$/KWh 122,7869",
+      "unidad": null,
+      "valores": [
+       3.62,
+       126.4069
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       122.1088,
+       3.62,
+       125.7288
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       1146.22,
+       6638.81,
+       7785.03
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "EXC. 500 KWH-MES",
+      "concepto": "PEAJE POR TRANSPORTE FIRME [Cargo Potencia Contratada Fuera Punta [$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       8032.96,
+       8032.96
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Pico",
+      "unidad": "$/Kwh",
+      "valores": [
+       16.7688,
+       7.9989,
+       24.7677
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Resto",
+      "unidad": "$/Kwh",
+      "valores": [
+       16.192,
+       7.9989,
+       24.1909
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       16.082,
+       7.9989,
+       24.0809
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KwW",
+      "valores": [
+       1146.22,
+       6638.81,
+       7785.03
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "BAJA TENSIÓN < 300 KW",
+      "concepto": "PEAJE POR TRANSPORTE FIRME Cargo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       8032.96,
+       8032.96
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Pico",
+      "unidad": "$/KWwh",
+      "valores": [
+       19.4471,
+       7.9989,
+       27.446
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Resto",
+      "unidad": "$/KwWh",
+      "valores": [
+       18.7713,
+       7.9989,
+       26.7702
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "5/KWwWh",
+      "valores": [
+       18.6423,
+       7.9989,
+       26.6412
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "BAJA TENSIÓN > 300 KW",
+      "concepto": "PEAJE POR TRANSPORTE FIRME Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       928.89,
+       null,
+       6032.35
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "argo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       7170.37,
+       7170.37
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       12.9286,
+       7.1347,
+       20.0633
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Resto",
+      "unidad": "$/KWh",
+      "valores": [
+       12.4839,
+       7.1347,
+       19.6186
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/Kwh",
+      "valores": [
+       12.3991,
+       7.1347,
+       19.5338
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 5 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "Energía del Chaco",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KWwW",
+      "valores": [
+       928.89,
+       5103.46,
+       6032.35
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Energía del Chaco",
+      "concepto": "PEAJE POR TRANSPORTE FIRME [Cargo Potencia Contratada Fuera Punta $/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       7170.37,
+       7170.37
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Pico '",
+      "concepto": "Cargo Energía Resto",
+      "unidad": "$/KWn",
+      "valores": [
+       14.4725,
+       7.1347,
+       21.6072
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Pico '",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/Kwh",
+      "valores": [
+       14.373,
+       7.1347,
+       21.5077
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Por cada KWh inyectado a la red",
+      "concepto": "Energía inyectada en Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       132.634,
+       132.634
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "2026 — Año del 1002 Aniversario de la sanción de la Ley de Derechos Civiles de la",
+      "concepto": "$/Kwh ¡| 128,2310",
+      "unidad": null,
+      "valores": [
+       128.231
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "2026 — Año del 1002 Aniversario de la sanción de la Ley de Derechos Civiles de la",
+      "concepto": "$/Kwh | 127,3910",
+      "unidad": null,
+      "valores": [
+       127.391
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "BAJA Y MEDIA TENSIÓN < 300KW [Energía inyectada en Valle",
+      "concepto": "USUARIO - GENERADOR GDES. — [Energía inyectada en Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       153.079,
+       153.079
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Energía inyectada en Resto",
+      "concepto": "Energía inyectada en Resto",
+      "unidad": "$/Kwh",
+      "valores": [
+       147.92,
+       147.92
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "2026 — Año del 1002 Aniversario de la sanción de la Ley de Derechos Civiles de la",
+      "concepto": "$/Kwh | 146,9350",
+      "unidad": null,
+      "valores": [
+       146.935
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 6 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "Res. SEN? 305/26 y N* 328/26 - Res. MIOySP N”479/26 Anexo Ill",
+      "concepto": "Cargo Variable 1ros. 50 KWh-mes",
+      "unidad": "$/KWh",
+      "valores": [
+       173.4119
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Res. SEN? 305/26 y N* 328/26 - Res. MIOySP N”479/26 Anexo Ill",
+      "concepto": "Cargo Variable stes. 100 KWh-mes",
+      "unidad": "$/Kwh",
+      "valores": [
+       null,
+       48.3844,
+       221.7963
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 300 KWh-mes",
+      "concepto": "Cargo Variable iros. 50 KWh-mes",
+      "unidad": "$/Kwh",
+      "valores": [
+       173.4119
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable stes. 100 KWh-mes",
+      "concepto": "Cargo Variable stes. 150 KWh-mes",
+      "unidad": "$/Kwh",
+      "valores": [
+       173.4119
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable stes. 100 KWh-mes",
+      "concepto": "Cargo Variable stes. 200 KWh-mes",
+      "unidad": "$/Kwh",
+      "valores": [
+       173.4119
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Excedente s/Res. Sech, 9759",
+      "unidad": "$/Kwh",
+      "valores": [
+       43.353
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 500 KWh-mes",
+      "concepto": "Excedente s/Res. Sech. 9759",
+      "unidad": "$/KWh",
+      "valores": [
+       43.353,
+       32.6696,
+       76.0225
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/Kwh | 173,4119",
+      "concepto": "$/Kwh 173,4119",
+      "unidad": null,
+      "valores": [
+       48.3844,
+       221.7963
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/Kwh | 173,4119",
+      "concepto": "$/KwWh 173,4119",
+      "unidad": null,
+      "valores": [
+       30.75,
+       204.1619
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable 1ros. 50 KWh-mes",
+      "concepto": "Cargo Variable stes. 100 KWh-mes",
+      "unidad": "$/KWh",
+      "valores": [
+       173.4119
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable exc. 300 KWh-mes",
+      "concepto": "Siguientes 50 Kwh",
+      "unidad": "$/KWh",
+      "valores": [
+       86.706
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/KWh | 173,4119",
+      "concepto": "$/KWwh 173,4119",
+      "unidad": null,
+      "valores": [
+       30.75,
+       204.1619
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Variable KWh-mes",
+      "concepto": "Cargo Variable exc. KWh-mes",
+      "unidad": "$/KWh",
+      "valores": [
+       170.0427
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 7 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "Energía del Chaco",
+      "concepto": "Cargo Variable 1ros. 1* 1000 kwh",
+      "unidad": "$/KWh",
+      "valores": [
+       204.947
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "INDUSTRIAL PEQUEÑO 28",
+      "concepto": "Cargo Variable stes. 1000 kwh",
+      "unidad": "$/Kwn",
+      "valores": [
+       204.947
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "INDUSTRIAL PEQUEÑO 28",
+      "concepto": "Cargo Variable Exce. 2000 kwh",
+      "unidad": "$/Kwh",
+      "valores": [
+       204.947
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "INDUSTRIAL PEQUEÑO 28",
+      "concepto": "Cargo Variable KWh-mes",
+      "unidad": "$/KWh",
+      "valores": [
+       203.65
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "INDUSTRIAL PEQUEÑO 28",
+      "concepto": "Cargo Variable KWh-mes",
+      "unidad": "$/KWwh",
+      "valores": [
+       203.65
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "GRANDES POTENCIAS",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       9275.47,
+       null,
+       9275.47
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "PARTICULAR Y NACIONAL",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       6638.81,
+       6638.81
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "PARTICULAR Y NACIONAL",
+      "concepto": "Cargo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       7769.96,
+       7769.96
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/Kwh",
+      "valores": [
+       160.2115,
+       4.6989,
+       164.9104
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       9275.47,
+       null,
+       9275.47
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       6638.81,
+       6638.81
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       8032.96,
+       8032.96
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/Kwh | 161,615 | 7,9989 | 169,1604",
+      "concepto": "$/KWh 160,2115",
+      "unidad": null,
+      "valores": [
+       7.9989,
+       168.2104
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       9275.47,
+       null,
+       9275.47
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/Kw",
+      "valores": [
+       null,
+       6638.81,
+       6638.81
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       160.2115,
+       4.6989,
+       164.9104
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       4637.74,
+       null,
+       4637.74
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       3319.41,
+       3319.41
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/xwh | 1611615 | 46989 | 165,8604",
+      "concepto": "$/Kwh | 166,1413",
+      "unidad": null,
+      "valores": [
+       4.6989,
+       170.8402
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       160.2115,
+       4.6989,
+       164.9104
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       9297.23,
+       null,
+       9297.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/xwh | 161,1615 | 46989 | 165,8604",
+      "concepto": "$/KwWh | 161,7343",
+      "unidad": null,
+      "valores": [
+       3.8347,
+       165.569
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Pico",
+      "concepto": "Cargo Energía Resto",
+      "unidad": "$/KWh",
+      "valores": [
+       156.8866,
+       3.8347,
+       160.7213
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Pico",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KwWh",
+      "valores": [
+       155.9618,
+       3.8347,
+       159.7965
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Pico",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KwW",
+      "valores": [
+       9297.23,
+       null,
+       9297.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Pico",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KwW",
+      "valores": [
+       null,
+       5103.46,
+       5103.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Pico",
+      "concepto": "Cargo Potencia Contratada Fuera Punta j$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       7170.37,
+       7170.37
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/xwh | 161,1615 | 46989 | 165,8604",
+      "concepto": "$/Kwh | 161,7343",
+      "unidad": null,
+      "valores": [
+       7.1347,
+       168.869
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 8 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "GRANDES POTENCIAS",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/Kw",
+      "valores": [
+       9297.23,
+       null,
+       9297.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CLUBES - Ley N* 27.098",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KwW",
+      "valores": [
+       null,
+       5103.46,
+       5103.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CLUBES - Ley N* 27.098",
+      "concepto": "Cargo Potencia Contratada Fuera Punta |$5/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       6907.37,
+       6907.37
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/kwhn | 1568866 | 3,8347 | 160,7213",
+      "concepto": "$/Kwh | 155,9618",
+      "unidad": null,
+      "valores": [
+       3.8347,
+       159.7965
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       4648.62,
+       null,
+       4648.62
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KWwW",
+      "valores": [
+       null,
+       2551.73,
+       2551.73
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       null,
+       3453.69
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "s$/kwn | 1568866 | 3,8347 | 160,7213",
+      "concepto": "$/Kwh | 155,9618",
+      "unidad": null,
+      "valores": [
+       3.8347,
+       159.7965
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       9275.47,
+       null,
+       9275.47
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KwW",
+      "valores": [
+       null,
+       6638.81,
+       6638.81
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/Kwh",
+      "valores": [
+       182.3157,
+       4.6989,
+       187.0146
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       9275.47,
+       null,
+       9275.47
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       6638.81,
+       6638.81
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/kwh | 183,4298 | 46989 | 188,1287",
+      "concepto": "$/Kwh | 189,2646",
+      "unidad": null,
+      "valores": [
+       7.9989,
+       197.2635
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KwWh",
+      "valores": [
+       182.3157,
+       7.9989,
+       190.3146
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KwW",
+      "valores": [
+       null,
+       6638.81,
+       6638.81
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/Kwh",
+      "valores": [
+       182.3157,
+       4.6989,
+       187.0146
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KWwW",
+      "valores": [
+       4637.74,
+       null,
+       4637.74
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       3319.41,
+       3319.41
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       189.2646,
+       4.6989,
+       193.9635
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KwWh",
+      "valores": [
+       182.3157,
+       4.6989,
+       187.0146
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       9297.23,
+       null,
+       9297.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       5103.46,
+       5103.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada Fuera Punta [$/KwW",
+      "unidad": null,
+      "valores": [
+       null,
+       6907.37,
+       6907.37
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/Kwh | 1785642 | 3,8347 | 182,3989",
+      "concepto": "$/Kwh | 177,4797",
+      "unidad": null,
+      "valores": [
+       3.8347,
+       181.3144
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/Kw",
+      "valores": [
+       9297.23,
+       null,
+       9297.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       5103.46,
+       5103.46
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 9 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "GRANDES POTENCIAS",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       9297.23,
+       null,
+       9297.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CLUBES - Ley N* 27.098",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       5103.46,
+       5103.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "CLUBES - Ley N* 27.098",
+      "concepto": "Cargo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       6907.37,
+       6907.37
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/Kwh",
+      "valores": [
+       177.4797,
+       3.8347,
+       181.3144
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       4648.62,
+       null,
+       4648.62
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Resto",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       2551.73,
+       2551.73
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/KWh | 178,5642 | 3,8347 | 182,3989",
+      "concepto": "177/4797",
+      "unidad": null,
+      "valores": [
+       3.8347,
+       181.3144
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Adquirida",
+      "unidad": "$/KW",
+      "valores": [
+       9138.23,
+       null,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "MEDIA TENSION2300 KW",
+      "concepto": "COOPERATIVA ELECTRIFICACIÓN [Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       null,
+       3994.63,
+       3994.63
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/KWh | 178,5642 | 3,8347 | 182,3989",
+      "concepto": "$/KwWh | 159,3839",
+      "unidad": null,
+      "valores": [
+       3.62,
+       163.0039
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Pico",
+      "concepto": "Cargo Energía Resto",
+      "unidad": "$/Kwh",
+      "valores": [
+       154.6067,
+       3.62,
+       158.2267
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "$/KWh | 178,5642 | 3,8347 | 182,3989",
+      "concepto": "$/KwWh 153,6953",
+      "unidad": null,
+      "valores": [
+       3.62,
+       157.3153
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       1146.22,
+       6638.81,
+       7785.03
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "RURAL Y DISTRBUIDOR",
+      "concepto": "PEAJE POR TRANSPORTE FIRME — [Cargo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       8032.96,
+       8032.96
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Energía Pico",
+      "unidad": "$/Kwh",
+      "valores": [
+       16.7688,
+       7.9989,
+       24.7677
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Energía Resto",
+      "unidad": "$/KWh",
+      "valores": [
+       16.192,
+       7.9989,
+       24.1909
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/Kwh",
+      "valores": [
+       16.082,
+       7.9989,
+       24.0809
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       1146.22,
+       6638.81,
+       7785.03
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "BAJA TENSIÓN < 300 Kw",
+      "concepto": "BAJA TENSIÓN = 300 KW FIRME Cargo Potencia Contratada Fuera Punta [$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       8032.96,
+       8032.96
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Energía Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       19.4471,
+       7.9989,
+       27.446
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Energía Resto",
+      "unidad": "$/KWh",
+      "valores": [
+       18.7713,
+       7.9989,
+       26.7702
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KWh",
+      "valores": [
+       18.6423,
+       7.9989,
+       26.6412
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       928.89,
+       5103.46,
+       6032.35
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "BAJA TENSIÓN < 300 Kw",
+      "concepto": "PEAJE POR TRANSPORTE FIRME Cargo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       7170.37,
+       7170.37
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Energía Pico",
+      "unidad": "$/KWh",
+      "valores": [
+       12.9286,
+       7.1347,
+       20.0633
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Energía Resto",
+      "unidad": "$/Kwh",
+      "valores": [
+       12.4839,
+       7.1347,
+       19.6186
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Energía Valle",
+      "unidad": "$/KwWh",
+      "valores": [
+       12.3991,
+       7.1347,
+       19.5338
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Potencia Contratada en Punta",
+      "unidad": "$/KW",
+      "valores": [
+       928.89,
+       5103.46,
+       6032.35
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "MEDIA TENSIÓN <300 KW",
+      "concepto": "PEAJE POR TRANSPORTE FIRME — ¡Cargo Potencia Contratada Fuera Punta |$/KW",
+      "unidad": null,
+      "valores": [
+       null,
+       7170.37,
+       7170.37
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Energía Pico",
+      "unidad": "$/Kwh",
+      "valores": [
+       14.9936,
+       7.1347,
+       22.1283
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Cargo Energía Valle",
+      "concepto": "Cargo Energía Resto",
+      "unidad": "$/Kwh",
+      "valores": [
+       14.4725,
+       7.1347,
+       21.6072
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "2026 - Año del 1002 Aniversario de la sanción de la Ley de Derechos Civiles de la",
+      "concepto": "\"",
+      "unidad": "$/KWwh",
+      "valores": [
+       14.373,
+       7.1347,
+       21.5077
+      ],
+      "columnas": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "edelar",
+  "detectado": "2026-12-10T10:42:06+00:00",
+  "sha256": "a606a8c63df28bc330cdd00b568a20b997d5fbf8caee977ebbe8dda833746e88",
+  "url": "https://www.edelar.com.ar/files.php?f=cuadro-tarifario.pdf",
+  "titulo": "Cuadro tarifario vigente (EDELAR)",
+  "vigencia": "NOVIEMBRE 2026",
+  "tablas": [
+   {
+    "titulo": "T1-R1 — Tarifa Residencial",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo s/ cmo de energía / Cargo Fijo c/ cmo de energía (un solo valor entre ambas filas del PDF)",
+      "unidad": "$/mes",
+      "valores": [
+       2874.26,
+       2874.26,
+       2874.26,
+       2874.26
+      ],
+      "columnas": [
+       "T1-R1-NS (Sin Subsidio)",
+       "T1-R1-ZM (Zona Muy Calida)",
+       "T1-R1-ZC (Zona Calida)",
+       "T1-R1-ZR (Zona Resto)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       216.2852,
+       100.7136,
+       100.7136,
+       100.7136
+      ],
+      "columnas": [
+       "T1-R1-NS (Sin Subsidio)",
+       "T1-R1-ZM (Zona Muy Calida)",
+       "T1-R1-ZC (Zona Calida)",
+       "T1-R1-ZR (Zona Resto)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "Subsidio Estado Nacional",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "columnas": [
+       "T1-R1-NS (Sin Subsidio)",
+       "T1-R1-ZM (Zona Muy Calida)",
+       "T1-R1-ZC (Zona Calida)",
+       "T1-R1-ZR (Zona Resto)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Sin consumo de Energia",
+      "unidad": "$/mes",
+      "valores": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "columnas": [
+       "T1-R1-NS (Sin Subsidio)",
+       "T1-R1-ZM (Zona Muy Calida)",
+       "T1-R1-ZC (Zona Calida)",
+       "T1-R1-ZR (Zona Resto)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Con consumo de Energia",
+      "unidad": "$/mes",
+      "valores": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "columnas": [
+       "T1-R1-NS (Sin Subsidio)",
+       "T1-R1-ZM (Zona Muy Calida)",
+       "T1-R1-ZC (Zona Calida)",
+       "T1-R1-ZR (Zona Resto)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Cargo Variable por Energia",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0,
+       -2.0143,
+       -14.0999,
+       -17.1213
+      ],
+      "columnas": [
+       "T1-R1-NS (Sin Subsidio)",
+       "T1-R1-ZM (Zona Muy Calida)",
+       "T1-R1-ZC (Zona Calida)",
+       "T1-R1-ZR (Zona Resto)"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "T1-R2 — Tarifa Residencial",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo s/ cmo de energía / Cargo Fijo c/ cmo de energía (un solo valor entre ambas filas del PDF)",
+      "unidad": "$/mes",
+      "valores": [
+       2874.26,
+       2874.26,
+       2874.26,
+       2874.26
+      ],
+      "columnas": [
+       "T1-R2-NS (Sin Subsidio)",
+       "T1-R2-ZM (Zona Muy Calida)",
+       "T1-R2-ZC (Zona Calida)",
+       "T1-R2-ZR (Zona Resto)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       null,
+       null,
+       97.7409,
+       null
+      ],
+      "columnas": [
+       "T1-R2-NS (Sin Subsidio)",
+       "T1-R2-ZM (Zona Muy Calida)",
+       "T1-R2-ZC (Zona Calida)",
+       "T1-R2-ZR (Zona Resto)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "Subsidio Estado Nacional",
+      "unidad": "$/kWh",
+      "valores": [
+       null,
+       null,
+       0.0,
+       null
+      ],
+      "columnas": [
+       "T1-R2-NS (Sin Subsidio)",
+       "T1-R2-ZM (Zona Muy Calida)",
+       "T1-R2-ZC (Zona Calida)",
+       "T1-R2-ZR (Zona Resto)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Sin consumo de Energia",
+      "unidad": "$/mes",
+      "valores": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "columnas": [
+       "T1-R2-NS (Sin Subsidio)",
+       "T1-R2-ZM (Zona Muy Calida)",
+       "T1-R2-ZC (Zona Calida)",
+       "T1-R2-ZR (Zona Resto)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Con consumo de Energia",
+      "unidad": "$/mes",
+      "valores": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "columnas": [
+       "T1-R2-NS (Sin Subsidio)",
+       "T1-R2-ZM (Zona Muy Calida)",
+       "T1-R2-ZC (Zona Calida)",
+       "T1-R2-ZR (Zona Resto)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Cargo Variable por Energia",
+      "unidad": "$/kWh",
+      "valores": [
+       null,
+       null,
+       -13.6837,
+       null
+      ],
+      "columnas": [
+       "T1-R2-NS (Sin Subsidio)",
+       "T1-R2-ZM (Zona Muy Calida)",
+       "T1-R2-ZC (Zona Calida)",
+       "T1-R2-ZR (Zona Resto)"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "T1-R3 — Tarifa Residencial",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo s/ cmo de energía / Cargo Fijo c/ cmo de energía (un solo valor entre ambas filas del PDF)",
+      "unidad": "$/mes",
+      "valores": [
+       2874.26,
+       2874.26,
+       2874.26,
+       2874.26
+      ],
+      "columnas": [
+       "T1-R3-NS (Sin Subsidio)",
+       "T1-R3-ZM (Zona Muy Calida)",
+       "T1-R3-ZC (Zona Calida)",
+       "T1-R3-ZR (Zona Resto)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Sin consumo de Energia",
+      "unidad": "$/mes",
+      "valores": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "columnas": [
+       "T1-R3-NS (Sin Subsidio)",
+       "T1-R3-ZM (Zona Muy Calida)",
+       "T1-R3-ZC (Zona Calida)",
+       "T1-R3-ZR (Zona Resto)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Con consumo de Energia",
+      "unidad": "$/mes",
+      "valores": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "columnas": [
+       "T1-R3-NS (Sin Subsidio)",
+       "T1-R3-ZM (Zona Muy Calida)",
+       "T1-R3-ZC (Zona Calida)",
+       "T1-R3-ZR (Zona Resto)"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "T1-RE1 — Tarifa Residencial",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo s/ cmo de energía",
+      "unidad": "$/mes",
+      "valores": [
+       2874.26,
+       2874.26,
+       2874.26
+      ],
+      "columnas": [
+       "T1-RE10 (Residencial Tarifa Electrodependiente)",
+       "T1-RE20 (Residencial Tarifa Electrodependiente)",
+       "T1-RE30 (Residencial Tarifa Electrodependiente)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       37.6544,
+       null,
+       null
+      ],
+      "columnas": [
+       "T1-RE10 (Residencial Tarifa Electrodependiente)",
+       "T1-RE20 (Residencial Tarifa Electrodependiente)",
+       "T1-RE30 (Residencial Tarifa Electrodependiente)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "Subsidio Estado Nacional",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0,
+       null,
+       null
+      ],
+      "columnas": [
+       "T1-RE10 (Residencial Tarifa Electrodependiente)",
+       "T1-RE20 (Residencial Tarifa Electrodependiente)",
+       "T1-RE30 (Residencial Tarifa Electrodependiente)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Sin consumo de Energia",
+      "unidad": "$/mes",
+      "valores": [
+       -2874.26,
+       -2874.26,
+       -2874.26
+      ],
+      "columnas": [
+       "T1-RE10 (Residencial Tarifa Electrodependiente)",
+       "T1-RE20 (Residencial Tarifa Electrodependiente)",
+       "T1-RE30 (Residencial Tarifa Electrodependiente)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Con consumo de Energia",
+      "unidad": "$/mes",
+      "valores": [
+       -2874.26,
+       -2874.26,
+       -2874.26
+      ],
+      "columnas": [
+       "T1-RE10 (Residencial Tarifa Electrodependiente)",
+       "T1-RE20 (Residencial Tarifa Electrodependiente)",
+       "T1-RE30 (Residencial Tarifa Electrodependiente)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Cargo Variable por Energia",
+      "unidad": "$/kWh",
+      "valores": [
+       -37.6544,
+       null,
+       null
+      ],
+      "columnas": [
+       "T1-RE10 (Residencial Tarifa Electrodependiente)",
+       "T1-RE20 (Residencial Tarifa Electrodependiente)",
+       "T1-RE30 (Residencial Tarifa Electrodependiente)"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "T1-RU1 — Tarifa Residencial",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo s/ cmo de energía / Cargo Fijo c/ cmo de energía (un solo valor entre ambas filas del PDF)",
+      "unidad": "$/mes",
+      "valores": [
+       2874.26,
+       2874.26,
+       2874.26
+      ],
+      "columnas": [
+       "T1-RU10 (Residencial Tarifa AUH)",
+       "T1-RU20 (Residencial Tarifa AUH)",
+       "T1-RU30 (Residencial Tarifa AUH)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       100.7136,
+       null,
+       null
+      ],
+      "columnas": [
+       "T1-RU10 (Residencial Tarifa AUH)",
+       "T1-RU20 (Residencial Tarifa AUH)",
+       "T1-RU30 (Residencial Tarifa AUH)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "Subsidio Estado Nacional",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0,
+       null,
+       null
+      ],
+      "columnas": [
+       "T1-RU10 (Residencial Tarifa AUH)",
+       "T1-RU20 (Residencial Tarifa AUH)",
+       "T1-RU30 (Residencial Tarifa AUH)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Sin consumo de Energia",
+      "unidad": "$/mes",
+      "valores": [
+       7043.09,
+       21919.11,
+       46712.47
+      ],
+      "columnas": [
+       "T1-RU10 (Residencial Tarifa AUH)",
+       "T1-RU20 (Residencial Tarifa AUH)",
+       "T1-RU30 (Residencial Tarifa AUH)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Con consumo de Energia",
+      "unidad": "$/mes",
+      "valores": [
+       7043.09,
+       21919.11,
+       46712.47
+      ],
+      "columnas": [
+       "T1-RU10 (Residencial Tarifa AUH)",
+       "T1-RU20 (Residencial Tarifa AUH)",
+       "T1-RU30 (Residencial Tarifa AUH)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Cargo Variable por Energia",
+      "unidad": "$/kWh",
+      "valores": [
+       -100.7136,
+       null,
+       null
+      ],
+      "columnas": [
+       "T1-RU10 (Residencial Tarifa AUH)",
+       "T1-RU20 (Residencial Tarifa AUH)",
+       "T1-RU30 (Residencial Tarifa AUH)"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "T1-RM1 — Tarifa Residencial",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo s/ cmo de energía / Cargo Fijo c/ cmo de energía (un solo valor entre ambas filas del PDF)",
+      "unidad": "$/mes",
+      "valores": [
+       2874.26,
+       2874.26,
+       2874.26
+      ],
+      "columnas": [
+       "T1-RM10 (Residencial Tarifa Jubilaos Pension minima)",
+       "T1-RM20 (Residencial Tarifa Jubilaos Pension minima Residencial Tarifa Jubilaos Pension minima)",
+       "T1-RM30"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       100.7136,
+       null,
+       null
+      ],
+      "columnas": [
+       "T1-RM10 (Residencial Tarifa Jubilaos Pension minima)",
+       "T1-RM20 (Residencial Tarifa Jubilaos Pension minima Residencial Tarifa Jubilaos Pension minima)",
+       "T1-RM30"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "Subsidio Estado Nacional",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0,
+       null,
+       null
+      ],
+      "columnas": [
+       "T1-RM10 (Residencial Tarifa Jubilaos Pension minima)",
+       "T1-RM20 (Residencial Tarifa Jubilaos Pension minima Residencial Tarifa Jubilaos Pension minima)",
+       "T1-RM30"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Sin consumo de Energia",
+      "unidad": "$/mes",
+      "valores": [
+       7043.09,
+       21919.11,
+       46712.47
+      ],
+      "columnas": [
+       "T1-RM10 (Residencial Tarifa Jubilaos Pension minima)",
+       "T1-RM20 (Residencial Tarifa Jubilaos Pension minima Residencial Tarifa Jubilaos Pension minima)",
+       "T1-RM30"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Con consumo de Energia",
+      "unidad": "$/mes",
+      "valores": [
+       7043.09,
+       21919.11,
+       46712.47
+      ],
+      "columnas": [
+       "T1-RM10 (Residencial Tarifa Jubilaos Pension minima)",
+       "T1-RM20 (Residencial Tarifa Jubilaos Pension minima Residencial Tarifa Jubilaos Pension minima)",
+       "T1-RM30"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "F.E.P Cargo Fijo:Cargo Variable por Energia",
+      "unidad": "$/kWh",
+      "valores": [
+       -100.7136,
+       null,
+       null
+      ],
+      "columnas": [
+       "T1-RM10 (Residencial Tarifa Jubilaos Pension minima)",
+       "T1-RM20 (Residencial Tarifa Jubilaos Pension minima Residencial Tarifa Jubilaos Pension minima)",
+       "T1-RM30"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "T1-R1-NS — Sin Subsidio (tramos)",
+    "filas": [
+     {
+      "grupo": "T1-R1-NS menor a 200 kWh/mes",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       2874.26
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1-R1-NS menor a 200 kWh/mes",
+      "concepto": "Cargo Variable",
+      "unidad": "$/kWh",
+      "valores": [
+       216.2852
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T1-R2-NS — Sin Subsidio (tramos)",
+    "filas": [
+     {
+      "grupo": "T1-R2-NS entre 200 y 430 kWh/mes",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       2874.26
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1-R2-NS entre 200 y 430 kWh/mes",
+      "concepto": "Cargo Variable Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       216.2852
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1-R2-NS entre 200 y 430 kWh/mes",
+      "concepto": "Cargo Variable entre 200 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       157.7153
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T1-R3-NS — Sin Subsidio (tramos)",
+    "filas": [
+     {
+      "grupo": "T1-R3-NS mayor a 430 kWh",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       2874.26
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1-R3-NS mayor a 430 kWh",
+      "concepto": "Cargo Variable Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       216.2852
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1-R3-NS mayor a 430 kWh",
+      "concepto": "Cargo Variable entre 200 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       157.7153
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1-R3-NS mayor a 430 kWh",
+      "concepto": "Cargo Variable siguientes 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       243.1377
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T1-R2-ZM — Zona Muy Calida (tramos con subsidio)",
+    "zona": "I",
+    "zona_nombre": "Zona Muy Calida",
+    "hasta": 430,
+    "filas": [
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Cargo fijo (con consumo, incluye F.E.P.)",
+      "unidad": "$/mes",
+      "valores": [
+       2874.26
+      ]
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Cargo Variable — Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       100.7136
+      ],
+      "tope": 200
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Subsidio Estado Nacional — Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0
+      ],
+      "tope": 200
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "F.E.P Cargo Fijo:Cargo Variable por Energia — Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       -2.0143
+      ],
+      "tope": 200
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Precio con subsidio (suma) — Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       98.6993
+      ],
+      "tope": 200
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Cargo Variable — entre 200 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       97.7409
+      ],
+      "tope": 430
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Subsidio Estado Nacional — entre 200 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0
+      ],
+      "tope": 430
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "F.E.P Cargo Fijo:Cargo Variable por Energia — entre 200 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       -6.8419
+      ],
+      "tope": 430
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Precio con subsidio (suma) — entre 200 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       90.899
+      ],
+      "tope": 430
+     }
+    ]
+   },
+   {
+    "titulo": "T1-R2-ZC — Zona Calida (tramos con subsidio)",
+    "zona": "II",
+    "zona_nombre": "Zona Calida",
+    "hasta": 430,
+    "filas": [
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Cargo fijo (con consumo, incluye F.E.P.)",
+      "unidad": "$/mes",
+      "valores": [
+       2874.26
+      ]
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Cargo Variable — Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       100.7136
+      ],
+      "tope": 200
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Subsidio Estado Nacional — Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0
+      ],
+      "tope": 200
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "F.E.P Cargo Fijo:Cargo Variable por Energia — Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       -14.0999
+      ],
+      "tope": 200
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Precio con subsidio (suma) — Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       86.6137
+      ],
+      "tope": 200
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Cargo Variable — entre 200 y 300 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       97.7409
+      ],
+      "tope": 300
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Subsidio Estado Nacional — entre 200 y 300 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0
+      ],
+      "tope": 300
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "F.E.P Cargo Fijo:Cargo Variable por Energia — entre 200 y 300 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       -13.6837
+      ],
+      "tope": 300
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Precio con subsidio (suma) — entre 200 y 300 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       84.0572
+      ],
+      "tope": 300
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Cargo Variable — entre 300 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       157.7153
+      ],
+      "tope": 430
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Subsidio Estado Nacional — entre 300 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0
+      ],
+      "tope": 430
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "F.E.P Cargo Fijo:Cargo Variable por Energia — entre 300 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       -22.0801
+      ],
+      "tope": 430
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Precio con subsidio (suma) — entre 300 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       135.6352
+      ],
+      "tope": 430
+     }
+    ]
+   },
+   {
+    "titulo": "T1-R2-ZR — Zona Resto (tramos con subsidio)",
+    "zona": "III",
+    "zona_nombre": "Zona Resto",
+    "hasta": 430,
+    "filas": [
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Cargo fijo (con consumo, incluye F.E.P.)",
+      "unidad": "$/mes",
+      "valores": [
+       2874.26
+      ]
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Cargo Variable — Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       100.7136
+      ],
+      "tope": 200
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Subsidio Estado Nacional — Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0
+      ],
+      "tope": 200
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "F.E.P Cargo Fijo:Cargo Variable por Energia — Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       -17.1213
+      ],
+      "tope": 200
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Precio con subsidio (suma) — Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       83.5923
+      ],
+      "tope": 200
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Cargo Variable — entre 200 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       157.7153
+      ],
+      "tope": 430
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Subsidio Estado Nacional — entre 200 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0
+      ],
+      "tope": 430
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "F.E.P Cargo Fijo:Cargo Variable por Energia — entre 200 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       -29.9659
+      ],
+      "tope": 430
+     },
+     {
+      "grupo": "entre 200 y 430 kWh",
+      "concepto": "Precio con subsidio (suma) — entre 200 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       127.7494
+      ],
+      "tope": 430
+     }
+    ]
+   },
+   {
+    "titulo": "T1-R3-ZM — Zona Muy Calida (tramos con subsidio)",
+    "zona": "I",
+    "zona_nombre": "Zona Muy Calida",
+    "hasta": null,
+    "filas": [
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "Cargo fijo (con consumo, incluye F.E.P.)",
+      "unidad": "$/mes",
+      "valores": [
+       2874.26
+      ]
+     },
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "Cargo Variable — Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       100.7136
+      ],
+      "tope": 200
+     },
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "Subsidio Estado Nacional — Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0
+      ],
+      "tope": 200
+     },
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "F.E.P Cargo Fijo:Cargo Variable por Energia — Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       -2.0143
+      ],
+      "tope": 200
+     },
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "Precio con subsidio (suma) — Primeros 200 kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       98.6993
+      ],
+      "tope": 200
+     },
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "Cargo Variable — entre 200 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       97.7409
+      ],
+      "tope": 430
+     },
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "Subsidio Estado Nacional — entre 200 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0
+      ],
+      "tope": 430
+     },
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "F.E.P Cargo Fijo:Cargo Variable por Energia — entre 200 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       -6.8419
+      ],
+      "tope": 430
+     },
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "Precio con subsidio (suma) — entre 200 y 430 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       90.899
+      ],
+      "tope": 430
+     },
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "Cargo Variable — entre 430 y 500 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       120.7494
+      ],
+      "tope": 500
+     },
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "Subsidio Estado Nacional — entre 430 y 500 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0
+      ],
+      "tope": 500
+     },
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "F.E.P Cargo Fijo:Cargo Variable por Energia — entre 430 y 500 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       -8.4525
+      ],
+      "tope": 500
+     },
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "Precio con subsidio (suma) — entre 430 y 500 KWh",
+      "unidad": "$/kWh",
+      "valores": [
+       112.2969
+      ],
+      "tope": 500
+     },
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "Cargo Variable — Siguientes kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       243.1377
+      ],
+      "tope": null
+     },
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "Subsidio Estado Nacional — Siguientes kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       0.0
+      ],
+      "tope": null
+     },
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "F.E.P Cargo Fijo:Cargo Variable por Energia — Siguientes kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       -17.0196
+      ],
+      "tope": null
+     },
+     {
+      "grupo": "mayor a 430 kWh",
+      "concepto": "Precio con subsidio (suma) — Siguientes kWh",
+      "unidad": "$/kWh",
+      "valores": [
+       226.1181
+      ],
+      "tope": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "edersa",
+  "detectado": "2026-12-10T10:42:06+00:00",
+  "sha256": "fa7f6f5f523e74b412879cb397a138bebe6ea0abe4eb79971901e2d99efa2265",
+  "url": "https://www.edersa.com.ar/wp-content/uploads/2026/12/Cuadro-Tarifario-EdERSA-DICIEMBRE-2026.pdf",
+  "titulo": "CT Diciembre 2026",
+  "vigencia": "DICIEMBRE 2026",
+  "tablas": [
+   {
+    "titulo": "Tarifa Residencial (cargos bimestrales)",
+    "filas": [
+     {
+      "grupo": "Hasta 300 kWh/bimestre T1R1 m T1R1 t T1R1 m T1R1 t",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/bimes",
+      "valores": [
+       9803.64,
+       11440.26,
+       9900.98,
+       11537.61
+      ],
+      "columnas": [
+       "Con Subsidio (m)",
+       "Con Subsidio (t)",
+       "Sin Subsidio (m)",
+       "Sin Subsidio (t)"
+      ]
+     },
+     {
+      "grupo": "Hasta 300 kWh/bimestre T1R1 m T1R1 t T1R1 m T1R1 t",
+      "concepto": "CARGO VARIABLE",
+      "unidad": "$/kWh",
+      "valores": [
+       198.177,
+       206.184,
+       290.766,
+       298.772
+      ],
+      "columnas": [
+       "Con Subsidio (m)",
+       "Con Subsidio (t)",
+       "Sin Subsidio (m)",
+       "Sin Subsidio (t)"
+      ]
+     },
+     {
+      "grupo": "Mayor a 300 kWh/bimestre T1R2 m T1R2 t T1R2 m T1R2 t",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/bim",
+      "valores": [
+       28448.85,
+       31394.77,
+       30777.44,
+       33723.36
+      ],
+      "columnas": [
+       "Con Subsidio (m)",
+       "Con Subsidio (t)",
+       "Sin Subsidio (m)",
+       "Sin Subsidio (t)"
+      ]
+     },
+     {
+      "grupo": "Mayor a 300 kWh/bimestre T1R2 m T1R2 t T1R2 m T1R2 t",
+      "concepto": "CARGO VARIABLE BASE",
+      "unidad": "$/kWh",
+      "valores": [
+       195.198,
+       196.516,
+       293.639,
+       294.958
+      ],
+      "columnas": [
+       "Con Subsidio (m)",
+       "Con Subsidio (t)",
+       "Sin Subsidio (m)",
+       "Sin Subsidio (t)"
+      ]
+     },
+     {
+      "grupo": "Mayor a 300 kWh/bimestre T1R2 m T1R2 t T1R2 m T1R2 t",
+      "concepto": "CARGO VARIABLE excedente (*)",
+      "unidad": "$/KWh",
+      "valores": [
+       293.639,
+       294.958
+      ],
+      "columnas": null
+     }
+    ],
+    "tope_subsidio": 600
+   }
+  ]
  }
 ]

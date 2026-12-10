@@ -1,87 +1,87 @@
-                                                                                                                          EDELAR S.A. - CUADRO TARIFARIO DE APLICACIÓN A LOS USUARIOS
-                                                                                                                                                  ABRIL 2026
-                                                                                                                              RESOLUCION EUCOP Nº 001 ACTA 028 - FECHA: 14-04-2026
+                                                                                                                        EDELAR S.A. - CUADRO TARIFARIO DE APLICACIÓN A LOS USUARIOS
+                                                                                                                                              NOVIEMBRE 2026
+                                                                                                                            RESOLUCION EUCOP Nº 001 ACTA 094 - FECHA: 25-11-2026
 
-PEQUEÑAS DEMANDAS                                                                                                                                                       Tarifa Residencial
-                                                                                      T1-R1-NS                                          T1-R1-ZM                                      T1-R1-ZC                                         T1-R1-ZR                    T1-AP
-                                              Tipo usuario                           Sin Subsidio                                    Zona Muy Calida                                      Zona Calida                                 Zona Resto
+PEQUEÑAS DEMANDAS                                                                                                                                                     Tarifa Residencial
+                                                                                    T1-R1-NS                                          T1-R1-ZM                                      T1-R1-ZC                                          T1-R1-ZR                     T1-AP
+                                              Tipo usuario                         Sin Subsidio                                    Zona Muy Calida                                      Zona Calida                                   Zona Resto
                                                                                                                                                                                                                                                               Alumbrado Público
-                                                                                 menor a 200 kWh/mes                              menor a 200 kWh/mes                              menor a 200 kWh/mes                        menor a 200 kWh/mes                 sin límite
+                                                                           menor a 200 kWh/mes                                  menor a 200 kWh/mes                              menor a 200 kWh/mes                        menor a 200 kWh/mes                   sin límite
                  Concepto                       Unidad
 Cargo Fijo s/ cmo de energía                    $/mes
-                                                                                       2124,71                                           2124,71                                             2124,71                                     2124,71                    0,00
+                                                                                     2874,26                                           2874,26                                             2874,26                                     2874,26                      0,00
 Cargo Fijo c/ cmo de energía                    $/mes
-                                                                                                               Primeros 150 kWh                        176,9956        Primeros 150 kWh                 176,9956   Primeros 150 kWh                176,9956
-Cargo Variable                                   $/kWh                                176,9956                                                                                                                                                                    113,7770
-                                                                                                               entre 150 y 200 KWh                     176,9956        entre 150 y 200 KWh              176,9956   entre 150 y 200 KWh             176,9956
-                                                                                                               Primeros 150 kWh                        -87,9650        Primeros 150 kWh                 -87,9650   Primeros 150 kWh                -87,9650
-Subsidio Estado Nacional                         $/kWh                                 0,0000                                                                                                                                                                      0,0000
-                                                                                                               entre 150 y 200 KWh                      0,0000         entre 150 y 200 KWh               0,0000    entre 150 y 200 KWh              0,0000
-F.E.P Cargo Fijo:Sin consumo de Energia          $/mes                                  0,00                                              0,00                                                0,00                                        0,00                      0,00
-F.E.P Cargo Fijo:Con consumo de Energia          $/mes                                  0,00                                              0,00                                                0,00                                        0,00                      0,00
-                                                                                                               Primeros 150 kWh                        -13,3546        Primeros 150 kWh                 -13,3546   Primeros 150 kWh                -13,3546
-F.E.P Cargo Fijo:Cargo Variable por Energia      $/kWh                                 0,0000                                                                                                                                                                      0,0000
-                                                                                                               entre 150 y 200 KWh                     -26,5493        entre 150 y 200 KWh              -26,5493   entre 150 y 200 KWh             -26,5493
+
+Cargo Variable                                   $/kWh                              216,2852                                          100,7136                                             100,7136                                    100,7136                   184,5104
+
+
+Subsidio Estado Nacional                         $/kWh                               0,0000                                            0,0000                                               0,0000                                      0,0000                     0,0000
+
+F.E.P Cargo Fijo:Sin consumo de Energia          $/mes                                0,00                                              0,00                                                 0,00                                        0,00                       0,00
+F.E.P Cargo Fijo:Con consumo de Energia          $/mes                                0,00                                              0,00                                                 0,00                                        0,00                       0,00
+
+F.E.P Cargo Fijo:Cargo Variable por Energia      $/kWh                               0,0000                                            -2,0143                                             -14,0999                                    -17,1213                    0,0000
 
 
 
 
-PEQUEÑAS DEMANDAS                                                                                                                                      Tarifa Residencial
-                                                                                      T1-R2-NS                                          T1-R2-ZM                                           T1-R2-ZC                                    T1-R2-ZR
-                                              Tipo usuario                           Sin Subsidio                                    Zona Muy Calida                                      Zona Calida                                 Zona Resto
-                                                                            entre 200 y 430 kWh/mes                             entre 200 y 430 kWh/mes                          entre 200 y 430 kWh/mes                     entre 200 y 430 kWh/mes
+PEQUEÑAS DEMANDAS                                                                                                                                    Tarifa Residencial
+                                                                                    T1-R2-NS                                          T1-R2-ZM                                           T1-R2-ZC                                      T1-R2-ZR
+                                              Tipo usuario                         Sin Subsidio                                    Zona Muy Calida                                      Zona Calida                                   Zona Resto
+                                                                          entre 200 y 430 kWh/mes                             entre 200 y 430 kWh/mes                          entre 200 y 430 kWh/mes                     entre 200 y 430 kWh/mes
                  Concepto                       Unidad
 Cargo Fijo s/ cmo de energía                    $/mes
-                                                                                       2124,71                                           2124,71                                             2124,71                                     2124,71
+                                                                                     2874,26                                           2874,26                                             2874,26                                     2874,26
 Cargo Fijo c/ cmo de energía                    $/mes
-                                                             Primeros 200 kWh                       176,9956   Primeros 150 kWh                        176,9956        Primeros 150 kWh                 176,9956   Primeros 150 kWh                176,9956
-Cargo Variable                                   $/kWh                                                         entre 150 y 200 KWh                     176,9956        entre 150 y 200 KWh              176,9956   entre 150 y 200 KWh             176,9956
-                                                             Siguientes     kWh                     125,4670
-                                                                                                               entre 200 y 430 KWh                     125,4670        entre 200 y 430 KWh              125,4670   entre 200 y 430 KWh             125,4670
-                                                             Primeros 200 kWh                        0,0000    Primeros 150 kWh                        -87,9650        Primeros 150 kWh                 -87,9650   Primeros 150 kWh                -87,9650
-Subsidio Estado Nacional                         $/kWh                                                         entre 150 y 200 KWh                      0,0000         entre 150 y 200 KWh               0,0000    entre 150 y 200 KWh              0,0000
-                                                             Siguientes     kWh                      0,0000
-                                                                                                               entre 200 y 430 KWh                      0,0000         entre 200 y 430 KWh               0,0000    entre 200 y 430 KWh              0,0000
-F.E.P Cargo Fijo:Sin consumo de Energia          $/mes                                  0,00                                              0,00                                                0,00                                        0,00
-F.E.P Cargo Fijo:Con consumo de Energia          $/mes                                  0,00                                              0,00                                                0,00                                        0,00
-                                                             Primeros 200 kWh                        0,0000    Primeros 150 kWh                        -13,3546        Primeros 150 kWh                 -13,3546   Primeros 150 kWh                -13,3546
-F.E.P Cargo Fijo:Cargo Variable por Energia      $/kWh                                                         entre 150 y 200 KWh                     -26,5493        entre 150 y 200 KWh              -26,5493   entre 150 y 200 KWh             -26,5493
-                                                             Siguientes     kWh                      0,0000
-                                                                                                               entre 200 y 430 KWh                     -12,5467        entre 200 y 430 KWh              -12,5467   entre 200 y 430 KWh             -12,5467
+                                                             Primeros 200 kWh                     216,2852   Primeros 200 kWh                        100,7136        Primeros 200 kWh                 100,7136   Primeros 200 kWh                  100,7136
+Cargo Variable                                   $/kWh                                                                                                               entre 200 y 300 KWh              97,7409
+                                                             entre 200 y 430 KWh                  157,7153   entre 200 y 430 KWh                     97,7409                                                     entre 200 y 430 KWh               157,7153
+                                                                                                                                                                     entre 300 y 430 KWh              157,7153
+                                                             Primeros 200 kWh                      0,0000    Primeros 200 kWh                         0,0000         Primeros 200 kWh                  0,0000    Primeros 200 kWh                   0,0000
+Subsidio Estado Nacional                         $/kWh                                                                                                               entre 200 y 300 KWh               0,0000
+                                                             entre 200 y 430 KWh                   0,0000    entre 200 y 430 KWh                      0,0000                                                     entre 200 y 430 KWh                0,0000
+                                                                                                                                                                     entre 300 y 430 KWh               0,0000
+F.E.P Cargo Fijo:Sin consumo de Energia          $/mes                                0,00                                              0,00                                                 0,00                                        0,00
+F.E.P Cargo Fijo:Con consumo de Energia          $/mes                                0,00                                              0,00                                                 0,00                                        0,00
+                                                             Primeros 200 kWh                      0,0000    Primeros 200 kWh                         -2,0143        Primeros 200 kWh                 -14,0999   Primeros 200 kWh                  -17,1213
+F.E.P Cargo Fijo:Cargo Variable por Energia      $/kWh                                                                                                               entre 200 y 300 KWh              -13,6837
+                                                             entre 200 y 430 KWh                   0,0000    entre 200 y 430 KWh                      -6,8419                                                    entre 200 y 430 KWh               -29,9659
+                                                                                                                                                                     entre 300 y 430 KWh              -22,0801
 
 
 
 
-PEQUEÑAS DEMANDAS                                                                                                                                      Tarifa Residencial
-                                                                                      T1-R3-NS                                          T1-R3-ZM                                           T1-R3-ZC                                    T1-R3-ZR
-                                              Tipo usuario                           Sin Subsidio                                    Zona Muy Calida                                      Zona Calida                                 Zona Resto
-                                                                                   mayor a 430 kWh                                   mayor a 430 kWh                                    mayor a 430 kWh                             mayor a 430 kWh
+PEQUEÑAS DEMANDAS                                                                                                                                    Tarifa Residencial
+                                                                                    T1-R3-NS                                          T1-R3-ZM                                           T1-R3-ZC                                      T1-R3-ZR
+                                              Tipo usuario                         Sin Subsidio                                    Zona Muy Calida                                      Zona Calida                                   Zona Resto
+                                                                                mayor a 430 kWh                                    mayor a 430 kWh                                    mayor a 430 kWh                          mayor a 430 kWh
                  Concepto                       Unidad
 Cargo Fijo s/ cmo de energía                    $/mes
-                                                                                       2124,71                                           2124,71                                             2124,71                                     2124,71
+                                                                                     2874,26                                           2874,26                                             2874,26                                     2874,26
 Cargo Fijo c/ cmo de energía                    $/mes
-                                                             Primeros 200 kWh                       176,9956   Primeros 150 kWh                        176,9956        Primeros 150 kWh                 176,9956   Primeros 150 kWh                176,9956
-                                                             entre 200 y 430 KWh                    125,4670   entre 150 y 200 KWh                     176,9956        entre 150 y 200 KWh              176,9956   entre 150 y 200 KWh             176,9956
+                                                             Primeros 200 kWh                     216,2852   Primeros 200 kWh                        100,7136        Primeros 200 kWh                 100,7136   Primeros 200 kWh                  100,7136
+                                                             entre 200 y 430 KWh                  157,7153   entre 200 y 430 KWh                     97,7409         entre 200 y 300 KWh              97,7409    entre 200 y 430 KWh               157,7153
 Cargo Variable                                   $/kWh
-                                                                                                               entre 200 y 430 KWh                     125,4670        entre 200 y 430 KWh              125,4670   entre 200 y 430 KWh             125,4670
-                                                               siguientes 430 KWh                   197,8549
-                                                                                                               Siguientes kWh                          197,8549        Siguientes kWh                   197,8549   Siguientes kWh                  197,8549
-                                                             Primeros 200 kWh                        0,0000    Primeros 150 kWh                        -87,9650        Primeros 150 kWh                 -87,9650   Primeros 150 kWh                -87,9650
-                                                             entre 200 y 430 KWh                     0,0000    entre 150 y 200 KWh                      0,0000         entre 150 y 200 KWh               0,0000    entre 150 y 200 KWh              0,0000
+                                                                                                             entre 430 y 500 KWh                     120,7494        entre 300 y 430 KWh              157,7153
+                                                             siguientes 430 KWh                   243,1377                                                                                                        siguientes 430 KWh               243,1377
+                                                                                                             Siguientes kWh                          243,1377        Siguientes kWh                   243,1377
+                                                             Primeros 200 kWh                      0,0000    Primeros 200 kWh                         0,0000                                                     Primeros 200 kWh                   0,0000
+                                                                                                                                                                                             0,00
+                                                             entre 200 y 430 KWh                   0,0000    entre 200 y 430 KWh                      0,0000                                                     entre 200 y 430 KWh                0,0000
 Subsidio Estado Nacional                         $/kWh
-                                                                                                               entre 200 y 430 KWh                      0,0000         entre 200 y 430 KWh               0,0000    entre 200 y 430 KWh              0,0000
-                                                               siguientes 430 KWh                    0,0000
-                                                                                                               Siguientes kWh                           0,0000         Siguientes kWh                    0,0000    Siguientes kWh                   0,0000
-F.E.P Cargo Fijo:Sin consumo de Energia          $/mes                    0,00                        0,00                                0,00                                                0,00                                        0,00
-F.E.P Cargo Fijo:Con consumo de Energia          $/mes                    0,00                        0,00                                0,00                                                0,00                                        0,00
-                                                             Primeros 200 kWh                        0,0000    Primeros 150 kWh                        -13,3546        Primeros 150 kWh                 -13,3546   Primeros 150 kWh                -13,3546
-                                                             entre 200 y 430 KWh                     0,0000    entre 150 y 200 KWh                     -26,5493        entre 150 y 200 KWh              -26,5493   entre 150 y 200 KWh             -26,5493
+                                                                                                             entre 430 y 500 KWh                      0,0000
+                                                             siguientes 430 KWh                    0,0000                                                                                    0,00                siguientes 430 KWh                 0,0000
+                                                                                                             Siguientes kWh                           0,0000
+F.E.P Cargo Fijo:Sin consumo de Energia          $/mes                                0,00                                              0,00                                                 0,00                                        0,00
+F.E.P Cargo Fijo:Con consumo de Energia          $/mes                                0,00                                              0,00                                                 0,00                                        0,00
+                                                             Primeros 200 kWh                      0,0000    Primeros 200 kWh                         -2,0143        Primeros 200 kWh                 -14,0999   Primeros 200 kWh                  -17,1213
+                                                             entre 200 y 430 KWh                   0,0000    entre 200 y 430 KWh                      -6,8419        entre 200 y 300 KWh              -13,6837   entre 200 y 430 KWh               -29,9659
 F.E.P Cargo Fijo:Cargo Variable por Energia      $/kWh
-                                                                                                               entre 200 y 430 KWh                     -12,5467        entre 200 y 430 KWh              -12,5467   entre 200 y 430 KWh             -12,5467
-                                                               siguientes 430 KWh                    0,0000
-                                                                                                               Siguientes kWh                          -39,5710        Siguientes kWh                   -29,6782   Siguientes kWh                  -29,6782
+                                                                                                             entre 430 y 500 KWh                      -8,4525        entre 300 y 430 KWh              -22,0801
+                                                             siguientes 430 KWh                    0,0000                                                                                                        siguientes 430 KWh                -51,0589
+                                                                                                             Siguientes kWh                          -17,0196        Siguientes kWh                   -34,0393
                                                                                                                        EDELAR S.A. - CUADRO TARIFARIO DE APLICACIÓN A LOS USUARIOS
-                                                                                                                           RESOLUCION EUCOP Nº 001 ACTA 028 - FECHA: 14-04-2026
+                                                                                                                           RESOLUCION EUCOP Nº 001 ACTA 094 - FECHA: 25-11-2026
 
 
 
@@ -91,27 +91,27 @@ PEQUEÑAS DEMANDAS                                                              
                                                Consumo
                                                                      menor = a 200 kWh/mes                                   entre 200 y 430 kWh/mes                  Csmo Superior a 430 Kwh/mes
                  Concepto                        Unidad
-Cargo Fijo s/ cmo de energía                     $/mes                       2124,71                                                  2124,71                                        2124,71
+Cargo Fijo s/ cmo de energía                     $/mes                       2874,26                                                 2874,26                                         2874,26
 Cargo Fijo c/ cmo de energía                     $/mes
-                                                                                                          Primeros 200 kWh                        27,8196      Primeros 200 kWh                 27,8196
-                                                                                                                                                               entre 200 y 430 kWh              48,0541
-Cargo Variable                                   $/kWh                       27,8196
-                                                                                                                  Siguientes    kWh               48,0541
-                                                                                                                                                                   Siguientes kWh               39,8802
+                                                                                                          Primeros 200 kWh                        37,6544      Primeros 200 kWh                 37,6544
+                                                                                                                                                               entre 200 y 430 kWh              65,0172
+Cargo Variable                                   $/kWh                       37,6544
+                                                                                                          Siguientes   kWh                        65,0172
+                                                                                                                                                               Siguientes kWh                   53,9709
 
                                                                                                           Primeros 200 kWh                         0,0000      Primeros 200 kWh                  0,0000
                                                                                                                                                                entre 200 y 430 kWh               0,0000
 Subsidio Estado Nacional                         $/kWh                        0,0000
-                                                                                                                  Siguientes    kWh                0,0000
-                                                                                                                                                                   Siguientes kWh                0,0000
+                                                                                                          Siguientes   kWh                         0,0000
+                                                                                                                                                               Siguientes kWh                    0,0000
 
-F.E.P Cargo Fijo:Sin consumo de Energia          $/mes                       -2124,71                                                 -2124,71                                       -2124,71
-F.E.P Cargo Fijo:Con consumo de Energia          $/mes                       -2124,71                                                 -2124,71                                       -2124,71
-                                                                                                          Primeros 200 kWh                        -27,8196     Primeros 200 kWh                 -27,8196
-                                                                                                                                                               entre 200 y 430 kWh              -48,0541
-F.E.P Cargo Fijo:Cargo Variable por Energia      $/kWh                       -27,8196
-                                                                                                                  Siguientes    kWh               -48,0541
-                                                                                                                                                                   Siguientes kWh               -39,8802
+F.E.P Cargo Fijo:Sin consumo de Energia          $/mes                       -2874,26                                               -2874,26                                         -2874,26
+F.E.P Cargo Fijo:Con consumo de Energia          $/mes                       -2874,26                                               -2874,26                                         -2874,26
+                                                                                                          Primeros 200 kWh                        -37,6544     Primeros 200 kWh                 -37,6544
+                                                                                                                                                               entre 200 y 430 kWh              -65,0172
+F.E.P Cargo Fijo:Cargo Variable por Energia      $/kWh                       -37,6544
+                                                                                                          Siguientes   kWh                        -65,0172
+                                                                                                                                                               Siguientes kWh                   -53,9709
 
 
 
@@ -123,25 +123,25 @@ PEQUEÑAS DEMANDAS                                                              
                                                                      menor = a 200 kWh/mes                                   entre 200 y 430 kWh/mes                  Csmo Superior a 430 Kwh/mes
                  Concepto                        Unidad
 Cargo Fijo s/ cmo de energía                     $/mes
-                                                                             2124,71                                                  2124,71                                        2124,71
+                                                                             2874,26                                                 2874,26                                         2874,26
 Cargo Fijo c/ cmo de energía                     $/mes
-                                                                                                          Primeros 200 kWh                        176,9956     Primeros 200 kWh                 176,9956
-                                                                                                                                                               entre 200 y 430 kWh              125,4670
-Cargo Variable                                   $/kWh                       176,9956
-                                                                                                          entre 200 y 430 kWh                    125,4670      entre 430 y 750 kWh              197,8549
-                                                                                                                                                               Mayor a 750 kWh                  197,8549
-                                                                                                          Primeros 200 kWh                        -87,9650     Primeros 200 kWh                 -87,9650
+                                                                                                          Primeros 200 kWh                        100,7136     Primeros 200 kWh                 100,7136
+                                                                                                                                                               entre 200 y 430 kWh              97,7409
+Cargo Variable                                   $/kWh                       100,7136
+                                                                                                          entre 200 y 430 kWh                     97,7409      entre 430 y 750 kWh              120,7494
+                                                                                                                                                               Mayor a 750 kWh                  243,1377
+                                                                                                          Primeros 200 kWh                         0,0000      Primeros 200 kWh                  0,0000
                                                                                                                                                                entre 200 y 430 kWh               0,0000
-Subsidio Estado Nacional                         $/kWh                       -87,9650
+Subsidio Estado Nacional                         $/kWh                        0,0000
                                                                                                           entre 200 y 430 kWh                      0,0000      entre 430 y 750 kWh               0,0000
                                                                                                                                                                Mayor a 750 kWh                   0,0000
-F.E.P Cargo Fijo:Sin consumo de Energia          $/mes                       2007,43                                                  7792,59                                        17710,10
-F.E.P Cargo Fijo:Con consumo de Energia          $/mes                       2007,43                                                  7792,59                                        17710,10
-                                                                                                          Primeros 200 kWh                        -89,0306     Primeros 200 kWh                  -89,0306
-                                                                                                                                                               entre 200 y 430 kWh              -125,4670
-F.E.P Cargo Fijo:Cargo Variable por Energia      $/kWh                       -89,0306
-                                                                                                          Siguientes   kWh                       -125,4670     entre 430 y 750 kWh              -197,8549
-                                                                                                                                                               Mayor a 750 kWh                   -39,5710
+F.E.P Cargo Fijo:Sin consumo de Energia          $/mes                       7043,09                                                21919,11                                         46712,47
+F.E.P Cargo Fijo:Con consumo de Energia          $/mes                       7043,09                                                21919,11                                         46712,47
+                                                                                                          Primeros 200 kWh                       -100,7136     Primeros 200 kWh                 -100,7136
+                                                                                                                                                               entre 200 y 430 kWh               -97,7409
+F.E.P Cargo Fijo:Cargo Variable por Energia      $/kWh                      -100,7136
+                                                                                                          entre 200 y 430 kWh                     -97,7409     entre 430 y 750 kWh              -120,7494
+                                                                                                                                                               Mayor a 750 kWh                   -17,0196
 
 
 PEQUEÑAS DEMANDAS                                                                                Tarifa Jubiladosy Pensionados con haber minimo - Uso Residencial
@@ -151,105 +151,105 @@ PEQUEÑAS DEMANDAS                                                              
                                                                      menor = a 200 kWh/mes                                   entre 200 y 430 kWh/mes                  Csmo Superior a 430 Kwh/mes
                  Concepto                        Unidad
 Cargo Fijo s/ cmo de energía                     $/mes
-                                                                             2124,71                                                  2124,71                                        2124,71
+                                                                             2874,26                                                 2874,26                                         2874,26
 Cargo Fijo c/ cmo de energía                     $/mes
-                                                                                                          Primeros 200 kWh                        176,9956     Primeros 200 kWh                 176,9956
-                                                                                                                                                               entre 200 y 430 kWh              125,4670
-Cargo Variable                                   $/kWh                       176,9956
-                                                                                                          entre 200 y 430 kWh                     125,4670     entre 430 y 750 kWh              197,8549
-                                                                                                                                                               Mayor a 750 kWh                  197,8549
-                                                                                                          Primeros 200 kWh                        -87,9650     Primeros 200 kWh                 -87,9650
+                                                                                                          Primeros 200 kWh                        100,7136     Primeros 200 kWh                 100,7136
+                                                                                                                                                               entre 200 y 430 kWh              97,7409
+Cargo Variable                                   $/kWh                       100,7136
+                                                                                                          entre 200 y 430 kWh                     97,7409      entre 430 y 750 kWh              120,7494
+                                                                                                                                                               Mayor a 750 kWh                  243,1377
+                                                                                                          Primeros 200 kWh                         0,0000      Primeros 200 kWh                  0,0000
                                                                                                                                                                entre 200 y 430 kWh               0,0000
-Subsidio Estado Nacional                         $/kWh                       -87,9650
-                                                                                                          Siguientes   kWh                         0,0000      entre 430 y 750 kWh               0,0000
+Subsidio Estado Nacional                         $/kWh                        0,0000
+                                                                                                          entre 200 y 430 kWh                      0,0000      entre 430 y 750 kWh               0,0000
                                                                                                                                                                Mayor a 750 kWh                   0,0000
-F.E.P Cargo Fijo:Sin consumo de Energia          $/mes                       2007,43                                                  7792,59                                        17710,10
-F.E.P Cargo Fijo:Con consumo de Energia          $/mes                       2007,43                                                  7792,59                                        17710,10
-                                                                                                          Primeros 200 kWh                        -89,0306     Primeros 200 kWh                  -89,0306
-                                                                                                                                                               entre 200 y 430 kWh              -125,4670
-F.E.P Cargo Fijo:Cargo Variable por Energia      $/kWh                       -89,0306
-                                                                                                          Siguientes   kWh                       -125,4670     entre 430 y 750 kWh              -197,8549
-                                                                                                                                                               Mayor a 750 kWh                   -39,5710
+F.E.P Cargo Fijo:Sin consumo de Energia          $/mes                       7043,09                                                21919,11                                         46712,47
+F.E.P Cargo Fijo:Con consumo de Energia          $/mes                       7043,09                                                21919,11                                         46712,47
+                                                                                                          Primeros 200 kWh                       -100,7136     Primeros 200 kWh                 -100,7136
+                                                                                                                                                               entre 200 y 430 kWh               -97,7409
+F.E.P Cargo Fijo:Cargo Variable por Energia      $/kWh                      -100,7136
+                                                                                                          entre 200 y 430 kWh                     -97,7409     entre 430 y 750 kWh              -120,7494
+                                                                                                                                                               Mayor a 750 kWh                   -17,0196
                                                                                                           EDELAR S.A. - CUADRO TARIFARIO DE APLICACIÓN A LOS USUARIOS
-                                                                                                              RESOLUCION EUCOP Nº 001 ACTA 028 - FECHA: 14-04-2026
+                                                                                                              RESOLUCION EUCOP Nº 001 ACTA 094 - FECHA: 25-11-2026
 
 
 PEQUEÑAS DEMANDAS                                                                                                                                                                                      Tarifa General
-                                                           T1-G10             T1-G11                       T1-G12                                     T1-G20                                            T1-G21                                                 T1-G22                                           T1-G30                                  T1-G31                           T1-G32
+                                                           T1-G10             T1-G11                       T1-G12                                    T1-G20                                             T1-G21                                             T1-G22                                            T1-G30                                  T1-G31                            T1-G32
                                               Tipo
-                                                            Oficial          General                  Capilla e Iglesias                              Oficial                                              General                                      Capilla e Iglesias                                      Oficial                              General                       Capilla e Iglesias
+                                                            Oficial          General                  Capilla e Iglesias                             Oficial                                           General                                        Capilla e Iglesias                                     Oficial                                General                      Capilla e Iglesias
                                              usuario
                                             Consumo       menor a 90
-                                                                        menor a 90 kWh/mes          menor a 90 kWh/mes                    entre 90 y 310 kWh/mes                              entre 90 y 310 kWh/mes                              entre 90 y 310 kWh/mes                          superior a 310 kWh/mes                  superior a 310 kWh/mes              superior a 310 kWh/mes
+                                                                        menor a 90 kWh/mes          menor a 90 kWh/mes                    entre 90 y 310 kWh/mes                             entre 90 y 310 kWh/mes                           entre 90 y 310 kWh/mes                            superior a 310 kWh/mes                 superior a 310 kWh/mes               superior a 310 kWh/mes
                  Concepto                    Unidad        kWh/mes
 Cargo Fijo s/ cmo de energía                  $/mes
-                                                           1699,71           1699,71                      1699,71                                     1699,71                                              1699,71                                            1699,71                                          1699,71                              1699,71                             1699,71
+                                                           2299,32           2299,32                      2299,32                                   2299,32                                            2299,32                                            2299,32                                            2299,32                             2299,32                              2299,32
 Cargo Fijo c/ cmo de energía                  $/mes
-                                                                                                                             Primeros 90 kWh                       173,9505        Primeros 90 kWh                     173,9505      Primeros 90 kWh                     173,9505         Primeros 90 kWh                 173,9505    Primeros 90 kWh            173,9505   Primeros 90 kWh     173,9505
-                                                                                                                                                                                                                                                                                          entre 90 y 310 kWh              96,7627     entre 90 y 310 kWh          96,7627   entre 90 y 310 kWh   96,7627
-Cargo Variable                                $/kWh       173,9505          173,9505                      173,9505
-                                                                                                                                   Siguientes   kWh                 96,7627             Siguientes   kWh               96,7627             Siguientes   kWh              96,7627          entre 310 y 800 KWh             160,9301    entre 310 y 800 KWh        160,9301   entre 310 y 800 KWh 160,9301
-                                                                                                                                                                                                                                                                                          mayor a 800 kWh                 160,9301    mayor a 800 kWh            160,9301   mayor a 800 kWh     160,9301
-                                                                                                                             Primeros 90 kWh                         0,0000        Primeros 90 kWh                      0,0000       Primeros 90 kWh                         0,0000       Primeros 90 kWh                  0,0000     Primeros 90 kWh             0,0000    Primeros 90 kWh      0,0000
-                                                                                                                                                                                                                                                                                          entre 90 y 310 kWh               0,0000     entre 90 y 310 kWh          0,0000    entre 90 y 310 kWh   0,0000
-Subsidio Estado Nacional                      $/kWh        0,0000             0,0000                       0,0000                  Siguientes   kWh                  0,0000             Siguientes   kWh                0,0000             Siguientes   kWh                  0,0000       entre 310 y 800 KWh              0,0000     entre 310 y 800 KWh         0,0000    entre 310 y 800 KWh  0,0000
-                                                                                                                                                                                                                                                                                          mayor a 800 kWh                  0,0000     mayor a 800 kWh             0,0000    mayor a 800 kWh      0,0000
-F.E.P Cargo Fijo:Sin consumo de Energia       $/mes          0,00              0,00                       -1699,71                                     0,00                                                 0,00                                              -1699,71                                           0,00                                    0,00                            -1699,71
-F.E.P Cargo Fijo:Con consumo de Energia       $/mes          0,00              0,00                       -1699,71                                     0,00                                                 0,00                                              -1699,71                                           0,00                                    0,00                            -1699,71
-                                                                                                                             Primeros 90 kWh                         0,0000        Primeros 90 kWh                     -15,6555      Primeros 90 kWh                     -86,9753         Primeros 90 kWh                  0,0000     Primeros 90 kWh            -15,6555   Primeros 90 kWh     -86,9753
-                                                                                                                                                                                                                                                                                          entre 90 y 310 kWh               0,0000     entre 90 y 310 kWh          -7,7410   entre 90 y 310 kWh  -48,3814
-F.E.P Cargo Variable por Energia              $/kWh        0,0000            -15,6555                     -86,9753           Siguientes kWh                          0,0000        Siguientes kWh                       -7,741       Siguientes kWh                      -48,3814         entre 310 y 800 KWh              0,0000     entre 310 y 800 KWh        -11,2651   entre 310 y 800 KWh -80,4651
-                                                                                                                                                                                                                                                                                          mayor a 800 kWh                  0,0000     mayor a 800 kWh             -9,6558   mayor a 800 kWh     -80,4651
+                                                                                                                             Primeros 90 kWh                      290,1654        Primeros 90 kWh                  290,1654      Primeros 90 kWh                       290,1654         Primeros 90 kWh                290,1654    Primeros 90 kWh            290,1654   Primeros 90 kWh      290,1654
+                                                                                                                                                                                                                                                                                        entre 90 y 310 kWh             143,8206    entre 90 y 310 kWh         143,8206   entre 90 y 310 kWh   143,8206
+Cargo Variable                                $/kWh       290,1654          290,1654                      290,1654
+                                                                                                                             entre 90 y 310 kWh                   143,8206        entre 90 y 310 kWh               143,8206      entre 90 y 310 kWh                    143,8206
+                                                                                                                                                                                                                                                                                        Siguientes kWh                 258,5819    Siguientes kWh             258,5819   Siguientes kWh       258,5819
+                                                                                                                             Primeros 90 kWh                        0,0000        Primeros 90 kWh                   0,0000       Primeros 90 kWh                           0,0000       Primeros 90 kWh                 0,0000     Primeros 90 kWh             0,0000    Primeros 90 kWh        0,0000
+                                                                                                                                                                                                                                                                                        entre 90 y 310 kWh              0,0000     entre 90 y 310 kWh          0,0000    entre 90 y 310 kWh     0,0000
+Subsidio Estado Nacional                      $/kWh        0,0000             0,0000                       0,0000            entre 90 y 310 kWh                     0,0000        entre 90 y 310 kWh                0,0000       entre 90 y 310 kWh                        0,0000       Siguientes kWh                  0,0000     Siguientes kWh              0,0000    Siguientes kWh         0,0000
+F.E.P Cargo Fijo:Sin consumo de Energia       $/mes          0,00              0,00                       -2299,32                                    0,00                                               0,00                                            -2299,32                                             0,00                                    0,00                          -2299,32
+F.E.P Cargo Fijo:Con consumo de Energia       $/mes          0,00              0,00                       -2299,32                                    0,00                                               0,00                                            -2299,32                                             0,00                                    0,00                          -2299,32
+                                                                                                                             Primeros 90 kWh                        0,0000        Primeros 90 kWh                 -104,4595      Primeros 90 kWh                      -145,0827         Primeros 90 kWh                 0,0000     Primeros 90 kWh           -104,4595 Primeros 90 kWh     -145,0827
+                                                                                                                                                                                                                                                                                        entre 90 y 310 kWh              0,0000     entre 90 y 310 kWh         -51,7754 entre 90 y 310 kWh   -71,9103
+F.E.P Cargo Variable por Energia              $/kWh        0,0000           -104,4595                     -145,0827          entre 90 y 310 kWh                     0,0000        entre 90 y 310 kWh               -51,7754      entre 90 y 310 kWh                    -71,9103                                         0,0000
+                                                                                                                                                                                                                                                                                        Siguientes kWh                             Siguientes kWh             -98,2611   Siguientes kWh       -129,2910
+                                                                                                                                                                                                                                                                                                                        0,0000
 
 
 
 GRANDES DEMANDAS
-                                                                                                                  Baja tension                                                                                       Media Tension                                                    ALRSA                          Alta Tensión
+                                                                                                                  Baja tension                                                                                   Media Tension                                                      ALRSA                         Alta Tensión
 
-                       Concepto                                                                                                                                                                                                                                    T2-BTA1 >10 y <50 T2-BTA2 >50 y
-                                                            Unidad     T2-BT1 >10 kW <50 kW      T2-BT2 >50 kW < 300 kW          T2-BT3O >= 300 kW              T2-BT3 >= 300 kW     T2-MT1 < 300 kW            T2-MTO > 300 kW         T2-MT2 > 300 kW                                                            T2-AT >7200 kW
-                                                                                                                                                                                                                                                                          kW            <300 kW
-Por Capacidad de Suministro en horas pico                  $/kW-mes          9296,43                       9296,43                    9296,43                      9296,43                8705,56                      8705,56               8705,56                     9296,43              9296,43                      8110,64
-Por Máxima Capacidad de Suministro Contratada              $/kW-mes         11179,72                      11179,72                   11179,72                      11179,72               6562,58                      6562,58               6562,58                     10046,48             10046,48                       2,86
-Cargo Fijo                                                   $/mes          15106,90                      15106,90                   15106,90                      15106,90              106156,41                    106156,41             106156,41                    9064,14              9064,14                     106156,41
-Por Consumo de Energía en Horas Restantes                    $/kWh          104,6719                      104,6719                   101,5376                      101,5376               98,6745                      95,7195               95,7195                     104,6588             104,6588                     99,0119
-Por Consumo de Energía en Horas de Valle                     $/kWh           90,6769                       90,6769                    87,5845                      87,5845                85,4805                      82,5651               82,5651                     90,6638              90,6638                      79,3194
-Por Consumo de Energía en Horas de Pico                      $/kWh          106,4609                      106,4609                   103,2437                      103,2437              100,3610                      97,3280               97,3280                     106,4478             106,4478                     99,8483
-Subsidio Estado Nacional Potencia Punta                      $/kWh            0,00                          0,00                       0,00                          0,00                  0,00                         0,00                  0,00                         0,00                 0,00                         0,00
-Subsidio Estado Nacional Energia Resto                       $/kWh           0,0000                        0,0000                     0,0000                        0,0000                0,0000                       0,0000                0,0000                       0,0000               0,0000                       0,0000
-Subsidio Estado Nacional Energia Valle                       $/kWh           0,0000                        0,0000                     0,0000                        0,0000                0,0000                       0,0000                0,0000                       0,0000               0,0000                       0,0000
-Subsidio Estado Nacional Energia Pico                        $/kWh           0,0000                        0,0000                     0,0000                        0,0000                0,0000                       0,0000                0,0000                       0,0000               0,0000                       0,0000
-F.E.P Por capacidad de suministo contratada pico             $/kWh            0,00                          0,00                       0,00                          0,00                  0,00                         0,00                  0,00                         0,00                 0,00                         0,00
-F.E.P Por Maxima capacidad de suministo contratada           $/kWh            0,00                          0,00                       0,00                          0,00                  0,00                         0,00                  0,00                         0,00                 0,00                         0,00
-F.E.P Cargo Fijo                                            $/kWh             0,00                          0,00                       0,00                          0,00                  0,00                         0,00                  0,00                         0,00                 0,00                         0,00
-F.E.P Por consumo de energia en horas restantes             $/kWh            0,0000                        0,0000                     0,0000                        0,0000                0,0000                       0,0000                0,0000                       0,0000               0,0000                       0,0000
-F.E.P Por consumo de energia en horas de valle nocturno     $/kWh            0,0000                        0,0000                     0,0000                        0,0000                0,0000                       0,0000                0,0000                       0,0000               0,0000                       0,0000
-F.E.P Por consumo de energia en horas pico                  $/kWh            0,0000                        0,0000                     0,0000                        0,0000                0,0000                       0,0000                0,0000                       0,0000               0,0000                       0,0000
+                       Concepto                                                                                                                                                                                                                                  T2-BTA1 >10 y <50 T2-BTA2 >50 y
+                                                            Unidad     T2-BT1 >10 kW <50 kW      T2-BT2 >50 kW < 300 kW          T2-BT3O >= 300 kW             T2-BT3 >= 300 kW     T2-MT1 < 300 kW          T2-MTO > 300 kW        T2-MT2 > 300 kW                                                             T2-AT >7200 kW
+                                                                                                                                                                                                                                                                        kW            <300 kW
+Por Capacidad de Suministro en horas pico                  $/kW-mes         10891,39                      10891,39                    10891,39                    10891,39               10199,14                 10199,14              10199,14                       10891,39             10891,39                    9502,15
+Por Máxima Capacidad de Suministro Contratada              $/kW-mes         10809,85                      10809,85                    10809,85                    10809,85                 6345,46                 6345,46                6345,46                      9714,10              9714,10                       2,86
+Cargo Fijo                                                   $/mes          31400,52                      31400,52                    31400,52                    31400,52               220651,85                220651,85             220651,85                      18840,31             18840,31                   220651,85
+Por Consumo de Energía en Horas Restantes                    $/kWh          161,6583                      161,6583                    177,3788                    177,3788               152,3988                 167,2195              167,2195                       161,6452             161,6452                    172,9945
+Por Consumo de Energía en Horas de Valle                     $/kWh          158,6558                      158,6558                    174,2606                    174,2606               149,5682                 164,2798              164,2798                       158,6427             158,6427                    157,8506
+Por Consumo de Energía en Horas de Pico                      $/kWh          166,5963                      166,5963                    182,9203                    182,9203               157,0542                 172,4438              172,4438                       166,5832             166,5832                    176,9332
+Subsidio Estado Nacional Potencia Punta                      $/kWh             0,00                          0,00                       0,00                         0,00                   0,00                    0,00                   0,00                          0,00                 0,00                        0,00
+Subsidio Estado Nacional Energia Resto                       $/kWh           0,0000                        0,0000                      0,0000                       0,0000                 0,0000                  0,0000                 0,0000                        0,0000               0,0000                      0,0000
+Subsidio Estado Nacional Energia Valle                       $/kWh           0,0000                        0,0000                      0,0000                       0,0000                 0,0000                  0,0000                 0,0000                        0,0000               0,0000                      0,0000
+Subsidio Estado Nacional Energia Pico                        $/kWh           0,0000                        0,0000                      0,0000                       0,0000                 0,0000                  0,0000                 0,0000                        0,0000               0,0000                      0,0000
+F.E.P Por capacidad de suministo contratada pico             $/kWh             0,00                          0,00                       0,00                         0,00                   0,00                    0,00                   0,00                          0,00                 0,00                        0,00
+F.E.P Por Maxima capacidad de suministo contratada           $/kWh             0,00                          0,00                       0,00                         0,00                   0,00                    0,00                   0,00                          0,00                 0,00                        0,00
+F.E.P Cargo Fijo                                            $/kWh              0,00                          0,00                       0,00                         0,00                   0,00                    0,00                   0,00                          0,00                 0,00                        0,00
+F.E.P Por consumo de energia en horas restantes             $/kWh            -6,4663                       -6,4663                     0,0000                      -7,0952                -10,6679                 0,0000                -38,4605                       0,0000               0,0000                      0,0000
+F.E.P Por consumo de energia en horas de valle nocturno     $/kWh            -6,3462                       -6,3462                     0,0000                      -6,9704                -10,4698                 0,0000                -37,7844                       0,0000               0,0000                      0,0000
+F.E.P Por consumo de energia en horas pico                  $/kWh            -6,6639                       -6,6639                     0,0000                      -7,3168                -10,9938                 0,0000                -39,6621                       0,0000               0,0000                      0,0000
 
 
 
 PEAJE - FUNCION TECNICA TRANSPORTE                                                                   TARIFA DE PEAJE - FUNCION TECNICA DE TRANSPORTE
-                                                                                           Baja Tensión                                          Media Tension                           Alta Tensión
+                                                                                           Baja Tensión                                           Media Tension                         Alta Tensión
 
-                       Concepto                             Unidad        T2-BT < 300 kW              T2-BT >=300 kW              T2-MT < 300 kW            T2-MT >=300 kW            T2-AT >=300 kW
-Por Capacidad de Suministro en horas pico                  $/kW-mes          1291,45                       1291,45                    700,58                         700,58               105,66
-Por Máxima Capacidad de Suministro Contratada              $/kW-mes         11179,72                      11179,72                    6562,58                       6562,58                2,86
-Cargo Fijo                                                   $/mes          15106,90                      15106,90                   106156,41                     106156,41             106156,41
-Por Consumo de Energía en Horas Restantes                    $/kWh           25,9789                       25,6076                    19,9865                       19,7945               23,1019
-Por Consumo de Energía en Horas de Valle                     $/kWh           12,7859                       12,4195                    7,5945                         7,4051               4,1744
-Por Consumo de Energía en Horas de Pico                      $/kWh           26,1909                       25,8097                    20,0960                       19,8990               22,4343
-Subsidio Estado Nacional Potencia Punta                      $/kWh            0,00                          0,00                       0,00                           0,00                 0,00
-Subsidio Estado Nacional Energia Resto                       $/kWh           0,0000                        0,0000                     0,0000                         0,0000               0,0000
-Subsidio Estado Nacional Energia Valle                       $/kWh           0,0000                        0,0000                     0,0000                         0,0000               0,0000
-Subsidio Estado Nacional Energia Pico                        $/kWh           0,0000                        0,0000                     0,0000                         0,0000               0,0000
-F.E.P Por capacidad de suministo contratada pico             $/kWh            0,00                          0,00                       0,00                           0,00                 0,00
-F.E.P Por Maxima capacidad de suministo contratada           $/kWh            0,00                          0,00                       0,00                           0,00                 0,00
-F.E.P Cargo Fijo                                             $/kWh            0,00                          0,00                       0,00                           0,00                 0,00
-F.E.P Por consumo de energia en horas restantes              $/kWh           0,0000                        0,0000                     0,0000                         0,0000               0,0000
-F.E.P Por consumo de energia en horas de valle nocturno      $/kWh           0,0000                        0,0000                     0,0000                         0,0000               0,0000
-F.E.P Por consumo de energia en horas pico                   $/kWh           0,0000                        0,0000                     0,0000                         0,0000               0,0000
+                       Concepto                             Unidad        T2-BT < 300 kW              T2-BT >=300 kW              T2-MT < 300 kW           T2-MT >=300 kW            T2-AT >=300 kW
+Por Capacidad de Suministro en horas pico                  $/kW-mes          1480,84                       1480,84                    788,59                        788,59                 91,60
+Por Máxima Capacidad de Suministro Contratada              $/kW-mes         10809,85                      10809,85                    6345,46                      6345,46                 2,86
+Cargo Fijo                                                   $/mes          31400,52                      31400,52                   220651,85                    220651,85              220651,85
+Por Consumo de Energía en Horas Restantes                    $/kWh           23,1083                       24,9708                    13,8538                      14,8165                20,6065
+Por Consumo de Energía en Horas de Valle                     $/kWh           20,9358                       22,7846                    11,8532                      12,8088                6,3946
+Por Consumo de Energía en Horas de Pico                      $/kWh           23,6933                       25,6273                    14,1562                      15,1558                19,6602
+Subsidio Estado Nacional Potencia Punta                      $/kWh            0,00                          0,00                       0,00                          0,00                  0,00
+Subsidio Estado Nacional Energia Resto                       $/kWh           0,0000                        0,0000                     0,0000                        0,0000                0,0000
+Subsidio Estado Nacional Energia Valle                       $/kWh           0,0000                        0,0000                     0,0000                        0,0000                0,0000
+Subsidio Estado Nacional Energia Pico                        $/kWh           0,0000                        0,0000                     0,0000                        0,0000                0,0000
+F.E.P Por capacidad de suministo contratada pico             $/kWh            0,00                          0,00                       0,00                          0,00                  0,00
+F.E.P Por Maxima capacidad de suministo contratada           $/kWh            0,00                          0,00                       0,00                          0,00                  0,00
+F.E.P Cargo Fijo                                             $/kWh            0,00                          0,00                       0,00                          0,00                  0,00
+F.E.P Por consumo de energia en horas restantes              $/kWh           0,0000                        0,0000                     0,0000                        0,0000                0,0000
+F.E.P Por consumo de energia en horas de valle nocturno      $/kWh           0,0000                        0,0000                     0,0000                        0,0000                0,0000
+F.E.P Por consumo de energia en horas pico                   $/kWh           0,0000                        0,0000                     0,0000                        0,0000                0,0000
                                                                                                                      EDELAR S.A. - CUADRO TARIFARIO DE APLICACIÓN A LOS USUARIOS
-                                                                                                                         RESOLUCION EUCOP Nº 001 ACTA 028 - FECHA: 14-04-2026
+                                                                                                                         RESOLUCION EUCOP Nº 001 ACTA 094 - FECHA: 25-11-2026
 
 Por la Energia Inyectada a la red de Distribucion
 
@@ -257,24 +257,24 @@ Por la Energia Inyectada a la red de Distribucion
                        TARIFA POR LA ENERGIA INYECTADA A LA RED DE DISTRIBUCION
 
                               Concepto                                        Unidad            Precios
-Residencial No Subsidiado                                                     $/kWh            92,9430
-Residencial Subsidiado                                                        $/kWh            38,4556
+Residencial No Subsidiado                                                     $/kWh            111,6600
+Residencial Subsidiado                                                        $/kWh            40,1228
 Electrodependiente                                                            $/kWh             0,0000
-AUH Y JRM                                                                     $/kWh            38,4556
-General                                                                       $/kWh            78,6730
-Alumbrado Publico                                                             $/kWh            78,6730
+AUH Y JRM                                                                     $/kWh             40,1228
+General                                                                       $/kWh            138,5300
+Alumbrado Publico                                                             $/kWh            138,5300
 Medianas y Grandes Demandas menor a 300 kW
-Pico                                                                          $/kWh            80,2500
-Resto                                                                         $/kWh            78,6730
-Valle                                                                         $/kWh            77,8710
+Pico                                                                          $/kWh            142,8830
+Resto                                                                         $/kWh            138,5300
+Valle                                                                         $/kWh            137,7000
 Grandes Demandas igual o mayor a 300 kW (Org. Publicos Salud y Educacion)
-Pico                                                                                           77,4140
-Resto                                                                                          75,9100
-Valle                                                                                          75,1450
+Pico                                                                                           157,2730
+Resto                                                                                          152,3880
+Valle                                                                                          151,4560
 Grandes Demandas igual o mayor a 300 kW
-Pico                                                                          $/kWh            77,4140
-Resto                                                                         $/kWh            75,9100
-Valle                                                                         $/kWh            75,1450
+Pico                                                                          $/kWh            157,2730
+Resto                                                                         $/kWh            152,3880
+Valle                                                                         $/kWh            151,4560
 
 
 
@@ -283,13 +283,13 @@ GRANDES DEMANDAS - RIEGO AGRICOLA                                               
                                                                                                                                   Iguales o Mayores a 300
                                                                                         entre 10 y 150 kW   Entre 150 y 300 kW                                   < 300 kW             > 300 kW
                                                                                                                                   kW
-                              Concepto                                        Unidad            T2-RAP               T2-RAM               T2-RAG                  T2-RAO               T2-RAOM
-Por Capacidad de Suministro en horas pico                                    $/kW-mes           8705,56              8705,56              8705,56                 8705,56              8705,56
-Por Máxima Capacidad de Suministro Contratada                                $/kW-mes            0,00                6562,58             6562,58                   0,00                 0,00
-Cargo Fijo                                                                     $/mes           27476,57             27476,57            27476,57                 27476,57             27476,57
-Por Consumo de Energía en Horas Restantes                                      $/kWh           100,0425              98,6745             95,7195                 98,7183               95,7633
-Por Consumo de Energía en Horas de Valle                                       $/kWh            86,6660              85,4805             82,5651                 85,5243               82,6089
-Por Consumo de Energía en Horas de Pico                                        $/kWh           101,7524             100,3610             97,3280                 100,4048              97,3718
+                              Concepto                                        Unidad            T2-RAP               T2-RAM                T2-RAG                 T2-RAO               T2-RAOM
+Por Capacidad de Suministro en horas pico                                    $/kW-mes          10199,14              10199,14             10199,14               10199,14             10199,14
+Por Máxima Capacidad de Suministro Contratada                                $/kW-mes            0,00                6345,46             6345,46                   0,00                 0,00
+Cargo Fijo                                                                     $/mes           57111,53             57111,53            57111,53                 57111,53             57111,53
+Por Consumo de Energía en Horas Restantes                                      $/kWh           154,5103             152,3988            167,2195                 152,4426             167,2632
+Por Consumo de Energía en Horas de Valle                                       $/kWh           151,6405             149,5682            164,2798                 149,6120             164,3236
+Por Consumo de Energía en Horas de Pico                                        $/kWh           159,2301             157,0542            172,4438                 157,0980             172,4876
 Subsidio Estado Nacional Potencia Punta                                        $/kWh             0,00                 0,00                0,00                     0,00                 0,00
 Subsidio Estado Nacional Energia Resto                                         $/kWh            0,0000               0,0000              0,0000                   0,0000               0,0000
 Subsidio Estado Nacional Energia Valle                                         $/kWh            0,0000               0,0000              0,0000                   0,0000               0,0000
@@ -297,9 +297,9 @@ Subsidio Estado Nacional Energia Pico                                          $
 F.E.P Por capacidad de suministo contratada pico                               $/mes            0,0000               0,0000              0,0000                   0,0000                0,00
 F.E.P Por Maxima capacidad de suministo contratada                             $/kWh             0,00                 0,00                0,00                     0,00                 0,00
 F.E.P Cargo Fijo                                                               $/kWh             0,00                 0,00                0,00                     0,00                 0,00
-F.E.P Por consumo de energia en horas restantes                                $/kWh            0,0000                0,00                0,00                   29,6155               38,3053
-F.E.P Por consumo de energia en horas de valle nocturno                        $/kWh            0,0000               0,0000              0,0000                  25,6573               33,0436
-F.E.P Por consumo de energia en horas pico                                     $/kWh            0,0000               0,0000              0,0000                  30,1214               38,9487
+F.E.P Por consumo de energia en horas restantes                                $/kWh           -26,2668             -18,2879            -33,4439                 45,7328               66,9053
+F.E.P Por consumo de energia en horas de valle nocturno                        $/kWh           -25,7789             -17,9482            -32,8560                 44,8836               65,7294
+F.E.P Por consumo de energia en horas pico                                     $/kWh           -27,0691             -18,8465            -34,4888                 47,1294               68,9950
 
 
 Recargos por la Potencia Reactiva                                                                                                          Unidad           Importe                              Conexiones Domiciliarias                                                                                                                        Unidad                 Importe

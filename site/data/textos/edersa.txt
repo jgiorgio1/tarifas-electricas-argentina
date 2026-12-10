@@ -1,58 +1,58 @@
                                                             CUADRO TARIFARIO
-Periodo: NOVIEMBRE 2026
+Periodo: DICIEMBRE 2026
 
 TARIFA RESIDENCIAL                                                                                 Cargos Bimestrales
                                                                                     Con Subsidio                         Sin Subsidio
 Hasta 300 kWh/bimestre                                                        T1R1 m                T1R1 t          T1R1 m           T1R1 t
-CARGO FIJO                                                    $/bimes         9798,24              11434,86         9894,03         11530,65
-CARGO VARIABLE                                                $/kWh           196,986               204,993         290,407         298,414
+CARGO FIJO                                                    $/bimes         9803,64              11440,26         9900,98         11537,61
+CARGO VARIABLE                                                $/kWh           198,177               206,184         290,766         298,772
 
 Mayor a 300 kWh/bimestre                                                      T1R2 m                T1R2 t         T1R2 m           T1R2 t
-CARGO FIJO                                                     $/bim          28337,79             31283,71        30629,07        33574,99
-CARGO VARIABLE BASE                                           $/kWh            193,796              195,114         292,974        294,293
-CARGO VARIABLE excedente (*)                                  $/KWh            292,974              294,293
-(*) Con Subsidio Excedente consumos mayores a 400 kWh/bim
+CARGO FIJO                                                     $/bim          28448,85             31394,77        30777,44        33723,36
+CARGO VARIABLE BASE                                           $/kWh            195,198              196,516         293,639        294,958
+CARGO VARIABLE excedente (*)                                  $/KWh            293,639              294,958
+(*) Con Subsidio Excedente consumos mayores a 600 kWh/bim
 
 
 
 
 TARIFA GENERAL                                                                   Cargos Bimestrales
 Hasta 1000 kWh                                                                T1G1.m                T1G1.t
-CARGO FIJO                                                     $/bim          26722,45             28637,63
-CARGO VARIABLE                                                $/kWh            332,262              338,463
+CARGO FIJO                                                     $/bim          26859,14             28774,31
+CARGO VARIABLE                                                $/kWh            335,787              341,988
 
                                                                                   Cargos Bimestrales
 Mayor a 1000 kWh                                                              T1G2.m              T1G2.t
-CARGO FIJO                                                     $/bim          59106,29           62321,53
-CARGO VARIABLE                                                $/kWh            348,953            349,100
+CARGO FIJO                                                     $/bim          59320,76           62536,01
+CARGO VARIABLE                                                $/kWh            352,746            352,893
 
 
                                                                         Cargos Bimestrales
 
                                                                                  T1A
-CARGO FIJO                                                     $/bim          84191,45
-CARGO VARIABLE                                                $/kWh            276,707
+CARGO FIJO                                                     $/bim          84685,96
+CARGO VARIABLE                                                $/kWh            280,021
 
 
 
                                                                         Cargos Mensuales
                                                                              T2A_1BTb
 CGC AP                                                        $/mes          113680,32
-CARGO USO DE RED                                             $/kW-mes         36425,98
-CARGO POTENCIA EN PUNTA                                      $/kW-mes          7529,42
+CARGO USO DE RED                                             $/kW-mes         36620,39
+CARGO POTENCIA EN PUNTA                                      $/kW-mes          7652,05
 CARGO TRANSP. OTROS AGENTES                                   $/kWh             14,71
-CARGO ENERGIA (P)                                             $/kWh            159,843
-CARGO ENERGIA (R)                                             $/kWh            156,558
-CARGO ENERGIA (V)                                             $/kWh            156,231
+CARGO ENERGIA (P)                                             $/kWh            162,369
+CARGO ENERGIA (R)                                             $/kWh            159,056
+CARGO ENERGIA (V)                                             $/kWh            158,728
 T2 con Potencias entre 10 y 50 Kw                                      Cargos Mensuales
                                                                  T2N_1BTb           T2N_1BTr
 CGC T2                                                 $/mes     113680,32          113680,32
-CARGO USO DE RED * kfv                                $/kW-mes    27206,56           44258,73
-CARGO POTENCIA EN PUNTA                               $/kW-mes     6354,79            6662,46
+CARGO USO DE RED * kfv                                $/kW-mes    27351,77           44489,49
+CARGO POTENCIA EN PUNTA                               $/kW-mes     6458,29            6770,97
 CARGO TRANSP. OTROS AGENTES                            $/kWh        14,71              15,26
-CARGO ENERGIA (P)                                      $/kWh       159,843            165,833
-CARGO ENERGIA (R)                                      $/kWh       156,558            162,424
-CARGO ENERGIA (V)                                      $/kWh       156,231            162,085
+CARGO ENERGIA (P)                                      $/kWh       162,369            168,454
+CARGO ENERGIA (R)                                      $/kWh       159,056            165,016
+CARGO ENERGIA (V)                                      $/kWh       158,728            164,676
 
 
 
@@ -60,121 +60,121 @@ CARGO ENERGIA (V)                                      $/kWh       156,231      
 T2 con Potencias entre 50 y 300 Kw                                            Cargos Mensuales
                                                                  T2N_2BTb          T2N_2BTr        T2N_2MTr
 CGC T2                                                 $/mes     396183,74         396183,74       520820,60
-CARGO USO DE RED * kfv                                $/kW-mes    30699,81          49941,44        17450,22
-CARGO POTENCIA EN PUNTA                               $/kW-mes     5889,41           6174,55         6242,36
+CARGO USO DE RED * kfv                                $/kW-mes    30863,66          50201,82        17551,29
+CARGO POTENCIA EN PUNTA                               $/kW-mes     5985,33           6275,11         6344,03
 CARGO TRANSP. OTROS AGENTES                            $/kWh        14,71             15,26           14,43
-CARGO ENERGIA (P)                                      $/kWh       159,843           165,833         156,787
-CARGO ENERGIA (R)                                      $/kWh       156,558           162,424         153,565
-CARGO ENERGIA (V)                                      $/kWh       156,231           162,085         153,244
+CARGO ENERGIA (P)                                      $/kWh       162,369           168,454         159,265
+CARGO ENERGIA (R)                                      $/kWh       159,056           165,016         156,015
+CARGO ENERGIA (V)                                      $/kWh       158,728           164,676         155,694
 
 
 T2 con Potencias >300 Kw                                                                   Cargos Mensuales
                                                                  T2N_3BTb          T2N_3BTr         T2N_3MTb    T2N_3MTr    T2N_3STr
 CGC T2 >= 300 kW                                       $/mes     520820,60         520820,60        520820,60   520820,60   520820,60
-CARGO USO DE RED * kfv                                $/kW-mes    30699,81         49941,44          9927,60     20403,15    7419,65
-CARGO POTENCIA EN PUNTA                               $/kW-mes     5889,41          6174,55          5489,75     5785,21     7013,17
+CARGO USO DE RED * kfv                                $/kW-mes    30863,66         50201,82          9986,97     20521,32    7461,27
+CARGO POTENCIA EN PUNTA                               $/kW-mes     5985,33          6275,11          5579,16     5879,43     7127,39
 CARGO TRANSP. OTROS AGENTES                            $/kWh        14,71            15,26            13,80       14,43       13,79
-CARGO ENERGIA (P)                                      $/kWh       176,061          182,659          165,135     172,696     164,959
-CARGO ENERGIA (R)                                      $/kWh       172,177          178,628          161,491     168,885     161,319
-CARGO ENERGIA (V)                                      $/kWh       171,734          178,169          161,077     168,451     160,905
+CARGO ENERGIA (P)                                      $/kWh       185,412          192,359          173,905     181,867     173,720
+CARGO ENERGIA (R)                                      $/kWh       181,246          188,038          169,998     177,781     169,817
+CARGO ENERGIA (V)                                      $/kWh       180,755          187,528          169,538     177,300     169,357
 
 
 T2 con Potencias >300 Kw OPSE                                                              Cargos Mensuales
                                                                  T2N_3BTb          T2N_3BTr         T2N_3MTb    T2N_3MTr    T2N_3STr
 CGC T2 >= 300 kW                                       $/mes     520820,60         520820,60        520820,60   520820,60   520820,60
-CARGO USO DE RED * kfv                                $/kW-mes    30699,81         49941,44          9927,60     20403,15    7419,65
-CARGO POTENCIA EN PUNTA                               $/kW-mes     5889,41          6174,55          5489,75     5785,21     7013,17
+CARGO USO DE RED * kfv                                $/kW-mes    30863,66         50201,82          9986,97     20521,32    7461,27
+CARGO POTENCIA EN PUNTA                               $/kW-mes     5985,33          6275,11          5579,16     5879,43     7127,39
 CARGO TRANSP. OTROS AGENTES                            $/kWh        14,71            15,26            13,80       14,43       13,79
-CARGO ENERGIA (P)                                      $/KWh       176,061          182,659          165,135     172,696     164,959
-CARGO ENERGIA (R)                                      $/KWh       172,177          178,628          161,491     168,885     161,319
-CARGO ENERGIA (V)                                      $/KWh       171,734          178,169          161,077     168,451     160,905
+CARGO ENERGIA (P)                                      $/KWh       185,412          192,359          173,905     181,867     173,720
+CARGO ENERGIA (R)                                      $/KWh       181,246          188,038          169,998     177,781     169,817
+CARGO ENERGIA (V)                                      $/KWh       180,755          187,528          169,538     177,300     169,357
 
 
 T2 Tarifas de Riego con Potencias entre 10 y 50 Kw
                                                                       Cargos Mensuales
                                                                  T2R_1BTb          T2R_1BTr
 CGC T2                                                 $/mes     113680,32         113680,32
-CARGO USO DE RED * kfv                                $/kW-mes    6629,53           10784,70
-CARGO POTENCIA EN PUNTA                               $/kW-mes    4731,04            4960,09
+CARGO USO DE RED * kfv                                $/kW-mes    6664,91           10840,92
+CARGO POTENCIA EN PUNTA                               $/kW-mes    4808,09            5040,88
 CARGO TRANSP. OTROS AGENTES                            $/kWh       14,71              15,26
-CARGO ENERGIA (P)                                      $/KWh      159,843            165,833
-CARGO ENERGIA (R)                                      $/KWh      156,558            162,424
-CARGO ENERGIA (V)                                      $/KWh      156,231            162,085
+CARGO ENERGIA (P)                                      $/KWh      162,369            168,454
+CARGO ENERGIA (R)                                      $/KWh      159,056            165,016
+CARGO ENERGIA (V)                                      $/KWh      158,728            164,676
 
 
 T2 Tarifas de Riego con Potencias entre 50 y 300 Kw
                                                                                      Cargos Mensuales
                                                                  T2R_2BTb          T2R_2BTr        T2R_2MTb     T2R_2MTr
 CGC T2                                                 $/mes     396183,74         396183,74        520820,60   520820,60
-CARGO USO DE RED * kfv                                $/kW-mes    6629,53          10784,70          2411,34     4955,77
-CARGO POTENCIA EN PUNTA                               $/kW-mes    4731,04           4960,09          3441,99     3627,24
+CARGO USO DE RED * kfv                                $/kW-mes    6664,91          10840,92          2425,76     4984,47
+CARGO POTENCIA EN PUNTA                               $/kW-mes    4808,09           5040,88          3498,04     3686,31
 CARGO TRANSP. OTROS AGENTES                            $/kWh       14,71             15,26            13,80       14,43
-CARGO ENERGIA (P)                                      $/KWh      159,843           165,833          149,923     156,787
-CARGO ENERGIA (R)                                      $/KWh      156,558           162,424          146,842     153,565
-CARGO ENERGIA (V)                                      $/KWh      156,231           162,085          146,535     153,244
+CARGO ENERGIA (P)                                      $/KWh      162,369           168,454          152,293     159,265
+CARGO ENERGIA (R)                                      $/KWh      159,056           165,016          149,185     156,015
+CARGO ENERGIA (V)                                      $/KWh      158,728           164,676          148,878     155,694
 
 
 T2 Tarifas de Riego con potencia >300 kW
                                                                                            Cargos Mensuales
                                                                  T2R_3BTb          T2R_3BTr         T2R_3MTb    T2R_3MTr    T2R_3STr
 CARGO GESTION COMERCIAL                                $/mes     520820,60         520820,60        520820,60   520820,60   520820,60
-CARGO USO DE RED * kfv                                $/kW-mes    6629,53          10784,70          2411,34     4955,77     1626,35
-CARGO POTENCIA EN PUNTA                               $/kW-mes    4731,04           4960,09          3441,99     3627,24     3439,39
+CARGO USO DE RED * kfv                                $/kW-mes    6664,91          10840,92          2425,76     4984,47     1635,48
+CARGO POTENCIA EN PUNTA                               $/kW-mes    4808,09           5040,88          3498,04     3686,31     3495,40
 CARGO TRANSP. OTROS AGENTES                            $/kWh       14,71             15,26            13,80       14,43       13,79
-CONSUMO DE ENERGIA (P)                                 $/KWh      176,061           182,659          165,135     172,696     164,959
-CONSUMO DE ENERGIA (R)                                 $/KWh      172,177           178,628          161,491     168,885     161,319
-CONSUMO DE ENERGIA (V)                                 $/KWh      171,734           178,169          161,077     168,451     160,905
+CONSUMO DE ENERGIA (P)                                 $/KWh      185,412           192,359          173,905     181,867     173,720
+CONSUMO DE ENERGIA (R)                                 $/KWh      181,246           188,038          169,998     177,781     169,817
+CONSUMO DE ENERGIA (V)                                 $/KWh      180,755           187,528          169,538     177,300     169,357
 T2 J: Servicio de peaje con potencias de 10 a 50 kW
                                                                             Cargos Mensuales
                                                                       T2J_1BTb           T2J_1BTr
 CGC T2                                                   $/mes        113680,32          113680,32
-CARGO USO DE RED * kfv                                  $/kW-mes       27206,56           44258,73
-CARGO POTENCIA EN PUNTA                                 $/kW-mes        469,41             777,08
+CARGO USO DE RED * kfv                                  $/kW-mes       27351,77           44489,49
+CARGO POTENCIA EN PUNTA                                 $/kW-mes        477,05             789,73
 CARGO TRANSP. OTROS AGENTES                              $/kWh           0,06               0,10
-CONSUMO DE ENERGIA (P)                                   $/KWh          10,7748            16,7642
-CONSUMO DE ENERGIA (R)                                   $/KWh          10,5533            16,4197
-CONSUMO DE ENERGIA (V)                                   $/KWh          10,5313            16,3854
+CONSUMO DE ENERGIA (P)                                   $/KWh          10,9451            17,0292
+CONSUMO DE ENERGIA (R)                                   $/KWh          10,7217            16,6816
+CONSUMO DE ENERGIA (V)                                   $/KWh          10,6996            16,6473
 
 
 T2 J: Servicio de peaje con potencias de 50 a 300 kW
                                                                                      Cargos Mensuales
                                                                       T2J_2BTb            T2J_2BTr         T2J_2MTr
 CGC T2                                                   $/mes        396183,74           396183,74        520820,60
-CARGO USO DE RED * kfv                                  $/kW-mes       30699,81            49941,44        17450,22
-CARGO POTENCIA EN PUNTA                                 $/kW-mes        435,03              720,17          356,97
+CARGO USO DE RED * kfv                                  $/kW-mes       30863,66            50201,82        17551,29
+CARGO POTENCIA EN PUNTA                                 $/kW-mes        442,11              731,90          362,79
 CARGO TRANSP. OTROS AGENTES                              $/kWh           0,06                0,10            0,05
-CONSUMO DE ENERGIA (P)                                   $/KWh          10,7748             16,7642         7,7190
-CONSUMO DE ENERGIA (R)                                   $/KWh          10,5533             16,4197         7,5603
-CONSUMO DE ENERGIA (V)                                   $/KWh          10,5313             16,3854         7,5445
+CONSUMO DE ENERGIA (P)                                   $/KWh          10,9451             17,0292         7,8410
+CONSUMO DE ENERGIA (R)                                   $/KWh          10,7217             16,6816         7,6810
+CONSUMO DE ENERGIA (V)                                   $/KWh          10,6996             16,6473         7,6651
 
 
 T2 J: Servicio de peaje con potencia >300 kW
                                                                                                   Cargos Mensuales
                                                                       T2J_3BTb            T2J_3BTr         T2J_3MTb       T2J_3MTr    T2J_3ATr
 CARGO GESTION COMERCIAL                                  $/mes        520820,60           520820,60        520820,60      520820,60   520820,60
-CARGO USO DE RED * kfv                                  $/kW-mes       30699,81           49941,44          9927,60        20403,15    7419,65
-CARGO POTENCIA EN PUNTA                                 $/kW-mes        435,029            720,169           35,370        330,832      39,922
+CARGO USO DE RED * kfv                                  $/kW-mes       30863,66           50201,82          9986,97        20521,32    7461,27
+CARGO POTENCIA EN PUNTA                                 $/kW-mes        442,115            731,898           35,946        336,220      40,572
 CARGO TRANSP. OTROS AGENTES                              $/kWh           0,063              0,099             0,005         0,045       0,004
-CONSUMO DE ENERGIA (P)                                   $/KWh          11,8680            18,4652           0,9416         8,5022      0,7656
-CONSUMO DE ENERGIA (R)                                   $/KWh          11,6061            18,0578           0,9208         8,3146      0,7487
-CONSUMO DE ENERGIA (V)                                   $/KWh          11,5763            18,0114           0,9185         8,2932      0,7468
+CONSUMO DE ENERGIA (P)                                   $/KWh          12,4983            19,4459           0,9916         8,9537      0,8063
+CONSUMO DE ENERGIA (R)                                   $/KWh          12,2175            19,0090           0,9694         8,7525      0,7882
+CONSUMO DE ENERGIA (V)                                   $/KWh          12,1844            18,9575           0,9667         8,7288      0,7860
 
 
 
 
 Tasas de Conexión del Medidor
-T1 Conexión Monofasica                                                      $/Unidad          38140,53
-T1 Conexión Trifasica                                                       $/Unidad          47675,71
-T2 BT Conexión Aerea                                                        $/Unidad         114421,78
-T2 BT Conexión Subterranea                                                  $/Unidad         143027,32
-T2 MT                                                                       $/Unidad         649034,83
+T1 Conexión Monofasica                                                      $/Unidad          38767,55
+T1 Conexión Trifasica                                                       $/Unidad          48459,49
+T2 BT Conexión Aerea                                                        $/Unidad         116302,85
+T2 BT Conexión Subterranea                                                  $/Unidad         145378,66
+T2 MT                                                                       $/Unidad         659704,83
 Tasas por Rehabiliación
-Tasa por Envio Aviso Suspensión                                             $/Unidad           1466,64
-Tasa Rehabilitación PD                                                      $/Unidad           8834,85
-Tasa Rehabilitación GD                                                      $/Unidad          41129,47
+Tasa por Envio Aviso Suspensión                                             $/Unidad           1490,75
+Tasa Rehabilitación PD                                                      $/Unidad           8980,09
+Tasa Rehabilitación GD                                                      $/Unidad          41805,63
 Tasas por Reconexión
-Tasa Re Conexión del Servicio PD                                            $/Unidad          26499,57
-Tasa Re Conexión del Servicio GD                                            $/Unidad         143960,97
+Tasa Re Conexión del Servicio PD                                            $/Unidad          26935,22
+Tasa Re Conexión del Servicio GD                                            $/Unidad         146327,66
 
 
 
@@ -184,31 +184,31 @@ Cargos Por la Energía Reactiva Inductiva
                                                                    &inst T2BTR> 50     &inst T2BTB< 50 &inst T2BTB> 50
                                                        T2BTR< 50
 
-Bonificaciones Tg fi <= 0,426                           12018,82      10655,85             9042,25          8016,86        $/kW-mes
-Recargos Tg fi > 0,62                                   12018,82      10655,85             9042,25          8016,86        $/kW-mes
+Bonificaciones Tg fi <= 0,426                           12216,40      10831,03             9190,90          8148,66        $/kW-mes
+Recargos Tg fi > 0,62                                   12216,40      10831,03             9190,90          8148,66        $/kW-mes
 
 
                                                          &inst
                                                                    &inst T2MT>300      &inst T2MR<300    &inst T2MR>300
                                                        T2MT<300
-Bonificaciones Tg fi <= 0,426                           6195,23        5546,89             2898,13          2594,85        $/kW-mes
-Recargos Tg fi > 0,62                                   6195,23        5546,89             2898,13          2594,85        $/kW-mes
+Bonificaciones Tg fi <= 0,426                           6297,08        5638,08             2945,77          2637,50        $/kW-mes
+Recargos Tg fi > 0,62                                   6297,08        5638,08             2945,77          2637,50        $/kW-mes
                             CUADRO TARIFARIO
- Periodo: NOVIEMBRE 2026
+ Periodo: DICIEMBRE 2026
  TARIFA SOCIAL
 
 
 T1R - RESIDENCIAL                                   Cargos Bimestrales
  Hasta 300 kWh/bimestre                   T1R1 m      T1R1 t
- CARGO FIJO                     $/bimes   9798,24    11434,86
- CARGO VARIABLE                  $/kWh    171,453    179,460
+ CARGO FIJO                     $/bimes   9803,64    11440,26
+ CARGO VARIABLE                  $/kWh    172,982    180,989
  Mayor a 300 kWh/bimestre                 T1R2 m    T1R2 t
- CARGO FIJO                      $/bim    28337,79 31283,71
- C. V PRIMEROS 300 KWh/bim       $/kWh    168,282  169,601
- C. V SIGUIENTES 100 KWh/bim     $/kWh    193,796  195,114
- C. V EXCEDENTE 400 KWh/bim      $/kWh    292,974  294,293
+ CARGO FIJO                      $/bim    28448,85 31394,77
+ C. V PRIMEROS 300 KWh/bim       $/kWh    170,021  171,340
+ C. V SIGUIENTES 300 KWh/bim     $/kWh    195,198  196,516
+ C. V EXCEDENTE 600 KWh/bim      $/kWh    293,639  294,958
                                      CUADRO TARIFARIO
-Periodo: NOVIEMBRE 2026
+Periodo: DICIEMBRE 2026
                                       ELECTRODEPENDIENTES
 
 TARIFA 1 - PEQUEÑAS DEMANDAS - (POTENCIAS MENORES O IGUALES A 10 kW)
@@ -217,14 +217,14 @@ T1ED                                            Cargos Bimestrales
 
 
 Hasta 300 kWh/bimestre               T1ED1 m       T1ED1 t
-CARGO FIJO                 $/bimes    9765,22      11401,84
-CARGO VARIABLE             $/kWh      151,454       159,461
+CARGO FIJO                 $/bimes    9770,08      11406,70
+CARGO VARIABLE             $/kWh      152,921       160,928
 
 Mayor a 300 kWh/bimestre             T1ED2 m       T1ED2 t
-CARGO FIJO                  $/bim    27547,98      30493,90
-CARGO VARIABLE             $/kWh      146,279       147,597
+CARGO FIJO                  $/bim    27646,17      30592,09
+CARGO VARIABLE             $/kWh      147,924       149,242
                                       CUADRO TARIFARIO
-Periodo: NOVIEMBRE 2026
+Periodo: DICIEMBRE 2026
 ENTIDADES DE BIEN PÚBLICO Y CLUBES DE BARRIO
 
 TARIFA 1 - PEQUEÑAS DEMANDAS - (POTENCIAS MENORES O IGUALES A 10 kW)
@@ -233,12 +233,12 @@ T1 EBPyCB                                              Cargos Bimestrales
 
 
 Hasta 300 kWh/bimestre                   T1EBPCB1 m      T1EBPCB1 t
-CARGO FIJO                  $/bimes        9798,24        11434,86
-CARGO VARIABLE              $/kWh          196,986         204,993
+CARGO FIJO                  $/bimes        9803,64        11440,26
+CARGO VARIABLE              $/kWh          198,177         206,184
 
 Mayor a 300 kWh/bimestre                 T1EBPCB2 m      T1EBPCB2 t
-CARGO FIJO                   $/bim         28337,79       31283,71
-CARGO VARIABLE              $/kWh          193,796         195,114
+CARGO FIJO                   $/bim         28448,85       31394,77
+CARGO VARIABLE              $/kWh          195,198         196,516
 
 
 
@@ -249,39 +249,39 @@ Solo Clubes de Barrio
 T2 con Potencias entre 10 y 50 Kw              Cargos Mensuales
                                            T2N_1BTb      T2N_1BTr
 CGC T2                    $/mes            113680,32      113680,32
-CARGO USO DE RED * kfv  $/kW-mes            27206,56      44258,73
-CARGO POTENCIA EN PUNTA $/kW-mes            1629,00        1707,87
+CARGO USO DE RED * kfv  $/kW-mes            27351,77      44489,49
+CARGO POTENCIA EN PUNTA $/kW-mes            1655,53        1735,68
 CARGO TRANSP. OTROS AGENTES
                           $/kWh              14,71          15,26
-CARGO ENERGIA (P)         $/kWh              44,96          46,65
-CARGO ENERGIA (R)         $/kWh              45,65          47,36
-CARGO ENERGIA (V)         $/kWh              46,08          47,80
+CARGO ENERGIA (P)         $/kWh              45,59          47,30
+CARGO ENERGIA (R)         $/kWh              46,31          48,05
+CARGO ENERGIA (V)         $/kWh              46,76          48,51
 
 
 T2 con Potencias entre 50 y 300 Kw                     Cargos Mensuales
                                            T2N_2BTb      T2N_2BTr       T2N_2MTr
 CGC T2                    $/mes            396183,74     396183,74      520820,60
-CARGO USO DE RED * kfv  $/kW-mes            30699,81      49941,44       17450,22
-CARGO POTENCIA EN PUNTA $/kW-mes            1509,70        1582,80       1600,18
+CARGO USO DE RED * kfv  $/kW-mes            30863,66      50201,82       17551,29
+CARGO POTENCIA EN PUNTA $/kW-mes            1534,29        1608,58       1626,24
 CARGO TRANSP. OTROS AGENTES
                           $/kWh              14,71          15,26         14,43
-CARGO ENERGIA (P)         $/kWh              44,963        46,648         44,104
-CARGO ENERGIA (R)         $/kWh              45,649        47,359         44,776
-CARGO ENERGIA (V)         $/kWh              46,078        47,805         45,197
+CARGO ENERGIA (P)         $/kWh              45,588        47,296         44,716
+CARGO ENERGIA (R)         $/kWh              46,313        48,048         45,428
+CARGO ENERGIA (V)         $/kWh              46,756        48,508         45,862
 
 
 T2 con Potencias >300 Kw                       Cargos Mensuales
                                            T2N_3BTb      T2N_3BTr       T2N_3MTb       T2N_3MTr
 CGC T2 >= 300 kW          $/mes            520820,60      520820,60     520820,60      520820,60
-CARGO USO DE RED * kfv  $/kW-mes            30699,81      49941,44       9927,60        20403,15
-CARGO POTENCIA EN PUNTA $/kW-mes            1509,70        1582,80       1407,25         1482,99
+CARGO USO DE RED * kfv  $/kW-mes            30863,66      50201,82       9986,97        20521,32
+CARGO POTENCIA EN PUNTA $/kW-mes            1534,29        1608,58       1430,17         1507,15
 CARGO TRANSP. OTROS AGENTES
                           $/kWh              14,71          15,26         13,80           14,43
-CARGO ENERGIA (P)         $/kWh              44,963        46,648         42,173         44,104
-CARGO ENERGIA (R)         $/kWh              45,649        47,359         42,816         44,776
-CARGO ENERGIA (V)         $/kWh              46,078        47,805         43,219         45,197
+CARGO ENERGIA (P)         $/kWh              45,588        47,296         42,759         44,716
+CARGO ENERGIA (R)         $/kWh              46,313        48,048         43,439         45,428
+CARGO ENERGIA (V)         $/kWh              46,756        48,508         43,854         45,862
                                              CUADRO TARIFARIO
-Periodo: NOVIEMBRE 2026                               UGER
+Periodo: DICIEMBRE 2026                               UGER
 
 Decreto Reglamentario Ley Prov. N°5.617
 
@@ -290,119 +290,119 @@ TARIFA RESIDENCIAL
                                                              Con Subsidio                 Sin Subsidio
 
 Hasta 150 kWh                                           T1R1 m          T1R1 t       T1R1 m         T1R1 t
-CARGO FIJO                                    $/mes     4899,12        5717,43       4947,01        5765,32
-CARGO VARIABLE                                $/kWh     196,986        204,993       290,407        298,414
-TARIFA INYECCIÓN                              $/kWh      62,517         62,517       146,880        146,880
+CARGO FIJO                                    $/mes     4901,82        5720,13       4950,49        5768,80
+CARGO VARIABLE                                $/kWh     198,177        206,184       290,766        298,772
+TARIFA INYECCIÓN                              $/kWh      63,198         63,198       146,581        146,581
 
 
 Mayor a 150 kWh                                         T1R2 m          T1R2 t       T1R2 m         T1R2 t
-CARGO FIJO                                    $/mes     14168,90       15641,85      15314,53      16787,49
-CARGO VARIABLE BASE                           $/kWh     193,796        195,114       292,974        294,293
-CARGO VARIABLE excedente (*)                  $/KWh     292,974        294,293
-TARIFA INYECCIÓN BASE                         $/KWh      62,530         62,530       146,837        146,837
-TARIFA INYECCIÓN excedente (*)                $/KWh     146,837        146,837
-(*) CON SUBSIDIO: excedente de 200 KWh/mes
+CARGO FIJO                                    $/mes     14224,42       15697,38      15388,72      16861,68
+CARGO VARIABLE BASE                           $/kWh     195,198        196,516       293,639        294,958
+CARGO VARIABLE excedente (*)                  $/KWh     293,639        294,958
+TARIFA INYECCIÓN BASE                         $/KWh      63,212         63,212       146,539        146,539
+TARIFA INYECCIÓN excedente (*)                $/KWh     146,539        146,539
+(*) CON SUBSIDIO: excedente de 300 KWh/mes
 
 
 
 TARIFA GENERAL
                                                            Cargos Mensuales
 Hasta 500 kWh/mes                                       T1G1.m          T1G1.t
-CARGO FIJO                                    $/mes     13361,23       14318,81
-CARGO VARIABLE                                $/kWh     332,262        338,463
-TARIFA INYECCIÓN                              $/kWh     178,453        178,453
+CARGO FIJO                                    $/mes     13429,57       14387,16
+CARGO VARIABLE                                $/kWh     335,787        341,988
+TARIFA INYECCIÓN                              $/kWh     181,051        181,051
 
 Mayor a 500 kWh/mes                                     T1G2.m          T1G2.t
-CARGO FIJO                                    $/mes     29553,15       31160,77
-CARGO VARIABLE                                $/kWh     348,953        349,100
-TARIFA INYECCIÓN                              $/kWh     178,664        178,664
+CARGO FIJO                                    $/mes     29660,38       31268,00
+CARGO VARIABLE                                $/kWh     352,746        352,893
+TARIFA INYECCIÓN                              $/kWh     181,266        181,266
 T2 con Potencias entre 10 y 50 Kw
                                                        T2N_1BTb    T2N_1BTr
 CGC T2                                       $/mes     113680,32   113680,32
-CARGO USO DE RED * kfv                       $/kW       27206,56    44258,73
-CARGO POTENCIA EN PUNTA                      $/kW       6354,79     6662,46
+CARGO USO DE RED * kfv                       $/kW       27351,77    44489,49
+CARGO POTENCIA EN PUNTA                      $/kW       6458,29     6770,97
 CARGO TRANSP. OTROS AGENTES                  $/kWh       14,71       15,26
-CARGO ENERGIA (P)                            $/kWh      159,843     165,833
-CARGO ENERGIA (R)                            $/kWh      156,558     162,424
-CARGO ENERGIA (V)                            $/kWh      156,231     162,085
-Tarifa de Inyección (P)                      $/KWh      174,557     181,097
-Tarifa de Inyección (R)                      $/KWh      171,271     177,689
-Tarifa de Inyección (V)                      $/KWh      170,944     177,350
+CARGO ENERGIA (P)                            $/kWh      162,369     168,454
+CARGO ENERGIA (R)                            $/kWh      159,056     165,016
+CARGO ENERGIA (V)                            $/kWh      158,728     164,676
+Tarifa de Inyección (P)                      $/KWh      177,083     183,718
+Tarifa de Inyección (R)                      $/KWh      173,769     180,280
+Tarifa de Inyección (V)                      $/KWh      173,442     179,941
 
 
 T2 con Potencias entre 50 y 300 Kw
                                                        T2N_2BTb    T2N_2BTr    T2N_2MTr
 CGC T2                                       $/mes     396183,74   396183,74   520820,60
-CARGO USO DE RED * kfv                       $/kW       30699,81    49941,44    17450,22
-CARGO POTENCIA EN PUNTA                      $/kW       5889,41     6174,55     6242,36
+CARGO USO DE RED * kfv                       $/kW       30863,66    50201,82    17551,29
+CARGO POTENCIA EN PUNTA                      $/kW       5985,33     6275,11     6344,03
 CARGO TRANSP. OTROS AGENTES                  $/kWh       14,71       15,26       14,43
-CARGO ENERGIA (P)                            $/kWh      159,843     165,833     156,787
-CARGO ENERGIA (R)                            $/kWh      156,558     162,424     153,565
-CARGO ENERGIA (V)                            $/kWh      156,231     162,085     153,244
-Tarifa de Inyección (P)                      $/KWh      174,557     181,097     171,220
-Tarifa de Inyección (R)                      $/KWh      171,271     177,689     167,997
-Tarifa de Inyección (V)                      $/KWh      170,944     177,350     167,676
+CARGO ENERGIA (P)                            $/kWh      162,369     168,454     159,265
+CARGO ENERGIA (R)                            $/kWh      159,056     165,016     156,015
+CARGO ENERGIA (V)                            $/kWh      158,728     164,676     155,694
+Tarifa de Inyección (P)                      $/KWh      177,083     183,718     173,698
+Tarifa de Inyección (R)                      $/KWh      173,769     180,280     170,447
+Tarifa de Inyección (V)                      $/KWh      173,442     179,941     170,126
 
 
 T2 con Potencias >300 Kw
                                                        T2N_3BTb    T2N_3BTr    T2N_3MTb    T2N_3MTr    T2N_3STr
 CGC T2 >= 300 kW                             $/mes     520820,60   520820,60   520820,60   520820,60   520820,60
-CARGO USO DE RED * kfv                       $/kW       30699,81    49941,44    9927,60     20403,15    7419,65
-CARGO POTENCIA EN PUNTA                      $/kW       5889,41     6174,55     5489,75     5785,21     7013,17
+CARGO USO DE RED * kfv                       $/kW       30863,66    50201,82    9986,97     20521,32    7419,65
+CARGO POTENCIA EN PUNTA                      $/kW       5985,33     6275,11     5579,16     5879,43     7013,17
 CARGO TRANSP. OTROS AGENTES                  $/kWh       14,71       15,26       13,80       14,43       13,79
-CARGO ENERGIA (P)                            $/kWh      176,061     182,659     165,135     172,696     164,959
-CARGO ENERGIA (R)                            $/kWh      172,177     178,628     161,491     168,885     161,319
-CARGO ENERGIA (V)                            $/kWh      171,734     178,169     161,077     168,451     160,905
-Tarifa de Inyección (P)                      $/KWh      190,775     197,923     178,935     187,128     178,745
-Tarifa de Inyección (R)                      $/KWh      186,890     193,893     175,292     183,317     175,105
-Tarifa de Inyección (V)                      $/KWh      186,448     193,434     174,877     182,883     174,691
+CARGO ENERGIA (P)                            $/kWh      185,412     192,359     173,905     181,867     164,959
+CARGO ENERGIA (R)                            $/kWh      181,246     188,038     169,998     177,781     161,319
+CARGO ENERGIA (V)                            $/kWh      180,755     187,528     169,538     177,300     160,905
+Tarifa de Inyección (P)                      $/KWh      200,125     207,624     187,706     196,299     178,745
+Tarifa de Inyección (R)                      $/KWh      195,960     203,302     183,798     192,213     175,105
+Tarifa de Inyección (V)                      $/KWh      195,469     202,793     183,338     191,732     174,691
 
 
 T2 Tarifas de Riego con Potencias entre 10 y 50 Kw
 
                                                        T2R_1BTb    T2R_1BTr
 CGC T2                                       $/mes     113680,32   113680,32
-CARGO USO DE RED * kfv                       $/kW       6629,53     10784,70
-CARGO POTENCIA EN PUNTA                      $/kW       4731,04     4960,09
+CARGO USO DE RED * kfv                       $/kW       6664,91     10840,92
+CARGO POTENCIA EN PUNTA                      $/kW       4808,09     5040,88
 CARGO TRANSP. OTROS AGENTES                  $/kWh       14,71       15,26
-CARGO ENERGIA (P)                            $/kWh      159,843     165,833
-CARGO ENERGIA (R)                            $/kWh      156,558     162,424
-CARGO ENERGIA (V)                            $/kWh      156,231     162,085
-Tarifa de Inyección (P)                      $/KWh      174,557     181,097
-Tarifa de Inyección (R)                      $/KWh      171,271     177,689
-Tarifa de Inyección (V)                      $/KWh      170,944     177,350
+CARGO ENERGIA (P)                            $/kWh      162,369     168,454
+CARGO ENERGIA (R)                            $/kWh      159,056     165,016
+CARGO ENERGIA (V)                            $/kWh      158,728     164,676
+Tarifa de Inyección (P)                      $/KWh      177,083     183,718
+Tarifa de Inyección (R)                      $/KWh      173,769     180,280
+Tarifa de Inyección (V)                      $/KWh      173,442     179,941
 
 
 T2 Tarifas de Riego con Potencias entre 50 y 300 Kw
 
                                                        T2R_2BTb    T2R_2BTr    T2R_2MTb    T2R_2MTr
 CGC T2                                       $/mes     396183,74   396183,74   520820,60   520820,60
-CARGO USO DE RED * kfv                       $/kW       6629,53     10784,70    2411,34     4955,77
-CARGO POTENCIA EN PUNTA                      $/kW       4731,04     4960,09     3441,99     3627,24
+CARGO USO DE RED * kfv                       $/kW       6664,91     10840,92    2425,76     4984,47
+CARGO POTENCIA EN PUNTA                      $/kW       4808,09     5040,88     3498,04     3686,31
 CARGO TRANSP. OTROS AGENTES                  $/kWh       14,71       15,26       13,80       14,43
-CARGO ENERGIA (P)                            $/kWh      159,843     165,833     149,923     156,787
-CARGO ENERGIA (R)                            $/kWh      156,558     162,424     146,842     153,565
-CARGO ENERGIA (V)                            $/kWh      156,231     162,085     146,535     153,244
-Tarifa de Inyección (P)                      $/KWh      174,557     181,097     163,724     171,220
-Tarifa de Inyección (R)                      $/KWh      171,271     177,689     160,642     167,997
-Tarifa de Inyección (V)                      $/KWh      170,944     177,350     160,335     167,676
+CARGO ENERGIA (P)                            $/kWh      162,369     168,454     152,293     159,265
+CARGO ENERGIA (R)                            $/kWh      159,056     165,016     149,185     156,015
+CARGO ENERGIA (V)                            $/kWh      158,728     164,676     148,878     155,694
+Tarifa de Inyección (P)                      $/KWh      177,083     183,718     166,093     173,698
+Tarifa de Inyección (R)                      $/KWh      173,769     180,280     162,985     170,447
+Tarifa de Inyección (V)                      $/KWh      173,442     179,941     162,678     170,126
 
 
 T2 Tarifas de Riego con potencia >300 kW
 
                                                        T2R_3BTb    T2R_3BTr    T2R_3MTb    T2R_3MTr    T2R_3STr
 CARGO GESTION COMERCIAL                      $/mes     520820,60   520820,60   520820,60   520820,60   520820,60
-CARGO USO DE RED * kfv                      $/kW-mes    6629,53     10784,70    2411,34     4955,77     1626,35
-CARGO POTENCIA EN PUNTA                     $/kW-mes    4731,04     4960,09     3441,99     3627,24     3439,39
+CARGO USO DE RED * kfv                      $/kW-mes    6664,91     10840,92    2425,76     4984,47     1626,35
+CARGO POTENCIA EN PUNTA                     $/kW-mes    4808,09     5040,88     3498,04     3686,31     3439,39
 CARGO TRANSP. OTROS AGENTES                  $/KWh       14,71       15,26       13,80       14,43       13,79
-CONSUMO DE ENERGIA (P)                       $/KWh      176,061     182,659     165,135     172,696     164,959
-CONSUMO DE ENERGIA (R)                       $/KWh      172,177     178,628     161,491     168,885     161,319
-CONSUMO DE ENERGIA (V)                       $/KWh      171,734     178,169     161,077     168,451     160,905
-Tarifa de Inyección (P)                      $/KWh      190,775     197,923     178,935     187,128     178,745
-Tarifa de Inyección (R)                      $/KWh      186,890     193,893     175,292     183,317     175,105
-Tarifa de Inyección (V)                      $/KWh      186,448     193,434     174,877     182,883     174,691
+CONSUMO DE ENERGIA (P)                       $/KWh      185,412     192,359     173,905     181,867     164,959
+CONSUMO DE ENERGIA (R)                       $/KWh      181,246     188,038     169,998     177,781     161,319
+CONSUMO DE ENERGIA (V)                       $/KWh      180,755     187,528     169,538     177,300     160,905
+Tarifa de Inyección (P)                      $/KWh      200,125     207,624     187,706     196,299     178,745
+Tarifa de Inyección (R)                      $/KWh      195,960     203,302     183,798     192,213     175,105
+Tarifa de Inyección (V)                      $/KWh      195,469     202,793     183,338     191,732     174,691
                                        CUADRO TARIFARIO
-Periodo: NOVIEMBRE 2026                            ENTIDAD INTEGRANTE DEL SISTEMA NACIONAL
+Periodo: DICIEMBRE 2026                            ENTIDAD INTEGRANTE DEL SISTEMA NACIONAL
                                                          DE BOMBEROS VOLUNTARIOS
 
 
@@ -412,10 +412,10 @@ TARIFA 1 - PEQUEÑAS DEMANDAS - (POTENCIAS MENORES O IGUALES A 10 kW)
 
 
 Hasta 300 kWh/bimestre               T1BV1 m       T1BV1 t
-CARGO FIJO                 $/bimes   23327,18      25242,35
-CARGO VARIABLE             $/kWh      150,957       157,158
+CARGO FIJO                 $/bimes   23408,57      25323,74
+CARGO VARIABLE             $/kWh      152,516       158,717
 
 Mayor a 300 kWh/bimestre             T1BV2 m       T1BV2 t
-CARGO FIJO                  $/bim    54056,56      57271,80
-CARGO VARIABLE             $/kWh      140,917       140,917
+CARGO FIJO                  $/bim    54188,79      57404,03
+CARGO VARIABLE             $/kWh      141,652       141,652
 
