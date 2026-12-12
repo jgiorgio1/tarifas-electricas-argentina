@@ -8,60 +8,53 @@
 
 
 
-CUADRO TARIFARIO Nº 108-H
+CUADRO TARIFARIO Nº 108-J
 
 
 APROBADO POR:
-                DECRETO Nº 2272/2026 (TARIFAS y BONIFICACIONES)
 
-                RESOLUCIÓN EPRE Nº 23/2026
+                DECRETO Nº 2491/2026 (TARIFAS y BONIFICACIONES)
 
-                RESOLUCIÓN DPEC Nº 1143/2026
-                                                                  CUADRO TARIFARIO
+                RESOLUCIÓN EPRE Nº 26/2026
+
+                RESOLUCIÓN DPEC Nº 1314/2026
+                                                                         CUADRO TARIFARIO
 
 PEQUEÑAS DEMANDAS (POTENCIA DEMANDADA MENOR A 10 kW)
 
 TARIFAS RESIDENCIALES
-          CATEGORÍA                                                DESCRIPCIÓN                            UNIDAD        TARIFA    TARIFA CON BONIFICAC.
-                                                                                                                       SIN BONIF. SEP/2026    OCT/2026
-PEQUEÑAS DEMANDAS RESIDENCIALES                   Cuota Fija por suministro                                $/Bim            32.597
-USUARIOS URBANOS NO BONIFICADOS                   Cargo Variable Primeros 600 kWh/bim o fracción           $/KWh           206,045
-                                                  Cargo Variable Excedente de 600 kWh/bim                  $/KWh           244,596
-PEQUEÑAS DEMANDAS RESIDENCIALES                   Cuota Fija por suministro Consumo hasta el Base          $/Bim            32.597            16.227            20.691
-USUARIOS URBANOS                                  Cuota Fija por suministro Consumo mayor al Base          $/Bim            32.597            32.597            32.597
-BONIFICADOS POR EL SEF                            Cargo Variable Primeros 300 kWh/bim o fracción           $/KWh           206,045           109,811           136,051
-ZONA BIOAMBIENTAL MUY CÁLIDA                      Cargo Variable Siguientes 100 kWh/bim o fracción         $/KWh           206,045           109,811           206,045
-(VER NOTA 1)                                      Cargo Variable Siguientes 200 kWh/bim o fracción         $/KWh           206,045           206,045           206,045
-                                                  Cargo Variable Siguientes 500 kWh/bim o fracción         $/KWh           244,596           244,596           244,596
-                                                  Cargo Variable Excedente de 1100 kWh/bim                 $/KWh           244,596           244,596           244,596
-PEQUEÑAS DEMANDAS RESIDENCIALES                   Cuota Fija por suministro Consumo hasta el Base          $/Bim            32.597            16.227            20.691
-USUARIOS URBANOS                                  Cuota Fija por suministro Consumo mayor al Base          $/Bim            32.597            32.597            32.597
-BONIFICADOS POR EL SEF                            Cargo Variable Primeros 300 kWh/bim o fracción           $/KWh           206,045           109,811           136,051
-ZONA BIOAMBIETAL CÁLIDA                           Cargo Variable Siguientes 100 kWh/bim o fracción         $/KWh           206,045           109,811           206,045
-(VER NOTA 2)                                      Cargo Variable Siguientes 200 kWh/bim o fracción         $/KWh           206,045           206,045           206,045
-                                                  Cargo Variable Siguientes 140 kWh/bim o fracción         $/KWh           244,596           244,596           244,596
-                                                  Cargo Variable Excedente de 740 kWh/bim                  $/KWh           244,596           244,596           244,596
-PEQUEÑAS DEMANDAS RESIDENCIALES                   Cuota Fija por suministro                                $/Bim            36.127
-USUARIOS RURALES NO BONIFICADOS                   Cargo Variable Primeros 600 kWh/bim o fracción           $/KWh           286,536
-                                                  Cargo Variable Excedente de 600 kWh/bim                  $/KWh           358,096
-PEQUEÑAS DEMANDAS RESIDENCIALES                   Cuota Fija por suministro Consumo hasta el Base          $/Bim            36.127            24.137            27.406
-USUARIOS RURALES                                  Cuota Fija por suministro Consumo mayor al Base          $/Bim            36.127            36.127            36.127
-BONIFICADOS POR EL SEF                            Cargo Variable Primeros 300 kWh/bim o fracción           $/KWh           286,536           196,571           221,102
-ZONA BIOAMBIENTAL MUY CÁLIDA                      Cargo Variable Siguientes 100 kWh/bim o fracción         $/KWh           286,536           196,571           286,536
-(VER NOTA 1)                                      Cargo Variable Siguientes 200 kWh/bim o fracción         $/KWh           286,536           286,536           286,536
-                                                  Cargo Variable Siguientes 500 kWh/bim o fracción         $/KWh           358,096           358,096           358,096
-                                                  Cargo Variable Excedente de 1100 kWh/bim                 $/KWh           358,096           358,096           358,096
-PEQUEÑAS DEMANDAS RESIDENCIALES                   Cuota Fija por suministro Consumo hasta el Base          $/Bim            36.127            24.137            27.406
-USUARIOS RURALES                                  Cuota Fija por suministro Consumo mayor al Base          $/Bim            36.127            36.127            36.127
-BONIFICADOS POR EL SEF                            Cargo Variable Primeros 300 kWh/bim o fracción           $/KWh           286,536           196,571           221,102
-ZONA BIOAMBIENTAL CÁLIDA                          Cargo Variable Siguientes 100 kWh/bim o fracción         $/KWh           286,536           196,571           286,536
-(VER NOTA 2)                                      Cargo Variable Siguientes 200 kWh/bim o fracción         $/KWh           286,536           286,536           286,536
-                                                  Cargo Variable Siguientes 140 kWh/bim o fracción         $/KWh           358,096           358,096           358,096
-                                                  Cargo Variable Excedente de 740 kWh/bim                  $/KWh           358,096           358,096           358,096
-Nota 1: Límite de consumo subsidiado para zona bioambiental muy cálida: Para los meses de enero, febrero y diciembre 1100 kWh/bim.; para mayo, junio, julio y agosto 600
-kWh/bim.; para septiembre 400 kWh/bim.; para el resto del año 300 kWh/bim.
-Nota 2: Límite de consumo subsidiado para zona bioambiental cálida: Para los meses de enero, febrero y diciembre 740 kWh/bim.; para mayo; junio, julio y agosto 600
-kWh/bim.; para septiembre 400 kWh/bim.; para el resto del año 300 kWh/bim.
+          CATEGORÍA                                               DESCRIPCIÓN                          UNIDAD        TARIFA    TAR C/BON. TAR C/BON. TAR C/BON.
+                                                                                                                    SIN BONIF. NOV/2026    DIC/2026   ENE/2027
+PEQUEÑAS DEMANDAS RESIDENCIALES                  Cuota Fija por suministro                              $/Bim            33.035
+USUARIOS URBANOS NO BONIFICADOS                  Cargo Variable Primeros 600 kWh/bim o fracción         $/KWh           207,745
+                                                 Cargo Variable Excedente de 600 kWh/bim                $/KWh           246,538
+PEQUEÑAS DEMANDAS RESIDENCIALES                  Cuota Fija por suministro Consumo hasta el Base        $/Bim            33.035           16.337       21.903    21.903
+USUARIOS URBANOS                                 Cuota Fija por suministro Consumo mayor al Base        $/Bim            33.035           33.035       33.035    33.035
+BONIFICADOS POR EL SEF                           Cargo Variable Primeros 600 kWh/bim o fracción         $/KWh           207,745          111,348      143,480   143,480
+ZONA BIOAMBIENTAL MUY CÁLIDA                     Cargo Variable Siguientes 400 kWh/bim o fracción       $/KWh           207,745          150,141      182,273   182,273
+(VER NOTA 1)                                     Cargo Variable Excedente de 1000 kWh/bim               $/KWh           246,538          246,538      246,538   246,538
+PEQUEÑAS DEMANDAS RESIDENCIALES                  Cuota Fija por suministro Consumo hasta el Base        $/Bim            33.035           16.337       21.903    21.903
+USUARIOS URBANOS                                 Cuota Fija por suministro Consumo mayor al Base        $/Bim            33.035           33.035       33.035    33.035
+BONIFICADOS POR EL SEF                           Cargo Variable Primeros 600 kWh/bim o fracción         $/KWh           207,745          111,348      143,480   143,480
+ZONA BIOAMBIETAL CÁLIDA                          Cargo Variable Siguientes 400 kWh/bim o fracción       $/KWh           207,745          150,141      182,273   182,273
+(VER NOTA 2)                                     Cargo Variable Excedente de 1000 kWh/bim               $/KWh           246,538          246,538      246,538   246,538
+PEQUEÑAS DEMANDAS RESIDENCIALES                  Cuota Fija por suministro                              $/Bim            36.448
+USUARIOS RURALES NO BONIFICADOS                  Cargo Variable Primeros 600 kWh/bim o fracción         $/KWh           287,925
+                                                 Cargo Variable Excedente de 600 kWh/bim                $/KWh           360,605
+PEQUEÑAS DEMANDAS RESIDENCIALES                  Cuota Fija por suministro Consumo hasta el Base        $/Bim            36.448           24.217       28.294    28.294
+USUARIOS RURALES                                 Cuota Fija por suministro Consumo mayor al Base        $/Bim            36.448           36.448       36.448    36.448
+BONIFICADOS POR EL SEF                           Cargo Variable Primeros 600 kWh/bim o fracción         $/KWh           287,925          197,808      227,847   227,847
+ZONA BIOAMBIENTAL MUY CÁLIDA                     Cargo Variable Siguientes 400 kWh/bim o fracción       $/KWh           287,925          197,808      227,847   227,847
+(VER NOTA 1)                                     Cargo Variable Excedente de 1000 kWh/bim               $/KWh           360,605          360,605      360,605   360,605
+PEQUEÑAS DEMANDAS RESIDENCIALES                  Cuota Fija por suministro Consumo hasta el Base        $/Bim            36.448           24.217       28.294    28.294
+USUARIOS RURALES                                 Cuota Fija por suministro Consumo mayor al Base        $/Bim            36.448           36.448       36.448    36.448
+BONIFICADOS POR EL SEF                           Cargo Variable Primeros 600 kWh/bim o fracción         $/KWh           287,925          197,808      227,847   227,847
+ZONA BIOAMBIENTAL CÁLIDA                         Cargo Variable Siguientes 400 kWh/bim o fracción       $/KWh           287,925          197,808      227,847   227,847
+(VER NOTA 2)                                     Cargo Variable Excedente de 1000 kWh/bim               $/KWh           360,605          360,605      360,605   360,605
+Nota 1: Límite de consumo subsidiado para zona bioambiental muy cálida: Para los meses de enero, febrero y diciembre 500 kWh/mes; para marzo, abril
+y noviembre 500 kWh/mes; para mayo, junio, julio y agosto 300 kWh/mes; para septiembre y octubre 300 kWh/mes.
+Nota 2: Límite de consumo subsidiado para zona bioambiental cálida: Para los meses de enero, febrero y diciembre 370 kWh/mes; para marzo, abril y
+noviembre 300 kWh/mes; para mayo, junio, julio y agosto 300 kWh/mes; para septiembre y octubre 300 kWh/mes.
                            CUADRO TARIFARIO
 
 PEQUEÑAS DEMANDAS (POTENCIA DEMANDADA MENOR A 10 kW)
@@ -72,148 +65,148 @@ TARIFA ELECTRODEPENDIENTES
 
 
 PEQUEÑAS DEMANDAS RESIDENCIALES        Cuota Fija por suministro   $/Bim         10.771
-USUARIOS URBANOS ELECTRODEPENDIENTES   Todo el consumo             $/KWh         57,596
+USUARIOS URBANOS ELECTRODEPENDIENTES   Todo el consumo             $/KWh         57,473
 PEQUEÑAS DEMANDAS RESIDENCIALES        Cuota Fija por suministro   $/Bim         20.140
-USUARIOS RURALES ELECTRODEPENDIENTES   Todo el consumo             $/KWh        147,758
+USUARIOS RURALES ELECTRODEPENDIENTES   Todo el consumo             $/KWh        147,443
                                                         CUADRO TARIFARIO
 
 PEQUEÑAS DEMANDAS (POTENCIA DEMANDADA MENOR A 10 kW)
 
-TARIFAS SERVICIOS GENERALES
+TARIFA SERVICIOS GENERALES
               CATEGORÍA                                                     DESCRIPCIÓN                     UNIDAD   TARIFA
 
-PEQUEÑAS DEMANDAS SERVICIOS GENERALES                     Cuota Fija por suministro                         $/Bim       91.973
-Comercial y Oficial con carácter comercial. Urbanos       Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       214,206
-Industrial y Oficial con carácter industrial. Urbanos     Cargo Variable Excedente de 4000 kWh/bim          $/KWh       251,894
-PEQUEÑAS DEMANDAS SERVICIOS GENERALES                     Cuota Fija por suministro                         $/Bim      225.699
-Autoridades Nacionales, Provinciales y Municipales        Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       226,503
-Usuarios urbanos                                          Cargo Variable Excedente de 4000 kWh/bim          $/KWh       267,267
-PEQUEÑAS DEMANDAS SERVICIOS GENERALES                     Cuota Fija por suministro                         $/Bim       95.734
-Asociaciones Civiles sin fines de lucro                   Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       215,682
-Usuarios urbanos                                          Cargo Variable Excedente de 4000 kWh/bim          $/KWh       256,906
-PEQUEÑAS DEMANDAS SERVICIOS GENERALES                     Cuota Fija por suministro                         $/Bim       90.630
-Riego Agrícola                                            Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       220,104
-Usuarios urbanos                                          Cargo Variable Excedente de 4000 kWh/bim          $/KWh       271,502
-PEQUEÑAS DEMANDAS SERVICIOS GENERALES                     Cuota Fija por suministro                         $/Bim      100.577
-Comercial y Oficial con carácter comercial. Rurales       Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       274,713
-Industrial y Oficial con carácter industrial. Rurales     Cargo Variable Excedente de 4000 kWh/bim          $/KWh       333,693
-PEQUEÑAS DEMANDAS SERVICIOS GENERALES                     Cuota Fija por suministro                         $/Bim      134.374
-Autoridades Nacionales, Provinciales y Municipales        Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       269,796
-Usuarios Rurales                                          Cargo Variable Excedente de 4000 kWh/bim          $/KWh       328,993
-PEQUEÑAS DEMANDAS SERVICIOS GENERALES                     Cuota Fija por suministro                         $/Bim       84.073
-Asociaciones Civiles sin fines de lucro                   Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       274,117
-Usuarios Rurales                                          Cargo Variable Excedente de 4000 kWh/bim          $/KWh       343,494
-PEQUEÑAS DEMANDAS SERVICIOS GENERALES                     Cuota Fija por suministro                         $/Bim      101.295
-Riego Agrícola                                            Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       272,367
-Usuarios Rurales                                          Cargo Variable Excedente de 4000 kWh/bim          $/KWh       336,024
+PEQUEÑAS DEMANDAS SERVICIOS GENERALES                     Cuota Fija por suministro                         $/Bim       93.047
+Comercial y Oficial con carácter comercial. Urbanos       Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       240,936
+Industrial y Oficial con carácter industrial. Urbanos     Cargo Variable Excedente de 4000 kWh/bim          $/KWh       278,855
+PEQUEÑAS DEMANDAS SERVICIOS GENERALES                     Cuota Fija por suministro                         $/Bim      229.180
+Autoridades Nacionales, Provinciales y Municipales        Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       253,206
+Usuarios urbanos                                          Cargo Variable Excedente de 4000 kWh/bim          $/KWh       294,194
+PEQUEÑAS DEMANDAS SERVICIOS GENERALES                     Cuota Fija por suministro                         $/Bim       96.727
+Asociaciones Civiles sin fines de lucro                   Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       242,408
+Usuarios urbanos                                          Cargo Variable Excedente de 4000 kWh/bim          $/KWh       284,147
+PEQUEÑAS DEMANDAS SERVICIOS GENERALES                     Cuota Fija por suministro                         $/Bim       91.590
+Riego Agrícola                                            Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       246,821
+Usuarios urbanos                                          Cargo Variable Excedente de 4000 kWh/bim          $/KWh       299,532
+PEQUEÑAS DEMANDAS SERVICIOS GENERALES                     Cuota Fija por suministro                         $/Bim      101.633
+Comercial y Oficial con carácter comercial. Rurales       Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       301,313
+Industrial y Oficial con carácter industrial. Rurales     Cargo Variable Excedente de 4000 kWh/bim          $/KWh       361,039
+PEQUEÑAS DEMANDAS SERVICIOS GENERALES                     Cuota Fija por suministro                         $/Bim      135.375
+Autoridades Nacionales, Provinciales y Municipales        Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       296,407
+Usuarios Rurales                                          Cargo Variable Excedente de 4000 kWh/bim          $/KWh       356,492
+PEQUEÑAS DEMANDAS SERVICIOS GENERALES                     Cuota Fija por suministro                         $/Bim       84.664
+Asociaciones Civiles sin fines de lucro                   Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       300,719
+Usuarios Rurales                                          Cargo Variable Excedente de 4000 kWh/bim          $/KWh       371,775
+PEQUEÑAS DEMANDAS SERVICIOS GENERALES                     Cuota Fija por suministro                         $/Bim      102.250
+Riego Agrícola                                            Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       298,973
+Usuarios Rurales                                          Cargo Variable Excedente de 4000 kWh/bim          $/KWh       363,842
 
 TARIFAS DE ALUMBRADO PÚBLICO
               CATEGORÍA                                                     DESCRIPCIÓN                     UNIDAD   TARIFA
                                                                                                                      ETAPA 2
-ALUMBRADO PUBLICO                                         Todo el consumo                                   $/KWh      274,596
+ALUMBRADO PUBLICO                                         Todo el consumo                                   $/KWh      302,110
 Suministro directo a prestadores del servicio
-ALUMBRADO PUBLICO                                         Cargo a cobrar al usuario                         $/mes         3753
+ALUMBRADO PUBLICO                                         Cargo a cobrar al usuario                         $/mes         4129
 Convenio con prestadores del servicio
-                                          CUADRO TARIFARIO
+                                                  CUADRO TARIFARIO
 
 PEQUEÑAS DEMANDAS (POTENCIA DEMANDADA MENOR A 10 kW)
 
-TARIFAS SERVICIOS GENERALES - USUARIOS BONIFICADOS POR EL SEF
-              CATEGORÍA                          DESCRIPCIÓN                              UNIDAD   TARIFA CON BONIFICAC.
-                                                                                                    SEP/2026    OCT/2026
-PEQUEÑAS DEMANDAS SERVICIOS GENERALES   Cuota Fija por suministro                         $/Bim        58.665      68.772
-Asociaciones Civiles Clubes de barrio   Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh        99,273     123,843
-Usuarios urbanos                        Cargo Variable Excedente de 4000 kWh/bim          $/KWh       140,409     164,980
-PEQUEÑAS DEMANDAS SERVICIOS GENERALES   Cuota Fija por suministro                         $/Bim        84.073      84.073
-Asociaciones Civiles Clubes de barrio   Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       157,708     182,278
-Usuarios Rurales                        Cargo Variable Excedente de 4000 kWh/bim          $/KWh       226,997     251,568
+TARIFA SERVICIOS GENERALES - USUARIOS BONIFICADOS POR EL SEF
+              CATEGORÍA                          DESCRIPCIÓN                              UNIDAD   TAR C/BON. TAR C/BON. TAR C/BON.
+                                                                                                    NOV/2026   DIC/2026   ENE/2027
+PEQUEÑAS DEMANDAS SERVICIOS GENERALES   Cuota Fija por suministro                         $/Bim        58.913     71.518     71.518
+Asociaciones Civiles Clubes de barrio   Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       100,720    130,810    130,810
+Usuarios urbanos                        Cargo Variable Excedente de 4000 kWh/bim          $/KWh       142,439    172,529    172,529
+PEQUEÑAS DEMANDAS SERVICIOS GENERALES   Cuota Fija por suministro                         $/Bim        84.664     84.664     84.664
+Asociaciones Civiles Clubes de barrio   Cargo Variable Primeros 4000 kWh/bim o fracción   $/KWh       159,030    189,121    189,121
+Usuarios Rurales                        Cargo Variable Excedente de 4000 kWh/bim          $/KWh       230,067    260,157    260,157
                                      CUADRO TARIFARIO
 
 MEDIANAS Y GRANDES DEMANDAS Y SERVICIOS PÚBLICOS SANITARIOS
 
                      CATEGORÍA                      DESCRIPCIÓN           UNIDAD     TARIFA
 
-MEDIANAS DEMANDAS                                 Cargo Fijo por potencia $/kW-Mes    33.315
+MEDIANAS DEMANDAS                                 Cargo Fijo por potencia $/kW-Mes     33.551
 Potencia convenida desde 10 kW no mayor a 50 kW   Cargo Variable
-                                                  Por todo el consumo     $/KWh      176,350
-GRANDES DEMANDAS                                  Cargo Fijo por potencia $/KW-Mes    32.873
+                                                  Por todo el consumo     $/KWh       202,994
+GRANDES DEMANDAS                                  Cargo Fijo por potencia $/KW-Mes     33.109
 Potencia convenida desde 50 kW y menor a 300 kW   Cargo Variable
-Suministro en Baja Tensión                        Horas Pico              $/KWh      180,522
-                                                  Horas Resto             $/KWh      175,597
-                                                  Horas Valle             $/KWh      174,430
-GRANDES DEMANDAS                                  Cargo Fijo por potencia $/KW-Mes    32.757
+Suministro en Baja Tensión                        Horas Pico              $/KWh       208,109
+                                                  Horas Resto             $/KWh       201,997
+                                                  Horas Valle             $/KWh       200,831
+GRANDES DEMANDAS                                  Cargo Fijo por potencia $/KW-Mes     32.993
 Potencia convenida desde 300 kW                   Cargo Variable
-Suministro en Baja Tensión                        Horas Pico              $/KWh      202,150
-Generales                                         Horas Resto             $/KWh      196,460
-                                                  Horas Valle             $/KWh      195,112
-GRANDES DEMANDAS                                  Cargo Fijo por potencia $/KW-Mes    19.672
+Suministro en Baja Tensión                        Horas Pico              $/KWh       190,104
+Generales                                         Horas Resto             $/KWh       184,657
+                                                  Horas Valle             $/KWh       183,618
+GRANDES DEMANDAS                                  Cargo Fijo por potencia $/KW-Mes     19.889
 Potencia convenida desde 50 kW y menor a 300 kW   Cargo Variable
-Suministro en Media Tensión                       Horas Pico              $/KWh      168,083
-                                                  Horas Resto             $/KWh      163,488
-                                                  Horas Valle             $/KWh      162,399
-GRANDES DEMANDAS                                  Cargo Fijo por potencia $/KW-Mes    19.549
+Suministro en Media Tensión                       Horas Pico              $/KWh       193,899
+                                                  Horas Resto             $/KWh       188,197
+                                                  Horas Valle             $/KWh       187,109
+GRANDES DEMANDAS                                  Cargo Fijo por potencia $/KW-Mes     19.767
 Potencia convenida desde 300 kW                   Cargo Variable
-Suministro en Media Tensión                       Horas Pico              $/KWh      188,259
-Generales                                         Horas Resto             $/KWh      182,952
-                                                  Horas Valle             $/KWh      181,693
-SERVICIOS PÚBLICOS SANITARIOS                     Cargo Fijo por potencia $/kW-Mes    34.350
+Suministro en Media Tensión                       Horas Pico              $/KWh       177,102
+Generales                                         Horas Resto             $/KWh       172,021
+                                                  Horas Valle             $/KWh       171,052
+SERVICIOS PÚBLICOS SANITARIOS                     Cargo Fijo por potencia $/kW-Mes     34.586
 (< 10 KW en Baja Tensión)                         Cargo Variable
-                                                  Por todo el consumo   $/kWh        176,746
-                                                             CUADRO TARIFARIO
+                                                  Por todo el consumo   $/kWh         203,488
+                                                                   CUADRO TARIFARIO
 
 TARIFAS A OTROS DISTRIBUIDORES (COOPERATIVAS)
 
 ENERGÍA DESTINADA A USUARIOS RESIDENCIALES
-                           CATEGORÍA                                      DESCRIPCIÓN             UNIDAD         TARIFA    TARIFA CON BONIFICAC.
-                                                                                                                SIN BONIF. SEP/2026    OCT/2026
-  Energía destinada a Usuarios Residenciales                           Cargo Fijo por potencia   $/KW-Mes            19.533
-     Sin bonificaciones                                                Cargo Variable
-     Todo el consumo                                                   Horas Pico              $/KWh               140,960
-                                                                       Horas Resto             $/KWh               137,261
-                                                                       Horas Valle             $/KWh               136,383
-  Energía destinada a Usuarios Residenciales                           Cargo Fijo por potencia $/KW-Mes             19.533             11.404           13.620
-     bonificados por el SEF                                            Cargo Variable
-     Consumo base                                                      Horas Pico              $/KWh               140,960             54,767           78,269
-           (Ver Notas 1 y 2)                                           Horas Resto             $/KWh               137,261             53,842           76,588
-                                                                       Horas Valle             $/KWh               136,383             53,623           76,189
-  Energía destinada a Usuarios Residenciales                           Cargo Fijo por potencia $/KW-Mes             19.533             19.533           19.533
-     bonificados por el SEF                                            Cargo Variable
-     Excedente de consumo base                                         Horas Pico                $/KWh             140,960           140,960          140,960
-           (Ver Notas 1 y 2)                                           Horas Resto               $/KWh             137,261           137,261          137,261
-                                                                       Horas Valle               $/KWh             136,383           136,383          136,383
-Nota 1: Límite de consumo subsidiado para zona bioambiental muy cálida: Para los meses de enero, febrero y diciembre 550 kWh/mes.; para mayo, junio, julio y
-agosto 300 kWh/mes; para septiembre 200 kWh/mes; para el resto del año 150 kWh/mes
-Nota 2: Límite de consumo subsidiado para zona bioambiental cálida: Para los meses de enero, febrero y diciembre 370 kWh/mes; para mayo; junio, julio y agosto
-300 kWh/mes; para septiembre 200 kWh/mes; para el resto del año 150 kWh/mes
+                          CATEGORÍA                                     DESCRIPCIÓN            UNIDAD         TARIFA    TAR C/BON. TAR C/BON. TAR C/BON.
+                                                                                                             SIN BONIF. NOV/2026    DIC/2026   ENE/2027
+  Energía destinada a Usuarios Residenciales                          Cargo Fijo por potencia $/KW-Mes            19.751
+     Sin bonificaciones                                               Cargo Variable
+     Todo el consumo                                                  Horas Pico              $/KWh             142,630
+                                                                      Horas Resto             $/KWh             138,753
+                                                                      Horas Valle             $/KWh             138,013
+  Energía destinada a Usuarios Residenciales                          Cargo Fijo por potencia $/KW-Mes           19.751            11.458    14.222    14.222
+     bonificados por el SEF                                           Cargo Variable
+     Consumo base                                                     Horas Pico              $/KWh             142,630            56,218    85,022    85,022
+           (Ver Notas 1 y 2)                                          Horas Resto             $/KWh             138,753            55,249    83,083    83,083
+                                                                      Horas Valle             $/KWh             138,013            55,064    82,713    82,713
+  Energía destinada a Usuarios Residenciales                          Cargo Fijo por potencia $/KW-Mes           19.751            19.751    19.751    19.751
+     bonificados por el SEF                                           Cargo Variable
+     Excedente de consumo base                                        Horas Pico             $/KWh              142,630           142,630   142,630   142,630
+           (Ver Notas 1 y 2)                                          Horas Resto            $/KWh              138,753           138,753   138,753   138,753
+                                                                      Horas Valle            $/KWh              138,013           138,013   138,013   138,013
+Nota 1: Límite de consumo subsidiado para zona bioambiental muy cálida: Para los meses de enero, febrero y diciembre 500 kWh/mes; para
+marzo, abril y noviembre 500 kWh/mes; para mayo, junio, julio y agosto 300 kWh/mes; para septiembre y octubre 300 kWh/mes.
+Nota 2: Límite de consumo subsidiado para zona bioambiental cálida: Para los meses de enero, febrero y diciembre 370 kWh/mes; para marzo,
+abril y noviembre 300 kWh/mes; para mayo, junio, julio y agosto 300 kWh/mes; para septiembre y octubre 300 kWh/mes.
 
 
 
 
 ENERGÍA DESTINADA A CLUBES DE BARRIO
-                           CATEGORÍA                                      DESCRIPCIÓN             UNIDAD       TARIFA CON BONIFICAC.
-                                                                                                                 SEP/2026        OCT/2026
-  Energía destinada a Clubes de barrio                                 Cargo Fijo por potencia   $/KW-Mes            11.404            13.620
-     Bonificados por el SEF                                            Cargo Variable
-     Todo el consumo                                                   Horas Pico                $/KWh               54,119            77,090
-                                                                       Horas Resto               $/KWh               53,402            75,787
-                                                                       Horas Valle               $/KWh               53,318            75,634
-                                                     CUADRO TARIFARIO
+                          CATEGORÍA                                     DESCRIPCIÓN            UNIDAD TAR C/BON. TAR C/BON. TAR C/BON.
+                                                                                                       NOV/2026   DIC/2026   ENE/2027
+  Energía destinada a Clubes de barrio                                Cargo Fijo por potencia $/KW-Mes    11.458     14.222     14.222
+     Bonificados por el SEF                                           Cargo Variable
+     Todo el consumo                                                  Horas Pico             $/KWh                56,218           85,022    85,022
+                                                                      Horas Resto            $/KWh                55,249           83,083    83,083
+                                                                      Horas Valle            $/KWh                55,064           82,713    82,713
+                                                      CUADRO TARIFARIO
 
 TARIFAS A OTROS DISTRIBUIDORES (COOPERATIVAS)
 
                           CATEGORÍA                                             DESCRIPCIÓN        UNIDAD   TARIFA
                                                                                                             ETAPA 2
- Demanda destinada al consumo no residencial del Distribuidor          Cargo Fijo por potencia   $/KW-Mes      19.533
+ Demanda destinada al consumo no residencial del Distribuidor          Cargo Fijo por potencia   $/KW-Mes      19.751
      Usuarios con potencia desde 300 kW (GUDIS)                        Cargo Variable
-                                                                       Horas Pico                $/KWh        186,437
-                                                                       Horas Resto               $/KWh        181,130
-                                                                       Horas Valle               $/KWh        179,871
- Demanda dest. al consumo del resto de los usuarios del Distribuidor   Cargo Fijo por potencia   $/KW-Mes      19.533
+                                                                       Horas Pico                $/KWh        175,199
+                                                                       Horas Resto               $/KWh        170,118
+                                                                       Horas Valle               $/KWh        169,149
+ Demanda dest. al consumo del resto de los usuarios del Distribuidor   Cargo Fijo por potencia   $/KW-Mes      19.751
      Usuarios no residenciales con potencia menor a 300 kW             Cargo Variable
-                                                                       Horas Pico                $/KWh        166,261
-                                                                       Horas Resto               $/KWh        161,666
-                                                                       Horas Valle               $/KWh        160,577
-                                      CUADRO TARIFARIO
+                                                                       Horas Pico                $/KWh        191,996
+                                                                       Horas Resto               $/KWh        186,294
+                                                                       Horas Valle               $/KWh        185,206
+                            CUADRO TARIFARIO
 
 TARIFAS A OTROS DISTRIBUIDORES (COOPERATIVAS)
 
@@ -221,65 +214,67 @@ TARIFAS A OTROS DISTRIBUIDORES (COOPERATIVAS)
 
  Energía destinada a Usuarios Residenciales   Cargo Fijo Horas Pico   $/KW-Mes       8.694
     ELECTRODEPENDIENTES                       Cargo Variable
-    Todo el consumo                           Horas Pico              $/KWh          8,474
-                                              Horas Resto             $/KWh          8,474
-                                              Horas Valle             $/KWh          8,474
+    Todo el consumo                           Horas Pico              $/KWh          8,451
+                                              Horas Resto             $/KWh          8,451
+                                              Horas Valle             $/KWh          8,451
                                         CUADRO TARIFARIO
 
 TARIFAS DE PEAJE DE GRANDES USUARIOS DEL MEM
 
                    CATEGORÍA                             DESCRIPCIÓN         UNIDAD    TARIFA
 
-GUPAs (>= 10 kW y <= 30 kW)                       Cargo Fijo por Potencia   $/kW-Mes     23.270
+GUPAs (>= 10 kW y <= 30 kW)                       Cargo Fijo por Potencia   $/kW-Mes     23.304
 Potencia convenida desde 10 kW no mayor a 50 kW   Cargo Variable
-                                                  Por todo el consumo       $/KWh        30,756
-GUPAs y GUMEs (> 50 kW y < 300 kW)                Cargo Fijo por Potencia   $/KW-Mes     22.828
+                                                  Por todo el consumo       $/KWh        34,033
+GUPAs y GUMEs (> 50 kW y < 300 kW)                Cargo Fijo por Potencia   $/KW-Mes     22.862
 Potencia convenida desde 50 kW y menor a 300 kW   Cargo Variable
-Suministro en Baja Tensión                        Horas Pico                $/KWh        31,298
-                                                  Horas Resto               $/KWh        30,659
-                                                  Horas Valle               $/KWh        30,507
-GUDIs, GUMEs y GUMAs (>=300 kW)                   Cargo Fijo por Potencia   $/KW-Mes     22.712
+Suministro en Baja Tensión                        Horas Pico                $/KWh        34,697
+                                                  Horas Resto               $/KWh        33,903
+                                                  Horas Valle               $/KWh        33,752
+GUDIs, GUMEs y GUMAs (>=300 kW)                   Cargo Fijo por Potencia   $/KW-Mes     22.746
 Potencia convenida desde 300 kW                   Cargo Variable
-Suministro en Baja Tensión                        Horas Pico                $/KWh        34,104
-                                                  Horas Resto               $/KWh        33,366
-                                                  Horas Valle               $/KWh        33,191
-GUPAs y GUMEs (> 50 kW y < 300 kW)                Cargo Fijo por Potencia   $/KW-Mes      9.626
+Suministro en Baja Tensión                        Horas Pico                $/KWh        32,360
+                                                  Horas Resto               $/KWh        31,654
+                                                  Horas Valle               $/KWh        31,519
+GUPAs y GUMEs (> 50 kW y < 300 kW)                Cargo Fijo por Potencia   $/KW-Mes      9.642
 Potencia convenida desde 50 kW y menor a 300 kW   Cargo Variable
-Suministro en Media Tensión                       Horas Pico                $/KWh        18,858
-                                                  Horas Resto               $/KWh        18,550
-                                                  Horas Valle               $/KWh        18,477
-GUDIs, GUMEs y GUMAs (>=300 kW)                   Cargo Fijo por Potencia   $/KW-Mes      9.504
+Suministro en Media Tensión                       Horas Pico                $/KWh        20,487
+                                                  Horas Resto               $/KWh        20,104
+                                                  Horas Valle               $/KWh        20,031
+GUDIs, GUMEs y GUMAs (>=300 kW)                   Cargo Fijo por Potencia   $/KW-Mes      9.520
 Potencia convenida desde 300 kW                   Cargo Variable
-Suministro en Media Tensión                       Horas Pico                $/KWh        20,213
-                                                  Horas Resto               $/KWh        19,857
-                                                  Horas Valle               $/KWh        19,772
-                                      CUADRO TARIFARIO
+Suministro en Media Tensión                       Horas Pico                $/KWh        19,359
+                                                  Horas Resto               $/KWh        19,018
+                                                  Horas Valle               $/KWh        18,952
+                                        CUADRO TARIFARIO
 
-TARIFAS DE REINTEGRO A PROSUMIDORES
+TARIFAS DE REINTEGRO A USUARIOS GENERADORES
 
 PEQUEÑAS DEMANDAS
-                          CATEGORÍA                                                       REINTEGRO
-                                                                                            $/kWh
-Residenciales - Sin Subsidios                                                                 111,653
-Residenciales con bonificaciones del SEF, mes de sept-2026 (sept-2026: 50% + 25,00%)           29,794
-Residenciales con bonificaciones del SEF, mes de oct-2026 (oct-2026: 50% + 4,55%)              52,115
+                          CATEGORÍA                                                     REINTEGRO
+                                                                                          $/kWh
+Residenciales - Sin Subsidios                                                                 112,299
+Residenciales con bonificaciones del SEF, mes de nov-2026 (nov-2026: 50% + 25,00%)             30,118
+Residenciales con bonificaciones del SEF, mes de dic-2026 (dic-2026: 50% + 0,00%)              57,512
+Residenciales con bonificaciones del SEF, mes de ene-2027 (ene-2027: 50% + 0,00%)              57,512
 Electrodependientes                                                                             0,000
-Comercial e Industrial (Particulares y Oficiales)                                             132,194
-Autoridades Nacionales, Provinciales y Municipales                                            134,566
-Asociaciones Civiles sin fines de lucro                                                       133,260
-Clubes de barrio con bonificaciones del SEF, mes de sept-2026 (sept-2026: 50% + 25,00%)        40,225
-Clubes de barrio con bonificaciones del SEF, mes de oct-2026 (oct-2026: 50% + 4,55%)           59,862
-Riego Agrícola                                                                                132,089
+Comercial e Industrial (Particulares y Oficiales)                                             152,911
+Autoridades Nacionales, Provinciales y Municipales                                            155,330
+Asociaciones Civiles sin fines de lucro                                                       153,999
+Clubes de barrio con bonificaciones del SEF, mes de nov-2026 (nov-2026: 50% + 25,00%)          40,760
+Clubes de barrio con bonificaciones del SEF, mes de dic-2026 (dic-2026: 50% + 0,00%)           64,808
+Clubes de barrio con bonificaciones del SEF, mes de ene-2027 (ene-2027: 50% + 0,00%)           64,808
+Riego Agrícola                                                                                152,804
 
 MEDIANAS Y GRANDES DEMANDAS Y SERVICIOS PÚBLICOS SANITARIOS
-                     CATEGORÍA                              DESCRIPCION                   REINTEGRO
-                                                                                            $/kWh
-Medianas demandas Potencia convenida desde 10 kW no mayor a 50 kW                             123,401
-Grandes demandas                                            Horas Pico                        127,024
-Potencia convenida desde 50 kW y menor a 300 kW             Horas Resto                       123,088
-Suministro en Baja o Media Tensión                          Horas Valle                       122,155
-Grandes demandas                                            Horas Pico                        143,102
-Potencia convenida desde 300 kW                             Horas Resto                       138,555
-Suministro en Baja o Media Tensión                          Horas Valle                       137,477
-Servicios Públicos Sanitarios (Hasta 10 KW en Baja Tensión)                                   121,856
+                     CATEGORÍA                              DESCRIPCION                 REINTEGRO
+                                                                                          $/kWh
+Medianas demandas Potencia convenida desde 10 kW no mayor a 50 kW                             143,814
+Grandes demandas                                            Horas Pico                        148,196
+Potencia convenida desde 50 kW y menor a 300 kW             Horas Resto                       143,311
+Suministro en Baja o Media Tensión                          Horas Valle                       142,379
+Grandes demandas                                            Horas Pico                        132,575
+Potencia convenida desde 300 kW                             Horas Resto                       128,222
+Suministro en Baja o Media Tensión                          Horas Valle                       127,392
+Servicios Públicos Sanitarios (Hasta 10 KW en Baja Tensión)                                   142,310
 

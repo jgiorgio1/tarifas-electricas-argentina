@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T10:36:07+00:00",
+ "generado": "2026-12-12T10:13:05+00:00",
  "distribuidoras": [
   {
    "id": "edenor",
@@ -1005,7 +1005,7 @@
     "extra: OK https://www.edenor.com/files/2026-12/Cuadro-Tarifario.pdf (2026-12, 32 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.edenor.com/institucional/marco-regulatorio",
@@ -1885,7 +1885,7 @@
     "extra: OK https://www.edesur.com.ar/wp-content/uploads/2026/12/CT_DIC26_web.jpg (2026-12, 0 tablas)",
     "se: ningún archivo descargable (6 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.edesur.com.ar/tarifas-cuadro-tarifario/"
@@ -2814,7 +2814,7 @@
     "extra: OK https://www.infoedes.com/wp-content/uploads/2026/09/EDES-Cuadro-Tarifario-Septiembre-1.pdf (2026-09, 5 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.infoedes.com/cuadro-tarifario/",
@@ -4452,7 +4452,7 @@
     "extra: OK https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202609/IF-2026-27778457-GDEBA-GMOCEBA.pdf (2026-09, 4 tablas)",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.edeaweb.com.ar/cuadro-tarifario/",
@@ -6204,7 +6204,7 @@
     ]
    },
    "desactualizado": true,
-   "ultimo_intento": "2026-12-11T10:36:07+00:00",
+   "ultimo_intento": "2026-12-12T10:13:05+00:00",
    "regulador": {
     "sigla": "OCEBA",
     "nombre": "Organismo de Control de Energía Eléctrica de la Provincia de Buenos Aires",
@@ -7070,7 +7070,7 @@
     "extra: OK https://www.edensa.com.ar/wp-content/uploads/2026/09/EDEN-Cuadro-Tarifario-Septiembre.pdf (2026-09, 5 tablas)",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.edensa.com.ar/cuadro-tarifario/",
@@ -7993,7 +7993,7 @@
     "known: OK https://www.ecsapem.com.ar/uploads/Cuadro_Tarifario_Octubre_2026_NO_SUBSIDIADO_Res_DP_341_26_6645b45857.pdf (2026-10, 1 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.ecsapem.com.ar/organization/rates"
@@ -10722,7 +10722,7 @@
     "primary: OK https://www.secheep.gob.ar/downloads/paginas/cuadros-tarifarios/Anexo-I-y-II-Cuadro-Tarifario-de-aplicacion-y-sin-subsidio-Diciembre-2026.pdf (2026-12, 9 tablas)",
     "se: ningún archivo descargable (9 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.secheep.gob.ar/cuadros-tarifarios.html"
@@ -11148,7 +11148,7 @@
    "intentos": [
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [],
     "nota": "La tabla de fuentes de referencia lista a DGSP como observación, sin links oficiales."
@@ -12561,7 +12561,7 @@
     "extra: OK https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-30102026-aplicacion-011126.pdf (2026-11, 1 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.epec.com.ar/informacion-comercial/grandes-clientes",
@@ -12823,16 +12823,16 @@
    "nota": "",
    "estado": "ok",
    "documento": {
-    "url": "https://www.dpec.com.ar/es/articulo/1500/descarga/180/CUADRO-TARIFARIO-108-Hpdf",
-    "titulo": "Cuadro Tarifario 108-H",
+    "url": "https://www.dpec.com.ar/es/articulo/1500/descarga/324/CUADRO-TARIFARIO-108-Jpdf",
+    "titulo": "CUADRO TARIFARIO 108-J",
     "pagina": "https://www.dpec.com.ar/1500/Cuadro-Tarifario",
     "origen": "Distribuidora",
     "tipo": "pdf",
-    "sha256": "b0d5e7f1e1118f22450b4a6bc6a6206bb288708aa36b05123f4b5fdc060a6aca",
-    "bytes": 610108,
+    "sha256": "3857a361e7289a9bc22bd884003010ad434658c6310b8aca9dd31ed93b54d054",
+    "bytes": 609304,
     "via": "búsqueda automática"
    },
-   "vigencia": "Cuadro Tarifario N° 108-H: septiembre a octubre de 2026",
+   "vigencia": "Cuadro Tarifario N° 108-J: noviembre a enero de 2027",
    "tablas": [
     {
      "titulo": "Tarifas residenciales (bimestral)",
@@ -12842,7 +12842,7 @@
        "concepto": "PEQUEÑAS DEMANDAS RESIDENCIALES Cuota Fija por suministro",
        "unidad": "$/Bim",
        "valores": [
-        32597.0
+        33035.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -12853,7 +12853,7 @@
        "concepto": "USUARIOS URBANOS NO BONIFICADOS Cargo Variable Primeros 600 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        206.045
+        207.745
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -12864,7 +12864,7 @@
        "concepto": "Cargo Variable Excedente de 600 kWh/bim",
        "unidad": "$/KWh",
        "valores": [
-        244.596
+        246.538
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -12875,161 +12875,177 @@
        "concepto": "PEQUEÑAS DEMANDAS RESIDENCIALES Cuota Fija por suministro Consumo hasta el Base",
        "unidad": "$/Bim",
        "valores": [
-        32597.0,
-        16227.0,
-        20691.0
+        33035.0,
+        16337.0,
+        21903.0,
+        21903.0
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
        "concepto": "USUARIOS URBANOS Cuota Fija por suministro Consumo mayor al Base",
        "unidad": "$/Bim",
        "valores": [
-        32597.0,
-        32597.0,
-        32597.0
+        33035.0,
+        33035.0,
+        33035.0,
+        33035.0
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
-       "concepto": "BONIFICADOS POR EL SEF Cargo Variable Primeros 300 kWh/bim o fracción",
+       "concepto": "BONIFICADOS POR EL SEF Cargo Variable Primeros 600 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        206.045,
-        109.811,
-        136.051
+        207.745,
+        111.348,
+        143.48,
+        143.48
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
-       "concepto": "ZONA BIOAMBIENTAL MUY CÁLIDA Cargo Variable Siguientes 100 kWh/bim o fracción",
+       "concepto": "ZONA BIOAMBIENTAL MUY CÁLIDA Cargo Variable Siguientes 400 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        206.045,
-        109.811,
-        206.045
+        207.745,
+        150.141,
+        182.273,
+        182.273
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
-       "concepto": "(VER NOTA 1) Cargo Variable Siguientes 200 kWh/bim o fracción",
+       "concepto": "(VER NOTA 1) Cargo Variable Excedente de 1000 kWh/bim",
        "unidad": "$/KWh",
        "valores": [
-        206.045,
-        206.045,
-        206.045
+        246.538,
+        246.538,
+        246.538,
+        246.538
        ],
-       "columnas": null
-      },
-      {
-       "grupo": null,
-       "concepto": "Cargo Variable Siguientes 500 kWh/bim o fracción",
-       "unidad": "$/KWh",
-       "valores": [
-        244.596,
-        244.596,
-        244.596
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": null,
-       "concepto": "Cargo Variable Excedente de 1100 kWh/bim",
-       "unidad": "$/KWh",
-       "valores": [
-        244.596,
-        244.596,
-        244.596
-       ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
        "concepto": "PEQUEÑAS DEMANDAS RESIDENCIALES Cuota Fija por suministro Consumo hasta el Base",
        "unidad": "$/Bim",
        "valores": [
-        32597.0,
-        16227.0,
-        20691.0
+        33035.0,
+        16337.0,
+        21903.0,
+        21903.0
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
        "concepto": "USUARIOS URBANOS Cuota Fija por suministro Consumo mayor al Base",
        "unidad": "$/Bim",
        "valores": [
-        32597.0,
-        32597.0,
-        32597.0
+        33035.0,
+        33035.0,
+        33035.0,
+        33035.0
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
-       "concepto": "BONIFICADOS POR EL SEF Cargo Variable Primeros 300 kWh/bim o fracción",
+       "concepto": "BONIFICADOS POR EL SEF Cargo Variable Primeros 600 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        206.045,
-        109.811,
-        136.051
+        207.745,
+        111.348,
+        143.48,
+        143.48
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
-       "concepto": "ZONA BIOAMBIETAL CÁLIDA Cargo Variable Siguientes 100 kWh/bim o fracción",
+       "concepto": "ZONA BIOAMBIETAL CÁLIDA Cargo Variable Siguientes 400 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        206.045,
-        109.811,
-        206.045
+        207.745,
+        150.141,
+        182.273,
+        182.273
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
-       "concepto": "(VER NOTA 2) Cargo Variable Siguientes 200 kWh/bim o fracción",
+       "concepto": "(VER NOTA 2) Cargo Variable Excedente de 1000 kWh/bim",
        "unidad": "$/KWh",
        "valores": [
-        206.045,
-        206.045,
-        206.045
+        246.538,
+        246.538,
+        246.538,
+        246.538
        ],
-       "columnas": null
-      },
-      {
-       "grupo": null,
-       "concepto": "Cargo Variable Siguientes 140 kWh/bim o fracción",
-       "unidad": "$/KWh",
-       "valores": [
-        244.596,
-        244.596,
-        244.596
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": null,
-       "concepto": "Cargo Variable Excedente de 740 kWh/bim",
-       "unidad": "$/KWh",
-       "valores": [
-        244.596,
-        244.596,
-        244.596
-       ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
        "concepto": "PEQUEÑAS DEMANDAS RESIDENCIALES Cuota Fija por suministro",
        "unidad": "$/Bim",
        "valores": [
-        36127.0
+        36448.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13040,7 +13056,7 @@
        "concepto": "USUARIOS RURALES NO BONIFICADOS Cargo Variable Primeros 600 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        286.536
+        287.925
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13051,7 +13067,7 @@
        "concepto": "Cargo Variable Excedente de 600 kWh/bim",
        "unidad": "$/KWh",
        "valores": [
-        358.096
+        360.605
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13062,154 +13078,170 @@
        "concepto": "PEQUEÑAS DEMANDAS RESIDENCIALES Cuota Fija por suministro Consumo hasta el Base",
        "unidad": "$/Bim",
        "valores": [
-        36127.0,
-        24137.0,
-        27406.0
+        36448.0,
+        24217.0,
+        28294.0,
+        28294.0
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
        "concepto": "USUARIOS RURALES Cuota Fija por suministro Consumo mayor al Base",
        "unidad": "$/Bim",
        "valores": [
-        36127.0,
-        36127.0,
-        36127.0
+        36448.0,
+        36448.0,
+        36448.0,
+        36448.0
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
-       "concepto": "BONIFICADOS POR EL SEF Cargo Variable Primeros 300 kWh/bim o fracción",
+       "concepto": "BONIFICADOS POR EL SEF Cargo Variable Primeros 600 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        286.536,
-        196.571,
-        221.102
+        287.925,
+        197.808,
+        227.847,
+        227.847
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
-       "concepto": "ZONA BIOAMBIENTAL MUY CÁLIDA Cargo Variable Siguientes 100 kWh/bim o fracción",
+       "concepto": "ZONA BIOAMBIENTAL MUY CÁLIDA Cargo Variable Siguientes 400 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        286.536,
-        196.571,
-        286.536
+        287.925,
+        197.808,
+        227.847,
+        227.847
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
-       "concepto": "(VER NOTA 1) Cargo Variable Siguientes 200 kWh/bim o fracción",
+       "concepto": "(VER NOTA 1) Cargo Variable Excedente de 1000 kWh/bim",
        "unidad": "$/KWh",
        "valores": [
-        286.536,
-        286.536,
-        286.536
+        360.605,
+        360.605,
+        360.605,
+        360.605
        ],
-       "columnas": null
-      },
-      {
-       "grupo": null,
-       "concepto": "Cargo Variable Siguientes 500 kWh/bim o fracción",
-       "unidad": "$/KWh",
-       "valores": [
-        358.096,
-        358.096,
-        358.096
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": null,
-       "concepto": "Cargo Variable Excedente de 1100 kWh/bim",
-       "unidad": "$/KWh",
-       "valores": [
-        358.096,
-        358.096,
-        358.096
-       ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
        "concepto": "PEQUEÑAS DEMANDAS RESIDENCIALES Cuota Fija por suministro Consumo hasta el Base",
        "unidad": "$/Bim",
        "valores": [
-        36127.0,
-        24137.0,
-        27406.0
+        36448.0,
+        24217.0,
+        28294.0,
+        28294.0
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
        "concepto": "USUARIOS RURALES Cuota Fija por suministro Consumo mayor al Base",
        "unidad": "$/Bim",
        "valores": [
-        36127.0,
-        36127.0,
-        36127.0
+        36448.0,
+        36448.0,
+        36448.0,
+        36448.0
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
-       "concepto": "BONIFICADOS POR EL SEF Cargo Variable Primeros 300 kWh/bim o fracción",
+       "concepto": "BONIFICADOS POR EL SEF Cargo Variable Primeros 600 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        286.536,
-        196.571,
-        221.102
+        287.925,
+        197.808,
+        227.847,
+        227.847
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
-       "concepto": "ZONA BIOAMBIENTAL CÁLIDA Cargo Variable Siguientes 100 kWh/bim o fracción",
+       "concepto": "ZONA BIOAMBIENTAL CÁLIDA Cargo Variable Siguientes 400 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        286.536,
-        196.571,
-        286.536
+        287.925,
+        197.808,
+        227.847,
+        227.847
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
-       "concepto": "(VER NOTA 2) Cargo Variable Siguientes 200 kWh/bim o fracción",
+       "concepto": "(VER NOTA 2) Cargo Variable Excedente de 1000 kWh/bim",
        "unidad": "$/KWh",
        "valores": [
-        286.536,
-        286.536,
-        286.536
+        360.605,
+        360.605,
+        360.605,
+        360.605
        ],
-       "columnas": null
-      },
-      {
-       "grupo": null,
-       "concepto": "Cargo Variable Siguientes 140 kWh/bim o fracción",
-       "unidad": "$/KWh",
-       "valores": [
-        358.096,
-        358.096,
-        358.096
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": null,
-       "concepto": "Cargo Variable Excedente de 740 kWh/bim",
-       "unidad": "$/KWh",
-       "valores": [
-        358.096,
-        358.096,
-        358.096
-       ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
@@ -13227,7 +13259,7 @@
        "concepto": "USUARIOS URBANOS ELECTRODEPENDIENTES Todo el consumo",
        "unidad": "$/KWh",
        "valores": [
-        57.596
+        57.473
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13249,7 +13281,7 @@
        "concepto": "USUARIOS RURALES ELECTRODEPENDIENTES Todo el consumo",
        "unidad": "$/KWh",
        "valores": [
-        147.758
+        147.443
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13260,7 +13292,7 @@
        "concepto": "PEQUEÑAS DEMANDAS SERVICIOS GENERALES Cuota Fija por suministro",
        "unidad": "$/Bim",
        "valores": [
-        91973.0
+        93047.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13271,7 +13303,7 @@
        "concepto": "Comercial y Oficial con carácter comercial. Urbanos Cargo Variable Primeros 4000 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        214.206
+        240.936
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13282,7 +13314,7 @@
        "concepto": "Industrial y Oficial con carácter industrial. Urbanos Cargo Variable Excedente de 4000 kWh/bim",
        "unidad": "$/KWh",
        "valores": [
-        251.894
+        278.855
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13293,7 +13325,7 @@
        "concepto": "PEQUEÑAS DEMANDAS SERVICIOS GENERALES Cuota Fija por suministro",
        "unidad": "$/Bim",
        "valores": [
-        225699.0
+        229180.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13304,7 +13336,7 @@
        "concepto": "Autoridades Nacionales, Provinciales y Municipales Cargo Variable Primeros 4000 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        226.503
+        253.206
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13315,7 +13347,7 @@
        "concepto": "Usuarios urbanos Cargo Variable Excedente de 4000 kWh/bim",
        "unidad": "$/KWh",
        "valores": [
-        267.267
+        294.194
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13326,7 +13358,7 @@
        "concepto": "PEQUEÑAS DEMANDAS SERVICIOS GENERALES Cuota Fija por suministro",
        "unidad": "$/Bim",
        "valores": [
-        95734.0
+        96727.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13337,7 +13369,7 @@
        "concepto": "Asociaciones Civiles sin fines de lucro Cargo Variable Primeros 4000 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        215.682
+        242.408
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13348,7 +13380,7 @@
        "concepto": "Usuarios urbanos Cargo Variable Excedente de 4000 kWh/bim",
        "unidad": "$/KWh",
        "valores": [
-        256.906
+        284.147
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13359,7 +13391,7 @@
        "concepto": "PEQUEÑAS DEMANDAS SERVICIOS GENERALES Cuota Fija por suministro",
        "unidad": "$/Bim",
        "valores": [
-        90630.0
+        91590.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13370,7 +13402,7 @@
        "concepto": "Riego Agrícola Cargo Variable Primeros 4000 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        220.104
+        246.821
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13381,7 +13413,7 @@
        "concepto": "Usuarios urbanos Cargo Variable Excedente de 4000 kWh/bim",
        "unidad": "$/KWh",
        "valores": [
-        271.502
+        299.532
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13392,7 +13424,7 @@
        "concepto": "PEQUEÑAS DEMANDAS SERVICIOS GENERALES Cuota Fija por suministro",
        "unidad": "$/Bim",
        "valores": [
-        100577.0
+        101633.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13403,7 +13435,7 @@
        "concepto": "Comercial y Oficial con carácter comercial. Rurales Cargo Variable Primeros 4000 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        274.713
+        301.313
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13414,7 +13446,7 @@
        "concepto": "Industrial y Oficial con carácter industrial. Rurales Cargo Variable Excedente de 4000 kWh/bim",
        "unidad": "$/KWh",
        "valores": [
-        333.693
+        361.039
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13425,7 +13457,7 @@
        "concepto": "PEQUEÑAS DEMANDAS SERVICIOS GENERALES Cuota Fija por suministro",
        "unidad": "$/Bim",
        "valores": [
-        134374.0
+        135375.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13436,7 +13468,7 @@
        "concepto": "Autoridades Nacionales, Provinciales y Municipales Cargo Variable Primeros 4000 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        269.796
+        296.407
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13447,7 +13479,7 @@
        "concepto": "Usuarios Rurales Cargo Variable Excedente de 4000 kWh/bim",
        "unidad": "$/KWh",
        "valores": [
-        328.993
+        356.492
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13458,7 +13490,7 @@
        "concepto": "PEQUEÑAS DEMANDAS SERVICIOS GENERALES Cuota Fija por suministro",
        "unidad": "$/Bim",
        "valores": [
-        84073.0
+        84664.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13469,7 +13501,7 @@
        "concepto": "Asociaciones Civiles sin fines de lucro Cargo Variable Primeros 4000 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        274.117
+        300.719
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13480,7 +13512,7 @@
        "concepto": "Usuarios Rurales Cargo Variable Excedente de 4000 kWh/bim",
        "unidad": "$/KWh",
        "valores": [
-        343.494
+        371.775
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13491,7 +13523,7 @@
        "concepto": "PEQUEÑAS DEMANDAS SERVICIOS GENERALES Cuota Fija por suministro",
        "unidad": "$/Bim",
        "valores": [
-        101295.0
+        102250.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13502,7 +13534,7 @@
        "concepto": "Riego Agrícola Cargo Variable Primeros 4000 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        272.367
+        298.973
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13513,7 +13545,7 @@
        "concepto": "Usuarios Rurales Cargo Variable Excedente de 4000 kWh/bim",
        "unidad": "$/KWh",
        "valores": [
-        336.024
+        363.842
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13524,7 +13556,7 @@
        "concepto": "ALUMBRADO PUBLICO Todo el consumo",
        "unidad": "$/KWh",
        "valores": [
-        274.596
+        302.11
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13535,7 +13567,7 @@
        "concepto": "ALUMBRADO PUBLICO Cargo a cobrar al usuario",
        "unidad": "$/mes",
        "valores": [
-        3753.0
+        4129.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13546,8 +13578,9 @@
        "concepto": "PEQUEÑAS DEMANDAS SERVICIOS GENERALES Cuota Fija por suministro",
        "unidad": "$/Bim",
        "valores": [
-        58665.0,
-        68772.0
+        58913.0,
+        71518.0,
+        71518.0
        ],
        "columnas": null
       },
@@ -13556,8 +13589,9 @@
        "concepto": "Asociaciones Civiles Clubes de barrio Cargo Variable Primeros 4000 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        99.273,
-        123.843
+        100.72,
+        130.81,
+        130.81
        ],
        "columnas": null
       },
@@ -13566,8 +13600,9 @@
        "concepto": "Usuarios urbanos Cargo Variable Excedente de 4000 kWh/bim",
        "unidad": "$/KWh",
        "valores": [
-        140.409,
-        164.98
+        142.439,
+        172.529,
+        172.529
        ],
        "columnas": null
       },
@@ -13576,8 +13611,9 @@
        "concepto": "PEQUEÑAS DEMANDAS SERVICIOS GENERALES Cuota Fija por suministro",
        "unidad": "$/Bim",
        "valores": [
-        84073.0,
-        84073.0
+        84664.0,
+        84664.0,
+        84664.0
        ],
        "columnas": null
       },
@@ -13586,8 +13622,9 @@
        "concepto": "Asociaciones Civiles Clubes de barrio Cargo Variable Primeros 4000 kWh/bim o fracción",
        "unidad": "$/KWh",
        "valores": [
-        157.708,
-        182.278
+        159.03,
+        189.121,
+        189.121
        ],
        "columnas": null
       },
@@ -13596,8 +13633,9 @@
        "concepto": "Usuarios Rurales Cargo Variable Excedente de 4000 kWh/bim",
        "unidad": "$/KWh",
        "valores": [
-        226.997,
-        251.568
+        230.067,
+        260.157,
+        260.157
        ],
        "columnas": null
       },
@@ -13606,7 +13644,7 @@
        "concepto": "MEDIANAS DEMANDAS Cargo Fijo por potencia",
        "unidad": "$/kW-Mes",
        "valores": [
-        33315.0
+        33551.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13617,7 +13655,7 @@
        "concepto": "Por todo el consumo",
        "unidad": "$/KWh",
        "valores": [
-        176.35
+        202.994
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13628,7 +13666,7 @@
        "concepto": "GRANDES DEMANDAS Cargo Fijo por potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        32873.0
+        33109.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13639,7 +13677,7 @@
        "concepto": "Suministro en Baja Tensión Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        180.522
+        208.109
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13650,7 +13688,7 @@
        "concepto": "Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        175.597
+        201.997
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13661,7 +13699,7 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        174.43
+        200.831
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13672,7 +13710,7 @@
        "concepto": "GRANDES DEMANDAS Cargo Fijo por potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        32757.0
+        32993.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13683,7 +13721,7 @@
        "concepto": "Suministro en Baja Tensión Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        202.15
+        190.104
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13694,7 +13732,7 @@
        "concepto": "Generales Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        196.46
+        184.657
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13705,7 +13743,7 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        195.112
+        183.618
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13716,7 +13754,7 @@
        "concepto": "GRANDES DEMANDAS Cargo Fijo por potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        19672.0
+        19889.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13727,7 +13765,7 @@
        "concepto": "Suministro en Media Tensión Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        168.083
+        193.899
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13738,7 +13776,7 @@
        "concepto": "Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        163.488
+        188.197
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13749,7 +13787,7 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        162.399
+        187.109
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13760,7 +13798,7 @@
        "concepto": "GRANDES DEMANDAS Cargo Fijo por potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        19549.0
+        19767.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13771,7 +13809,7 @@
        "concepto": "Suministro en Media Tensión Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        188.259
+        177.102
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13782,7 +13820,7 @@
        "concepto": "Generales Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        182.952
+        172.021
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13793,7 +13831,7 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        181.693
+        171.052
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13804,7 +13842,7 @@
        "concepto": "SERVICIOS PÚBLICOS SANITARIOS Cargo Fijo por potencia",
        "unidad": "$/kW-Mes",
        "valores": [
-        34350.0
+        34586.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13815,7 +13853,7 @@
        "concepto": "Por todo el consumo",
        "unidad": "$/kWh",
        "valores": [
-        176.746
+        203.488
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13826,7 +13864,7 @@
        "concepto": "Energía destinada a Usuarios Residenciales Cargo Fijo por potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        19533.0
+        19751.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13837,7 +13875,7 @@
        "concepto": "Todo el consumo Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        140.96
+        142.63
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13848,7 +13886,7 @@
        "concepto": "Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        137.261
+        138.753
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13859,7 +13897,7 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        136.383
+        138.013
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -13870,96 +13908,145 @@
        "concepto": "Energía destinada a Usuarios Residenciales Cargo Fijo por potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        19533.0,
-        11404.0,
-        13620.0
+        19751.0,
+        11458.0,
+        14222.0,
+        14222.0
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
        "concepto": "Consumo base Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        140.96,
-        54.767,
-        78.269
+        142.63,
+        56.218,
+        85.022,
+        85.022
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
        "concepto": "(Ver Notas 1 y 2) Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        137.261,
-        53.842,
-        76.588
+        138.753,
+        55.249,
+        83.083,
+        83.083
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        136.383,
-        53.623,
-        76.189
+        138.013,
+        55.064,
+        82.713,
+        82.713
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
        "concepto": "Energía destinada a Usuarios Residenciales Cargo Fijo por potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        19533.0,
-        19533.0,
-        19533.0
+        19751.0,
+        19751.0,
+        19751.0,
+        19751.0
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
        "concepto": "Excedente de consumo base Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        140.96,
-        140.96,
-        140.96
+        142.63,
+        142.63,
+        142.63,
+        142.63
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
        "concepto": "(Ver Notas 1 y 2) Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        137.261,
-        137.261,
-        137.261
+        138.753,
+        138.753,
+        138.753,
+        138.753
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        136.383,
-        136.383,
-        136.383
+        138.013,
+        138.013,
+        138.013,
+        138.013
        ],
-       "columnas": null
+       "columnas": [
+        "Tarifa sin bonif.",
+        "Con bonif. NOV/2026",
+        "Con bonif. DIC/2026",
+        "Con bonif. ENE/2027"
+       ]
       },
       {
        "grupo": null,
        "concepto": "Energía destinada a Clubes de barrio Cargo Fijo por potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        11404.0,
-        13620.0
+        11458.0,
+        14222.0,
+        14222.0
        ],
        "columnas": null
       },
@@ -13968,8 +14055,9 @@
        "concepto": "Todo el consumo Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        54.119,
-        77.09
+        56.218,
+        85.022,
+        85.022
        ],
        "columnas": null
       },
@@ -13978,8 +14066,9 @@
        "concepto": "Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        53.402,
-        75.787
+        55.249,
+        83.083,
+        83.083
        ],
        "columnas": null
       },
@@ -13988,8 +14077,9 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        53.318,
-        75.634
+        55.064,
+        82.713,
+        82.713
        ],
        "columnas": null
       },
@@ -13998,7 +14088,7 @@
        "concepto": "Demanda destinada al consumo no residencial del Distribuidor Cargo Fijo por potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        19533.0
+        19751.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14009,7 +14099,7 @@
        "concepto": "Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        186.437
+        175.199
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14020,7 +14110,7 @@
        "concepto": "Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        181.13
+        170.118
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14031,7 +14121,7 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        179.871
+        169.149
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14042,7 +14132,7 @@
        "concepto": "Demanda dest. al consumo del resto de los usuarios del Distribuidor Cargo Fijo por potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        19533.0
+        19751.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14053,7 +14143,7 @@
        "concepto": "Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        166.261
+        191.996
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14064,7 +14154,7 @@
        "concepto": "Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        161.666
+        186.294
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14075,7 +14165,7 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        160.577
+        185.206
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14097,7 +14187,7 @@
        "concepto": "Todo el consumo Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        8.474
+        8.451
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14108,7 +14198,7 @@
        "concepto": "Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        8.474
+        8.451
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14119,7 +14209,7 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        8.474
+        8.451
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14130,7 +14220,7 @@
        "concepto": "GUPAs (>= 10 kW y <= 30 kW) Cargo Fijo por Potencia",
        "unidad": "$/kW-Mes",
        "valores": [
-        23270.0
+        23304.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14141,7 +14231,7 @@
        "concepto": "Por todo el consumo",
        "unidad": "$/KWh",
        "valores": [
-        30.756
+        34.033
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14152,7 +14242,7 @@
        "concepto": "GUPAs y GUMEs (> 50 kW y < 300 kW) Cargo Fijo por Potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        22828.0
+        22862.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14163,7 +14253,7 @@
        "concepto": "Suministro en Baja Tensión Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        31.298
+        34.697
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14174,7 +14264,7 @@
        "concepto": "Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        30.659
+        33.903
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14185,7 +14275,7 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        30.507
+        33.752
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14196,7 +14286,7 @@
        "concepto": "GUDIs, GUMEs y GUMAs (>=300 kW) Cargo Fijo por Potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        22712.0
+        22746.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14207,7 +14297,7 @@
        "concepto": "Suministro en Baja Tensión Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        34.104
+        32.36
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14218,7 +14308,7 @@
        "concepto": "Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        33.366
+        31.654
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14229,7 +14319,7 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        33.191
+        31.519
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14240,7 +14330,7 @@
        "concepto": "GUPAs y GUMEs (> 50 kW y < 300 kW) Cargo Fijo por Potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        9626.0
+        9642.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14251,7 +14341,7 @@
        "concepto": "Suministro en Media Tensión Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        18.858
+        20.487
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14262,7 +14352,7 @@
        "concepto": "Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        18.55
+        20.104
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14273,7 +14363,7 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        18.477
+        20.031
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14284,7 +14374,7 @@
        "concepto": "GUDIs, GUMEs y GUMAs (>=300 kW) Cargo Fijo por Potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        9504.0
+        9520.0
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14295,7 +14385,7 @@
        "concepto": "Suministro en Media Tensión Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        20.213
+        19.359
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14306,7 +14396,7 @@
        "concepto": "Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        19.857
+        19.018
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14317,7 +14407,7 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        19.772
+        18.952
        ],
        "columnas": [
         "Tarifa sin bonif."
@@ -14333,7 +14423,7 @@
        "concepto": "Cargo Fijo por potencia",
        "unidad": "$/kW-Mes",
        "valores": [
-        33315.0
+        33551.0
        ],
        "columnas": null
       },
@@ -14342,7 +14432,7 @@
        "concepto": "Por todo el consumo",
        "unidad": "$/KWh",
        "valores": [
-        176.35
+        202.994
        ],
        "columnas": null
       }
@@ -14356,7 +14446,7 @@
        "concepto": "Cargo Fijo por potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        32873.0
+        33109.0
        ],
        "columnas": null
       },
@@ -14365,7 +14455,7 @@
        "concepto": "Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        180.522
+        208.109
        ],
        "columnas": null
       },
@@ -14374,7 +14464,7 @@
        "concepto": "Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        175.597
+        201.997
        ],
        "columnas": null
       },
@@ -14383,7 +14473,7 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        174.43
+        200.831
        ],
        "columnas": null
       }
@@ -14397,7 +14487,7 @@
        "concepto": "Cargo Fijo por potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        32757.0
+        32993.0
        ],
        "columnas": null
       },
@@ -14406,7 +14496,7 @@
        "concepto": "Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        202.15
+        190.104
        ],
        "columnas": null
       },
@@ -14415,7 +14505,7 @@
        "concepto": "Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        196.46
+        184.657
        ],
        "columnas": null
       },
@@ -14424,7 +14514,7 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        195.112
+        183.618
        ],
        "columnas": null
       }
@@ -14438,7 +14528,7 @@
        "concepto": "Cargo Fijo por potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        19672.0
+        19889.0
        ],
        "columnas": null
       },
@@ -14447,7 +14537,7 @@
        "concepto": "Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        168.083
+        193.899
        ],
        "columnas": null
       },
@@ -14456,7 +14546,7 @@
        "concepto": "Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        163.488
+        188.197
        ],
        "columnas": null
       },
@@ -14465,7 +14555,7 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        162.399
+        187.109
        ],
        "columnas": null
       }
@@ -14479,7 +14569,7 @@
        "concepto": "Cargo Fijo por potencia",
        "unidad": "$/KW-Mes",
        "valores": [
-        19549.0
+        19767.0
        ],
        "columnas": null
       },
@@ -14488,7 +14578,7 @@
        "concepto": "Horas Pico",
        "unidad": "$/KWh",
        "valores": [
-        188.259
+        177.102
        ],
        "columnas": null
       },
@@ -14497,7 +14587,7 @@
        "concepto": "Horas Resto",
        "unidad": "$/KWh",
        "valores": [
-        182.952
+        172.021
        ],
        "columnas": null
       },
@@ -14506,7 +14596,7 @@
        "concepto": "Horas Valle",
        "unidad": "$/KWh",
        "valores": [
-        181.693
+        171.052
        ],
        "columnas": null
       }
@@ -14514,13 +14604,13 @@
     }
    ],
    "intentos": [
-    "primary: OK https://www.dpec.com.ar/es/articulo/1500/descarga/180/CUADRO-TARIFARIO-108-Hpdf (2026-10, 6 tablas)",
+    "primary: OK https://www.dpec.com.ar/es/articulo/1500/descarga/324/CUADRO-TARIFARIO-108-Jpdf (2027-11, 6 tablas)",
     "known: OK https://www.dpec.com.ar/es/articulo/1500/descarga/176/CUADRO-TARIFARIO-108-Gpdf (2026-10, 6 tablas)",
     "parser: ValueError: no se encontró la sección /TARIFAS RESIDENCIALES/",
-    "extra: OK https://www.dpec.com.ar/es/articulo/1500/descarga/184/Anexo-BO-29570-15-10-2026---EPRE-Dpec-pass-throughSEP-OCT2026pdf (2026-10, 0 tablas)",
+    "extra: OK https://www.dpec.com.ar/es/articulo/1500/descarga/325/Anexo-BO-29589-13-11-2026---Dpec-EPREpdfpdf (2026-11, 0 tablas)",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.dpec.com.ar/1500/Cuadro-Tarifario"
@@ -14529,14 +14619,14 @@
    },
    "comparable": {
     "cargo_fijo": {
-     "valor": 32597.0,
+     "valor": 33035.0,
      "unidad": "$/Bim",
      "concepto": "PEQUEÑAS DEMANDAS RESIDENCIALES Cuota Fija por suministro",
      "grupo": null,
      "columna": "Tarifa sin bonif."
     },
     "cargo_variable": {
-     "valor": 206.045,
+     "valor": 207.745,
      "unidad": "$/KWh",
      "concepto": "USUARIOS URBANOS NO BONIFICADOS Cargo Variable Primeros 600 kWh/bim o fracción",
      "grupo": null,
@@ -14547,13 +14637,13 @@
    "texto": true,
    "escaneado": false,
    "ocr": false,
-   "periodo_documento": "2026-10",
+   "periodo_documento": "2027-11",
    "candidatos": [
     {
-     "url": "https://www.dpec.com.ar/es/articulo/1500/descarga/180/CUADRO-TARIFARIO-108-Hpdf",
-     "titulo": "Cuadro Tarifario 108-H",
+     "url": "https://www.dpec.com.ar/es/articulo/1500/descarga/324/CUADRO-TARIFARIO-108-Jpdf",
+     "titulo": "CUADRO TARIFARIO 108-J",
      "origen": "Distribuidora",
-     "periodo": "2026-10",
+     "periodo": "2027-11",
      "valores": true,
      "usado": true
     },
@@ -14566,10 +14656,10 @@
      "usado": false
     },
     {
-     "url": "https://www.dpec.com.ar/es/articulo/1500/descarga/184/Anexo-BO-29570-15-10-2026---EPRE-Dpec-pass-throughSEP-OCT2026pdf",
-     "titulo": "Anexo-BO 29.570-15-10-2026---EPRE-Dpec",
+     "url": "https://www.dpec.com.ar/es/articulo/1500/descarga/325/Anexo-BO-29589-13-11-2026---Dpec-EPREpdfpdf",
+     "titulo": "Anexo-BO 29.589-13-11-2026---Dpec-EPRE",
      "origen": "Ente regulador / organismo provincial",
-     "periodo": "2026-10",
+     "periodo": "2026-11",
      "valores": false,
      "usado": false
     }
@@ -14595,7 +14685,7 @@
      "resultado": "sin_archivo"
     }
    },
-   "mes_referencia": "2026-10",
+   "mes_referencia": "2027-11",
    "mes_referencia_origen": "vigencia",
    "regulador": {
     "sigla": "EPRE Corrientes",
@@ -14611,15 +14701,15 @@
      {
       "nombre": "Pequeñas demandas residenciales",
       "hasta": null,
-      "fijo": 32597.0,
+      "fijo": 33035.0,
       "escalones": [
        [
         600,
-        206.045
+        207.745
        ],
        [
         null,
-        244.596
+        246.538
        ]
       ]
      }
@@ -14637,11 +14727,11 @@
       "potencia": [
        [
         "Cargo fijo por potencia",
-        33315.0
+        33551.0
        ]
       ],
       "energia": {
-       "unica": 176.35
+       "unica": 202.994
       }
      },
      {
@@ -14653,13 +14743,13 @@
       "potencia": [
        [
         "Cargo fijo por potencia",
-        32873.0
+        33109.0
        ]
       ],
       "energia": {
-       "pico": 180.522,
-       "resto": 175.597,
-       "valle": 174.43
+       "pico": 208.109,
+       "resto": 201.997,
+       "valle": 200.831
       }
      },
      {
@@ -14671,13 +14761,13 @@
       "potencia": [
        [
         "Cargo fijo por potencia",
-        32757.0
+        32993.0
        ]
       ],
       "energia": {
-       "pico": 202.15,
-       "resto": 196.46,
-       "valle": 195.112
+       "pico": 190.104,
+       "resto": 184.657,
+       "valle": 183.618
       }
      },
      {
@@ -14689,13 +14779,13 @@
       "potencia": [
        [
         "Cargo fijo por potencia",
-        19672.0
+        19889.0
        ]
       ],
       "energia": {
-       "pico": 168.083,
-       "resto": 163.488,
-       "valle": 162.399
+       "pico": 193.899,
+       "resto": 188.197,
+       "valle": 187.109
       }
      },
      {
@@ -14707,13 +14797,13 @@
       "potencia": [
        [
         "Cargo fijo por potencia",
-        19549.0
+        19767.0
        ]
       ],
       "energia": {
-       "pico": 188.259,
-       "resto": 182.952,
-       "valle": 181.693
+       "pico": 177.102,
+       "resto": 172.021,
+       "valle": 171.052
       }
      }
     ]
@@ -14730,7 +14820,7 @@
       "concepto": "Cargo fijo",
       "tramo": "",
       "unidad": "$/bim",
-      "valor": 32597.0
+      "valor": 33035.0
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -14740,7 +14830,7 @@
       "concepto": "Energía",
       "tramo": "primeros 600 kWh/bim",
       "unidad": "$/kWh",
-      "valor": 206.045
+      "valor": 207.745
      },
      {
       "seccion": "Residencial (T1) — sin subsidio",
@@ -14750,7 +14840,7 @@
       "concepto": "Energía",
       "tramo": "excedente de 600 kWh/bim",
       "unidad": "$/kWh",
-      "valor": 244.596
+      "valor": 246.538
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14760,7 +14850,7 @@
       "concepto": "Cargo fijo por potencia",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 33315.0
+      "valor": 33551.0
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14770,7 +14860,7 @@
       "concepto": "Energía",
       "tramo": "todo el consumo",
       "unidad": "$/kWh",
-      "valor": 176.35
+      "valor": 202.994
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14780,7 +14870,7 @@
       "concepto": "Cargo fijo por potencia",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 32873.0
+      "valor": 33109.0
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14790,7 +14880,7 @@
       "concepto": "Energía",
       "tramo": "pico",
       "unidad": "$/kWh",
-      "valor": 180.522
+      "valor": 208.109
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14800,7 +14890,7 @@
       "concepto": "Energía",
       "tramo": "resto",
       "unidad": "$/kWh",
-      "valor": 175.597
+      "valor": 201.997
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14810,7 +14900,7 @@
       "concepto": "Energía",
       "tramo": "valle",
       "unidad": "$/kWh",
-      "valor": 174.43
+      "valor": 200.831
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14820,7 +14910,7 @@
       "concepto": "Cargo fijo por potencia",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 32757.0
+      "valor": 32993.0
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14830,7 +14920,7 @@
       "concepto": "Energía",
       "tramo": "pico",
       "unidad": "$/kWh",
-      "valor": 202.15
+      "valor": 190.104
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14840,7 +14930,7 @@
       "concepto": "Energía",
       "tramo": "resto",
       "unidad": "$/kWh",
-      "valor": 196.46
+      "valor": 184.657
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14850,7 +14940,7 @@
       "concepto": "Energía",
       "tramo": "valle",
       "unidad": "$/kWh",
-      "valor": 195.112
+      "valor": 183.618
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14860,7 +14950,7 @@
       "concepto": "Cargo fijo por potencia",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 19672.0
+      "valor": 19889.0
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14870,7 +14960,7 @@
       "concepto": "Energía",
       "tramo": "pico",
       "unidad": "$/kWh",
-      "valor": 168.083
+      "valor": 193.899
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14880,7 +14970,7 @@
       "concepto": "Energía",
       "tramo": "resto",
       "unidad": "$/kWh",
-      "valor": 163.488
+      "valor": 188.197
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14890,7 +14980,7 @@
       "concepto": "Energía",
       "tramo": "valle",
       "unidad": "$/kWh",
-      "valor": 162.399
+      "valor": 187.109
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14900,7 +14990,7 @@
       "concepto": "Cargo fijo por potencia",
       "tramo": "",
       "unidad": "$/kW-mes",
-      "valor": 19549.0
+      "valor": 19767.0
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14910,7 +15000,7 @@
       "concepto": "Energía",
       "tramo": "pico",
       "unidad": "$/kWh",
-      "valor": 188.259
+      "valor": 177.102
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14920,7 +15010,7 @@
       "concepto": "Energía",
       "tramo": "resto",
       "unidad": "$/kWh",
-      "valor": 182.952
+      "valor": 172.021
      },
      {
       "seccion": "Medianas y grandes demandas (T2 y T3)",
@@ -14930,7 +15020,7 @@
       "concepto": "Energía",
       "tramo": "valle",
       "unidad": "$/kWh",
-      "valor": 181.693
+      "valor": 171.052
      }
     ],
     "notas": [
@@ -15201,7 +15291,7 @@
     "primary: OK https://epre.gov.ar/web/wp-content/uploads/2026/12/resolucion-epre-205-26-anexo1.xlsx (2027-01, 4 tablas)",
     "se: ningún archivo descargable (4 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [],
     "nota": "El SharePoint de ENERSA no permite descargar el PDF sin iniciar sesión; el EPRE publica la misma resolución."
@@ -15425,7 +15515,7 @@
     "nota": "No se localizó un sitio web propio del EROSP.",
     "fuente": "https://www.argentina.gob.ar/energia/entes-reguladores-provinciales-de-energia-electrica-y-gas-natural"
    },
-   "ultimo_intento": "2026-12-11T10:36:07+00:00",
+   "ultimo_intento": "2026-12-12T10:13:05+00:00",
    "ultimo_intento_fallido": true,
    "inyeccion": null
   },
@@ -15833,7 +15923,7 @@
     "primary: OK https://www.ejesa.com.ar/info/pwa/blog/GetFile?fileId=UkgRLDps50w= (2026-10, 4 tablas)",
     "se: ningún archivo descargable (3 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.ejesa.com.ar/info/pwa/institucional/costos-del-servicio"
@@ -17179,7 +17269,7 @@
     "known: OK https://ejsedsa.com.ar/wp-content/uploads/2026/06/CT-EJSEDSA-WEB-_-Res-198-2026-_-Mayo-a-Octubre-2026.pdf (2026-10, 1 tablas)",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://ejsedsa.com.ar/wp-content/uploads/2026/06/CT-EJSEDSA-WEB-_-Res-198-2026-_-Mayo-a-Octubre-2026.pdf",
@@ -21116,7 +21206,7 @@
     "extra: OK docs/entregados/ape-res-42-26-usuarios-finales.pdf (2026-10, 16 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "docs/entregados/ape-res-41-26-cooperativas.pdf",
@@ -25864,7 +25954,7 @@
     "extra: OK https://www.edelar.com.ar/documentos/cuadro-tarifario.pdf (2026-11, 13 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.edelar.com.ar/clientes/pequenas-demandas",
@@ -26427,7 +26517,7 @@
     "primary: OK https://epremendoza.gob.ar/2019/informesT/cuadrosT-Vigentes/CT%20Res%20248-2026.pdf (2026-12, 2 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "pago_mensual": {
     "texto": "La factura presenta dos vencimientos, cada uno correspondiente a la mitad del monto total.",
     "url": "https://www.edemsa.com/informacion-comercial/"
@@ -27432,7 +27522,7 @@
     "extra: OK https://www.edeste.com.ar/assets/pdf/cuadro-tarifario/CT-Vigente.pdf (2026-08, 2 tablas)",
     "se: ningún archivo descargable (3 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "pago_mensual": {
     "texto": "La factura se encuentra desdoblada con 2 vencimientos, cada uno corresponde a una mitad del monto total.",
     "url": "https://www.edeste.com.ar/preguntasfrecuentes.html"
@@ -28427,7 +28517,7 @@
     "primary: OK https://www.boletindigital.misiones.gov.ar/boletines/16681.pdf (2026-08, 1 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.energiademisiones.com.ar/cuadros-tarifarios-vigentes/"
@@ -29793,7 +29883,7 @@
     "primary: OK https://www.epen.gov.ar/wp-content/uploads/2026/11/CT-consumos-09-2026.pdf (2026-09, 6 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.epen.gov.ar/index.php/cuadros-tarifarios/"
@@ -30697,7 +30787,7 @@
     "primary: OK https://www.edersa.com.ar/wp-content/uploads/2026/12/Cuadro-Tarifario-EdERSA-DICIEMBRE-2026.pdf (2026-12, 1 tablas)",
     "se: ningún archivo descargable (4 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.edersa.com.ar/usuarios/cuadro-tarifario/"
@@ -31083,7 +31173,7 @@
     "extra: LookupError: sin enlaces candidatos en https://ente.gob.ar/cuadros-tarifarios/",
     "se: ningún archivo descargable (5 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.edesa.com.ar/cuadros-tarifarios/",
@@ -31769,7 +31859,7 @@
     "primary: OK https://www.naturgysj.com.ar/wp-content/uploads/2026/11/CT-01-11-2026-al-22-01-2027-ESJ.pdf (2026-11, 3 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "pago_mensual": {
     "texto": "Medición bimestral; se emiten dos facturas mensuales (cuota 1 y cuota 2) que en conjunto representan el costo total del período.",
     "url": "https://www.naturgysj.com.ar/info-util/preguntas-frecuentes/"
@@ -33022,7 +33112,7 @@
     "extra: OK docs/entregados/edesal-cuadro-tarifario-2026-09.pdf (2026-09, 3 tablas)",
     "se: ningún archivo descargable (9 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://oficinavirtualedesal.com.ar/ove/upload/CuadroTarifario.pdf"
@@ -34188,7 +34278,7 @@
     "extra: OK docs/entregados/spse-cuadro-tarifario-web-2026-11-04.pdf (2026-09, 5 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://spse.ar/atencion-cliente#cuadroTarifario"
@@ -34421,7 +34511,7 @@
     "primary: OK https://epe.santafe.gov.ar/institucional-api/download/cb6055c2-3e76-48ef-ad63-f8e0452a4183 (2026-11, 0 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [],
     "nota": "En las páginas de EPE hay que ir a Tarifas y después a Cuadro Tarifario (usuarios y grandes usuarios) o a Transparencia y después a Comparativas Tarifarias."
@@ -36314,7 +36404,7 @@
     ]
    },
    "desactualizado": false,
-   "ultimo_intento": "2026-12-11T10:36:07+00:00"
+   "ultimo_intento": "2026-12-12T10:13:05+00:00"
   },
   {
    "id": "dpe",
@@ -37272,7 +37362,7 @@
     "extra: OK https://drive.usercontent.google.com/download?id=1BsRmjbJiGuBky0H5a1-vjgWG8S95g8YW&export=download&confirm=t (2026-10, 14 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.dpe.com.ar/usuarios/cuadro_tarifario/",
@@ -37425,8 +37515,8 @@
     "pagina": "https://www.edetsa.com/info/pwa/institucional/costos-del-servicio",
     "origen": "Distribuidora",
     "tipo": "pdf",
-    "sha256": "268a9f0ab620cd81853752ca05f8561dd643eb01605050906099eeaca5ec7b40",
-    "bytes": 20104985,
+    "sha256": "5c8aa44d7c89826e7893e7c2717235c68f2a54a366ba1a23b588aaebc682c7b5",
+    "bytes": 20098029,
     "via": "búsqueda automática"
    },
    "vigencia": null,
@@ -37436,7 +37526,7 @@
      "filas": [
       {
        "grupo": null,
-       "concepto": "í Período Horas de Punta S/RWh",
+       "concepto": "í Período Horas de Punta S/ewh",
        "unidad": null,
        "valores": [
         169.34,
@@ -37448,12 +37538,12 @@
        ]
       },
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · Por capacidad de suministro equivalente",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · Por capacidad de suministro equivalente",
        "concepto": "En Baja Tensión",
        "unidad": "S/KW-mes",
        "valores": [
-        null,
-        39003.0
+        43225.0,
+        39033.0
        ],
        "columnas": [
         "Referencia",
@@ -37462,7 +37552,7 @@
       },
       {
        "grupo": "Por consumo de energía:",
-       "concepto": "Período Horas de Resto S/RWh",
+       "concepto": "Período Horas de Resto S/Wh",
        "unidad": null,
        "valores": [
         166.22,
@@ -37474,12 +37564,12 @@
        ]
       },
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · Por capacidad de suministro equivalente",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · Por capacidad de suministro equivalente",
        "concepto": "En Media Tensión —— S/KW-mes",
        "unidad": null,
        "valores": [
         38127.0,
-        34354.0
+        null
        ],
        "columnas": [
         "Referencia",
@@ -37487,8 +37577,8 @@
        ]
       },
       {
-       "grupo": "Por consumo de energía:",
-       "concepto": "Período Horas de Valle S/xwh",
+       "grupo": "CUADRO TARIFARIO DE EDET S.A.",
+       "concepto": "0)",
        "unidad": null,
        "valores": [
         165.85,
@@ -37505,8 +37595,8 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 1 R (Pequeñas demandas uso residencial) · detacturación correspendiento)",
-       "concepto": "C1 Consumo <= 150 kWhymes — $/mes",
+       "grupo": "Tarifa 1 R (Pequeñas demandas uso residencial) · detacturación correspondiente)",
+       "concepto": "C1 Consumo <= 150 kWivmes — $/mes",
        "unidad": null,
        "valores": [
         10139.0,
@@ -37515,13 +37605,12 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 1 R (Pequeñas demandas uso residencial) · detacturación correspendiento)",
+       "grupo": "Tarifa 1 R (Pequeñas demandas uso residencial) · detacturación correspondiente)",
        "concepto": "C2 Cons.entre 151 y 275 kWh/mes $/mes",
        "unidad": null,
        "valores": [
         20339.0,
-        19166.0,
-        null
+        19166.0
        ],
        "columnas": null
       }
@@ -37531,7 +37620,7 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · Por consumo de energía",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · Por consumo de energía",
        "concepto": "Período Horas de Punta $/kWh",
        "unidad": null,
        "valores": [
@@ -37549,8 +37638,8 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 1 R (Pequeñas demandas uso residencial) · detacturación correspendiento)",
-       "concepto": "03 Cons.entre 276 y 500 KWh/mes S/mes",
+       "grupo": "Tarifa 1 R (Pequeñas demandas uso residencial) · detacturación correspondiente)",
+       "concepto": "C3 Cons.entre 276 y 500 KWh/mes S/mes",
        "unidad": null,
        "valores": [
         44061.0,
@@ -37564,7 +37653,7 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · Por consumo de energía",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · Por consumo de energía",
        "concepto": "Período Horas de Resto S/xWn",
        "unidad": null,
        "valores": [
@@ -37582,8 +37671,8 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 1 R (Pequeñas demandas uso residencial) · detacturación correspendiento)",
-       "concepto": "500 kWh S/",
+       "grupo": "Tarifa 1 R (Pequeñas demandas uso residencial) · detacturación correspondiente)",
+       "concepto": "S/",
        "unidad": null,
        "valores": [
         86803.0,
@@ -37597,12 +37686,12 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · Por consumo de energía",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · Por consumo de energía",
        "concepto": "Período Horas de Vall",
        "unidad": "S/n",
        "valores": [
-        25.37,
-        null
+        null,
+        25.37
        ],
        "columnas": [
         "Referencia",
@@ -37626,7 +37715,7 @@
       },
       {
        "grupo": "Tarifa 1 R (Pequeñas demandas uso residencial) · onsumo > mes mes",
-       "concepto": "caro de Eliencia Energética — S/kWh",
+       "concepto": "cano de Eltiencia Energética — S/kWh",
        "unidad": null,
        "valores": [
         24.86,
@@ -37640,7 +37729,7 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · Por consumo de energía",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · Por consumo de energía",
        "concepto": "Período Horas de Resto S/n",
        "unidad": null,
        "valores": [
@@ -37653,7 +37742,7 @@
        ]
       },
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · Por consumo de energía",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · Por consumo de energía",
        "concepto": "Período Horas de Valle",
        "unidad": "S/xwn",
        "valores": [
@@ -37666,7 +37755,7 @@
        ]
       },
       {
-       "grupo": "onificación por tg phi<0,32 por la energía reactiva inductiva en defecto del e la energía activa",
+       "grupo": "onificación por tg phi<0,32 por la energía reacilva inductiva en defecto del ' la energía activa",
        "concepto": "En Media Tensión",
        "unidad": "S/AVAH",
        "valores": [
@@ -37684,8 +37773,8 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 1 R (Pequeñas demandas uso residencial) · Subsidio del Estado Nacional (SEF) - Res ERSEPT 931/26",
-       "concepto": "Bonificación Energía - Con Sub. (*\") — S/Wh",
+       "grupo": "Tarifa 1 R (Pequeñas demandas uso residencial) · Subsidio del Estado Nacional (SEF) - Res ERSEPT 1.044/26",
+       "concepto": "Bonificación Energía - Con Sub. (*\") — S/xWh",
        "unidad": null,
        "valores": [
         -98.49
@@ -37698,9 +37787,9 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · onificación por tg phi=<0,32 por la energía reactiva inductiva en defecto del 32% de la energía activa",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · onificación por tg phi=<0,32 por la energía reactiva inductiva en defecto del 321% de la energía activa",
        "concepto": "En Baja Tensión",
-       "unidad": "S/KVAm",
+       "unidad": "S/IVA",
        "valores": [
         36.94,
         null
@@ -37713,7 +37802,7 @@
       {
        "grupo": "Recargo por tg phi>0,42 por la energía reactiva inductiva en exceso del 42% de la energía activa,",
        "concepto": "En Baja Tensión",
-       "unidad": "S/IVA",
+       "unidad": "S/AVAM",
        "valores": [
         169.34,
         169.34
@@ -37724,9 +37813,9 @@
        ]
       },
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · En Media Tensión",
-       "concepto": "SAVArn",
-       "unidad": null,
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · onificación por tg phi=<0,32 por la energía reactiva inductiva en defecto del 321% de la energía activa",
+       "concepto": "En Media Tensión",
+       "unidad": "$/AVArn",
        "valores": [
         33.0,
         null
@@ -37750,7 +37839,7 @@
        ]
       },
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · Recargo por tg phi>0,42 por la energía reactiva inductiva en exceso del 422% de la energía activa",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · Recargo por tg phi>0,42 por la energía reactiva inductiva en exceso del 42% de la energía activa",
        "concepto": "En Baja Tensión",
        "unidad": "S/IVA",
        "valores": [
@@ -37763,7 +37852,7 @@
        ]
       },
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · Servicio de suspensión y rehabilitación",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · Servicio de suspensión y rehabilitación",
        "concepto": "Tarifa 1R",
        "unidad": null,
        "valores": [
@@ -37796,7 +37885,7 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · Servicio de suspensión y rehabilitación",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · Servicio de suspensión y rehabilitación",
        "concepto": "Tarifa 1RC, T1G",
        "unidad": null,
        "valores": [
@@ -37829,7 +37918,7 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · Servicio de suspensión y rehabilitación",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · Servicio de suspensión y rehabilitación",
        "concepto": "Tarifa 2, Tarifa 5",
        "unidad": null,
        "valores": [
@@ -37875,7 +37964,7 @@
        ]
       },
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · Servicio de suspensión y rehabilitación",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · Servicio de suspensión y rehabilitación",
        "concepto": "Tarifa 4, Tarifa 6",
        "unidad": null,
        "valores": [
@@ -37909,7 +37998,7 @@
      "filas": [
       {
        "grupo": "Tarifa 4 (Potencias iguales o mayores a 300 kW) · Por consumo de energía",
-       "concepto": "Período Horas de Resto S/kWn",
+       "concepto": "Período Horas de Resto S/n",
        "unidad": null,
        "valores": [
         181.16,
@@ -37922,8 +38011,8 @@
       },
       {
        "grupo": "Tarifa 4 (Potencias iguales o mayores a 300 kW) · Por consumo de energía",
-       "concepto": "Período Horas de Valle S/n",
-       "unidad": null,
+       "concepto": "Período Horas de Valle",
+       "unidad": "S/n",
        "valores": [
         180.75,
         180.75
@@ -37955,11 +38044,11 @@
      "filas": [
       {
        "grupo": "Tarifa 4 (Potencias iguales o mayores a 300 kW) · Por consumo de energía",
-       "concepto": "Período Horas de Resto S/0",
+       "concepto": "Periodo Hora de Punta. SAM",
        "unidad": null,
        "valores": [
-        161.84,
-        161.84
+        165.02,
+        165.02
        ],
        "columnas": [
         "Referencia",
@@ -37967,8 +38056,8 @@
        ]
       },
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · importe que corresponda según el cuadro siguiente:",
-       "concepto": "Con. monof, tarifa 1RC,T1G_—— $",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · importe que corresponda según el cuadro siguiente:",
+       "concepto": "Con. monof, tarifa 1RC,T1G $",
        "unidad": null,
        "valores": [
         98689.0,
@@ -37981,8 +38070,8 @@
       },
       {
        "grupo": "Tarifa 4 (Potencias iguales o mayores a 300 kW) · Por consumo de energía",
-       "concepto": "Período Horas de Valle S/eWn",
-       "unidad": null,
+       "concepto": "Período Horas de Valle",
+       "unidad": "S/n",
        "valores": [
         161.47,
         161.47
@@ -37993,7 +38082,7 @@
        ]
       },
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · importe que corresponda según el cuadro siguiente:",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · importe que corresponda según el cuadro siguiente:",
        "concepto": "Conexión trifásica tarifa 1 R $",
        "unidad": null,
        "valores": [
@@ -38026,7 +38115,7 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · importe que corresponda según el cuadro siguiente:",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · importe que corresponda según el cuadro siguiente:",
        "concepto": "Con. tif. tarifa 1 RC, T1G $",
        "unidad": null,
        "valores": [
@@ -38059,8 +38148,8 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · importe que corresponda según el cuadro siguiente:",
-       "concepto": "Con. trif. tarifa 1 RR T1G? T2 $",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · importe que corresponda según el cuadro siguiente:",
+       "concepto": "Con. trif. tarifa 1 RRT 16? T2 $",
        "unidad": null,
        "valores": [
         399657.0,
@@ -38072,12 +38161,12 @@
        ]
       },
       {
-       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 KW, · importe que corresponda según el cuadro siguiente:",
-       "concepto": "Conexió de medició",
+       "grupo": "Tarifa 6 (Potencias iguales o mayores a 300 kW) · importe que corresponda según el cuadro siguiente:",
+       "concepto": "Conexió de medició $",
        "unidad": null,
        "valores": [
         616757.0,
-        616757.0
+        null
        ],
        "columnas": [
         "Referencia",
@@ -38091,37 +38180,14 @@
      "filas": [
       {
        "grupo": "Tarifa 1 RC (Pequeñas demandas uso residencial colectiva) · período de facturación correspondiente)",
-       "concepto": "C3 Cons.entre 301 y 1000 kWh/mes$/mes",
+       "concepto": "C3, Cons.entre 301 y 1000 kWh/mes$/mes",
        "unidad": null,
        "valores": [
         93161.0,
         85382.0
        ],
        "columnas": null
-      }
-     ]
-    },
-    {
-     "titulo": "Página 1 — transcripción por OCR",
-     "filas": [
-      {
-       "grupo": "Tarifa 4 (Potencias iguales o mayores a 300 kW) · Bonificación por tg phi<0,32 por la energía reactiva inductiva en defecto del 32% de la energía activa.",
-       "concepto": "En Baja Tensión",
-       "unidad": "S/6VAm",
-       "valores": [
-        36.94,
-        36.94
-       ],
-       "columnas": [
-        "Referencia",
-        "Aplicación"
-       ]
-      }
-     ]
-    },
-    {
-     "titulo": "Página 1 — transcripción por OCR",
-     "filas": [
+      },
       {
        "grupo": "Tarifa 1 RC (Pequeñas demandas uso residencial colectiva) · período de facturación correspondiente)",
        "concepto": "C4 Cons.entre 1001 y 1100 kWh/me$/mes",
@@ -38139,7 +38205,7 @@
      "filas": [
       {
        "grupo": "Tarifa 4 (Potencias iguales o mayores a 300 kW) · Bonificación por tg phi<0,32 por la energía reactiva inductiva en defecto del 32% de la energía activa.",
-       "concepto": "En Media Tensió",
+       "concepto": "En Media Tensión",
        "unidad": "S/KVArh",
        "valores": [
         33.0,
@@ -38158,7 +38224,7 @@
       {
        "grupo": "Tarifa 1 RC (Pequeñas demandas uso residencial colectiva) · período de facturación correspondiente)",
        "concepto": "Cargo por Energía",
-       "unidad": "S/Rwn",
+       "unidad": "S/wn",
        "valores": [
         191.38,
         null
@@ -38172,8 +38238,8 @@
      "filas": [
       {
        "grupo": "Tarifa 4 (Potencias iguales o mayores a 300 kW) · Recargo por tg phi>0,42 por la energía reactiva inductiva en exceso del 42% de la energía activa.",
-       "concepto": "En Baja Tensión",
-       "unidad": "S/VArh",
+       "concepto": "SIRVA",
+       "unidad": null,
        "valores": [
         184.72,
         184.72
@@ -38191,7 +38257,7 @@
       {
        "grupo": "Tarifa 1 RC (Pequeñas demandas uso residencial colectiva) · 'or capacidad de suministro",
        "concepto": "Cargo por Energía",
-       "unidad": "S/wh",
+       "unidad": "S/Awh",
        "valores": [
         157.06,
         null
@@ -38205,7 +38271,7 @@
      "filas": [
       {
        "grupo": "Tarifa 5 - Peaje (Medianas demandas)",
-       "concepto": "Por capacidad de sum. S/KW-mes",
+       "concepto": "or capacidad de sum. S/KN-mes",
        "unidad": null,
        "valores": [
         null,
@@ -38232,8 +38298,17 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 1 R y 1 RP (Pequeñas demandas uso residencial) · Cargo por Energía Activa Inyectada usuaris sn Sub, Nac",
-       "concepto": "Cargo por Energía Activa Inyectada usuarios con Sub. Nac. (*) $/Wh",
+       "grupo": "Tarifa 1R y 1 RP (Pequeñas demandas uso residencial) · Cargo por Energía Activa Inyectada usuaris sn Sub, Nac",
+       "concepto": "Sion",
+       "unidad": null,
+       "valores": [
+        125.97
+       ],
+       "columnas": null
+      },
+      {
+       "grupo": "Tarifa 1R y 1 RP (Pequeñas demandas uso residencial) · Cargo por Energía Activa Inyectada usuaris sn Sub, Nac",
+       "concepto": "Cargo por Energía Activa Inyectada usuarios con Sub. Nac. (*) S/Wh",
        "unidad": null,
        "valores": [
         51.22
@@ -38264,7 +38339,7 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 6 (Potencias menores a 300 KW · Por capacidad de suministro equivalente",
+       "grupo": "Tarifa 6 - Peaje (Grandes demandas) · Por capacidad de suministro equivalente",
        "concepto": "En Baja Tensión",
        "unidad": "S/KW-mes",
        "valores": [
@@ -38277,7 +38352,7 @@
        ]
       },
       {
-       "grupo": "Tarifa 6 (Potencias menores a 300 KW · Por capacidad de suministro equivalente",
+       "grupo": "Tarifa 6 - Peaje (Grandes demandas) · Por capacidad de suministro equivalente",
        "concepto": "En Media Tensión",
        "unidad": "S/KW-mes",
        "valores": [
@@ -38315,7 +38390,7 @@
       },
       {
        "grupo": "Tarifa 1 GP (Pequeñas demandas uso general con medición de Potencia)",
-       "concepto": "Por capacidad de suministro. $/kW-mes",
+       "concepto": "Por capacidad de suministro. S/KW-mes",
        "unidad": null,
        "valores": [
         37896.0,
@@ -38326,7 +38401,7 @@
       {
        "grupo": "Tarifa 1 GP (Pequeñas demandas uso general con medición de Potencia)",
        "concepto": "Cargo por Energía",
-       "unidad": "S/KWh",
+       "unidad": "S/kWh",
        "valores": [
         166.92,
         null
@@ -38339,11 +38414,11 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 6 (Potencias menores a 300 KW · Por consumo de energía:",
+       "grupo": "Tarifa 6 - Peaje (Grandes demandas) · Por consumo de energía:",
        "concepto": "Período Horas de Punta S/KWh",
        "unidad": null,
        "valores": [
-        null,
+        23.77,
         23.77
        ],
        "columnas": [
@@ -38352,7 +38427,7 @@
        ]
       },
       {
-       "grupo": "Tarifa 6 (Potencias menores a 300 KW · Por consumo de energía:",
+       "grupo": "Tarifa 6 - Peaje (Grandes demandas) · Por consumo de energía:",
        "concepto": "Período Horas de Resto S/KWh",
        "unidad": null,
        "valores": [
@@ -38370,7 +38445,7 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 4 (Potencias menores a 300 KW) Cargo por Energía Activa Inyectada",
+       "grupo": "Tarifa 4 (Potencias menores a 300 kW) Cargo por Energía Activa Inyectada · Período Horas de Punta",
        "concepto": "Período Horas de Resto",
        "unidad": "S/Wn",
        "valores": [
@@ -38384,8 +38459,8 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 6 (Potencias menores a 300 KW · Por consumo de energía:",
-       "concepto": "Período Horas de Valle S/0nn",
+       "grupo": "Tarifa 6 - Peaje (Grandes demandas) · Período Horas de Vall",
+       "concepto": "sen",
        "unidad": null,
        "valores": [
         23.28,
@@ -38407,7 +38482,7 @@
        "unidad": null,
        "valores": [
         54523.0,
-        54523.0
+        null
        ],
        "columnas": null
       },
@@ -38427,8 +38502,8 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 6 (Potencias menores a 300 KW · Período Horas de Punta",
-       "concepto": "0)",
+       "grupo": "Tarifa 6 - Peaje (Grandes demandas) · En Media Tensión",
+       "concepto": "Período Horas de Punta 0)",
        "unidad": null,
        "valores": [
         null,
@@ -38455,7 +38530,7 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 4 (Potencias menores a 300 KW) Cargo por Energía Activa Inyectada · En Media Tensión",
+       "grupo": "Tarifa 4 (Potencias menores a 300 kW) Cargo por Energía Activa Inyectada · En Media Tensión",
        "concepto": "Período Horas de Resto",
        "unidad": "S/n",
        "valores": [
@@ -38464,7 +38539,7 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 2 (Medianas demandas) · Tarita 3 (Alumbrado público)",
+       "grupo": "Tarifa 3 (Alumbrado público)",
        "concepto": "Cargo por Energía",
        "unidad": "S/Wh",
        "valores": [
@@ -38483,7 +38558,7 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 2 (Medianas demandas) · Tarita 4 (Grandes demantas)",
+       "grupo": "Tarifa 4 (Grandes demawmlas)",
        "concepto": "Cargo Fijo sin derecho a consumo — $/mes",
        "unidad": null,
        "valores": [
@@ -38507,9 +38582,9 @@
      "titulo": "Página 1 — transcripción por OCR",
      "filas": [
       {
-       "grupo": "Tarifa 6 (Potencias menores a 300 KW · En Media Tensión",
-       "concepto": "SAA",
-       "unidad": null,
+       "grupo": "Tarifa 6 - Peaje (Grandes demandas) · Bonificación por tg phi<0,32 por la energía reactiva inductiva en defecto del 32% de la energía activa.",
+       "concepto": "En Media Tensión",
+       "unidad": "S/IVA",
        "valores": [
         30.26,
         30.26
@@ -38527,7 +38602,7 @@
       {
        "grupo": "Tarifa 4 (Potencias iguales o mayores a 300 KW) Cargo por Energía Activa Inyectada · En Media Tensión",
        "concepto": "Período Horas de Punta",
-       "unidad": "S/RWn",
+       "unidad": "S/Wn",
        "valores": [
         141.58
        ],
@@ -38545,7 +38620,7 @@
       {
        "grupo": "Tarifa 4 (Potencias menores a 300 KW · Por capacidad de suministro equivalente",
        "concepto": "En Baja Tensión",
-       "unidad": "S/0W-mes",
+       "unidad": "$/kW-mes",
        "valores": [
         51105.0,
         46913.0
@@ -38555,16 +38630,16 @@
       {
        "grupo": "Tarifa 4 (Potencias menores a 300 KW · Por capacidad de suministro equivalente",
        "concepto": "En Media Tensión",
-       "unidad": "$/KW-mes",
+       "unidad": "S/KW-mes",
        "valores": [
         49106.0,
-        null
+        45333.0
        ],
        "columnas": null
       },
       {
        "grupo": "Tarifa 1 R (Peu. ddas. uso res.)",
-       "concepto": "Bonificación Energía - Con Sub. — S/KWh",
+       "concepto": "Bonificación Energía - Con Sub. — S/KMWh",
        "unidad": null,
        "valores": [
         81.93
@@ -38572,16 +38647,7 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 1 R Descuentos Valores Destinados a Inv. Obligatorias de Distribución Tarita 1 RP (Pequeñas demandas uso residencial con medición de Potencia) | Tarifa 1 G (Pequeñas demandas uso general) · actual, y adecuándose al período de facturación correspondiente)",
-       "concepto": "03 Consumo entre 276 y 500 KWh/mes — $/mes",
-       "unidad": null,
-       "valores": [
-        -3348.0
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "Tarifa 4 (Potencias iguales o mayores a 300 KW) Cargo por Energía Activa Inyectada · Cargos por Disponibilidad de Red",
+       "grupo": "Tarifa 4 (Potencias iguales o mayores a 300 KW) Cargo por Energía Activa Inyectada · bomica pebribi pelle dede cluyendo el",
        "concepto": "C2 Consumo entre 151 y 300 kWh/mes — $/mes",
        "unidad": null,
        "valores": [
@@ -38599,11 +38665,20 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 4 (Potencias iguales o mayores a 300 KW) Cargo por Energía Activa Inyectada · Cargos por Disponibilidad de Red",
-       "concepto": "03. Consumo entre 301 y 1000 kWh/mes $/mes",
+       "grupo": "Tarifa 4 (Potencias iguales o mayores a 300 KW) Cargo por Energía Activa Inyectada · bomica pebribi pelle dede cluyendo el",
+       "concepto": "C3. Consumo entre 301 y 1000 kWh/mes $/mes",
        "unidad": null,
        "valores": [
         7779.0
+       ],
+       "columnas": null
+      },
+      {
+       "grupo": "Tarifa 1 AP (Pequeñas demandas uso residencial con medición de Potencia) [yaya y pp (Pequeñas demandas uso residencial con medición de Potencia). | Tarita 1R (Pex. dem. uso residenc.)[ Wgenla:",
+       "concepto": "Bonil. Capacidad de suministro — $/kW-mes",
+       "unidad": null,
+       "valores": [
+        -11630.0
        ],
        "columnas": null
       },
@@ -38617,8 +38692,8 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 1 AP (Poqueñas demandas uso residencial con medición de Potencia) | raya y pp (Pequeñas demandas uso residencial con medición de Potencia) | Tarita 1R (Pex. dem. uso residenc.)[_ Wgenla:",
-       "concepto": "Bonificación Energía - Sin Sub. —— S/RMh",
+       "grupo": "Tarifa 1 AP (Pequeñas demandas uso residencial con medición de Potencia) [yaya y pp (Pequeñas demandas uso residencial con medición de Potencia). | Tarita 1R (Pex. dem. uso residenc.)[ Wgenla:",
+       "concepto": "Bonificación Energía - Sin Sub. S/kWh",
        "unidad": null,
        "valores": [
         -157.06
@@ -38635,7 +38710,7 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 1 AP (Poqueñas demandas uso residencial con medición de Potencia) | raya y pp (Pequeñas demandas uso residencial con medición de Potencia) | Tarita 1R (Pex. dem. uso residenc.)[_ Wgenla:",
+       "grupo": "Tarifa 1 AP (Pequeñas demandas uso residencial con medición de Potencia) [yaya y pp (Pequeñas demandas uso residencial con medición de Potencia). | Tarita 1R (Pex. dem. uso residenc.)[ Wgenla:",
        "concepto": "Bonificación Energía - Con Sub. — S/kWh",
        "unidad": null,
        "valores": [
@@ -38644,7 +38719,7 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 4 (Potencias iguales o mayores a 300 KW) Cargo por Energía Activa Inyectada · Cargos por Disponibilidad de Red",
+       "grupo": "Tarifa 4 (Potencias iguales o mayores a 300 KW) Cargo por Energía Activa Inyectada · bomica pebribi pelle dede cluyendo el",
        "concepto": "Por capacidad de suministro",
        "unidad": "S/kW-mes",
        "valores": [
@@ -38653,8 +38728,8 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 6 (Potencias menores a 300 KW · En Media Tensión",
-       "concepto": "os precios no incluyen impuestos. | C2 Consumo entre 151 y 275 KWh/mes — $/mes",
+       "grupo": "Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | actual, y adecuándose al período de facturación correspondiente) · (**) Tope según resoluciones SEN N* 300/26 y N? 304/26.",
+       "concepto": "os precios no incluyen impuestos. _ | (2 Consumo entre 151 y 275 KWh/mes — $/mes",
        "unidad": null,
        "valores": [
         1173.0
@@ -38662,8 +38737,8 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 6 (Potencias menores a 300 KW · (aplicable según consumo promedio de los últimos 12 meses, Incluyendo el | Tariga 1 GP (Pequeñas demandas uso general con medición de Potencia)",
-       "concepto": "03. Consumo entre 276 y 500 KWh/mes — $/mes",
+       "grupo": "Tarifa 6 - Peaje (Grandes demandas) · (aplicable según consumo promedio de los últimos 12 meses, incluyendo el Tarifa 1 6P (Pequeñas demandas uso general con medición de Potencia)",
+       "concepto": "03 Consumo entre 276 y 500 KWh/mes — $/mes",
        "unidad": null,
        "valores": [
         3348.0
@@ -38671,8 +38746,8 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 6 (Potencias menores a 300 KW · (aplicable según consumo promedio de los últimos 12 meses, Incluyendo el | Tariga 1 GP (Pequeñas demandas uso general con medición de Potencia)",
-       "concepto": "CA Consumo >500 kWh/mes",
+       "grupo": "Tarifa 6 - Peaje (Grandes demandas) · (aplicable según consumo promedio de los últimos 12 meses, incluyendo el Tarifa 1 6P (Pequeñas demandas uso general con medición de Potencia)",
+       "concepto": "C4 Consumo >500 kWhymes",
        "unidad": "$/mes",
        "valores": [
         7004.0
@@ -38698,17 +38773,26 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 4 y Tarifa 6 (Grandes demandas) · tual y adecuániose alneríodo de fasturació",
+       "grupo": "Tarifa 4 y Tarifa 6 (Grandes demandas) · Por capacidad de suministro equivalente",
        "concepto": "En Baja Tensión",
-       "unidad": "S/KWames",
+       "unidad": "S/kW-mes",
        "valores": [
         4192.0
        ],
        "columnas": null
       },
       {
-       "grupo": "Tarifa 1 RC (Pequeñas demandas uso residencial colectiva) · aclual, yallecuándose al periodo de facturación correspontiente",
-       "concepto": "C2 — Consumo entre 151 y 300 KWh/mes — $/mes",
+       "grupo": "Tarifa 4 y Tarifa 6 (Grandes demandas) · Por capacidad de suministro equivalente",
+       "concepto": "En Media Tensión",
+       "unidad": "S/kW-mes",
+       "valores": [
+        3773.0
+       ],
+       "columnas": null
+      },
+      {
+       "grupo": "Tarifa 1 RC (Pequeñas demandas uso residencial colectiva) · (aplicable según consumo promedio de los últimos 12 meses, incluyendo el",
+       "concepto": "151 kWh, $",
        "unidad": null,
        "valores": [
         2564.0
@@ -38716,8 +38800,8 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | — actual, y adecuándose al período de facturación correspondiente) · actual, y adecuándose al período de facturación correspondiente)",
-       "concepto": "C4_ Consumo >500 KWh/mes",
+       "grupo": "Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | actual, y adecuándose al período de facturación correspondiente) · actual, y adecuándose al período de facturación correspondiente)",
+       "concepto": "C4_ Consumo >500 KWhvmes",
        "unidad": "$/mes",
        "valores": [
         28172.0
@@ -38725,8 +38809,8 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 1 RC (Pequeñas demandas uso residencial colectiva) · aclual, yallecuándose al periodo de facturación correspontiente",
-       "concepto": "64 Consumo >1000 kWivmes",
+       "grupo": "Tarifa 1 RC (Pequeñas demandas uso residencial colectiva) · 62. Consumo entre 151 y 300 KWhvmes $/mes",
+       "concepto": "64 Consumo >1000 KWivmes",
        "unidad": "$/mes",
        "valores": [
         25648.0
@@ -38743,9 +38827,9 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 6 (Potencias menores a 300 KW · Período Horas de Resto",
-       "concepto": "Son",
-       "unidad": null,
+       "grupo": "Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | actual, y adecuándose al período de facturación correspondiente) · Por consumo de energía:",
+       "concepto": "Período Horas de Resto",
+       "unidad": "S/n",
        "valores": [
         166.22
        ],
@@ -38761,7 +38845,7 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | — actual, y adecuándose al período de facturación correspondiente) · Período Horas de Resto",
+       "grupo": "Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | actual, y adecuándose al período de facturación correspondiente) · Por consumo de energía:",
        "concepto": "Período Horas de Valle",
        "unidad": "S/n",
        "valores": [
@@ -38789,7 +38873,7 @@
       },
       {
        "grupo": "Tarifa 1 G (Pequeñas demandas uso general) · el actual, y adecuándose al período de facturación correspondiente)",
-       "concepto": "C4 Cons, entre 1001 y 1100 kWh/mes $/mes",
+       "concepto": "C4 Cons, entre 1001 y 1100 kWh/mes — $/mes",
        "unidad": null,
        "valores": [
         -185743.0
@@ -38797,7 +38881,7 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | — actual, y adecuándose al período de facturación correspondiente) · En Media Tensión",
+       "grupo": "Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | actual, y adecuándose al período de facturación correspondiente) · En Media Tensión",
        "concepto": "Período Horas de Resto",
        "unidad": "S/KWh",
        "valores": [
@@ -38842,7 +38926,7 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 1 GP (Pequeñas demandas uso general con medición de Potencia) · Taria 2 (Medianas demandas)",
+       "grupo": "Tarifa 2 (Medianas demandas)",
        "concepto": "Por capacidad de suministro S/KW-mes",
        "unidad": null,
        "valores": [
@@ -38851,36 +38935,18 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 1 GP (Pequeñas demandas uso general con medición de Potencia) Tarita 4 (Potencias iguales o mayores a 300 kW",
-       "concepto": "Por capacidad de suministro",
-       "unidad": "$/KW-mes",
-       "valores": [
-        -35273.0
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "Tarifa 4 (Potencias iguales o mayores a 300 KW. · Por capacidad de suministro equivalente",
-       "concepto": "En Baja Tensión",
-       "unidad": "S/KW-mes",
-       "valores": [
-        -6345.0
-       ],
-       "columnas": null
-      },
-      {
        "grupo": "Tarifa 4 (Grandes demandas)",
-       "concepto": "En Media Tensión S/kW-mes",
-       "unidad": null,
+       "concepto": "En Media Tensión",
+       "unidad": "S/kW-mes",
        "valores": [
         -3773.0
        ],
        "columnas": null
       },
       {
-       "grupo": "Tarifa 1 GP (Pequeñas demandas uso general con medición de Potencia) Tarita 4 (Potencias iguales o mayores a 300 kW · argo Fijo sin derecho a consumo ¿mes",
+       "grupo": "Tarifa 1 GP (Pequeñas demandas uso general con medición de Potencia) Tarita 4 (Potencias iguales o mayores a 300 KW · dl Ijo sin derecho a consumo mes",
        "concepto": "Cargo por Energía",
-       "unidad": "S/xWh",
+       "unidad": "S/aWh",
        "valores": [
         -166.8
        ],
@@ -38896,11 +38962,29 @@
        "columnas": null
       },
       {
-       "grupo": "Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | — actual, y adecuándose al período de facturación correspondiente) · aroco Horas de Hasto",
+       "grupo": "Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | actual, y adecuándose al período de facturación correspondiente) · poco oras de Coso",
        "concepto": "Período Horas de Valle",
        "unidad": "S/KWh",
        "valores": [
         -180.75
+       ],
+       "columnas": null
+      },
+      {
+       "grupo": "Tarifa 4 (Grandes demandas)",
+       "concepto": "Cargo Fijo sin derecho a consumo $/mes",
+       "unidad": null,
+       "valores": [
+        -214123.0
+       ],
+       "columnas": null
+      },
+      {
+       "grupo": "Tarifa 4 (Potencias iguales o mayores a 300 KW. · En Media Tensión",
+       "concepto": "Período Horas de Punta S/n",
+       "unidad": null,
+       "valores": [
+        -75.66
        ],
        "columnas": null
       },
@@ -38926,10 +39010,10 @@
     }
    ],
    "intentos": [
-    "primary: OK https://www.edetsa.com/info/pwa/blog/GetFile?fileId=gUDk5szwrI0= (sin fecha, 44 tablas)",
+    "primary: OK https://www.edetsa.com/info/pwa/blog/GetFile?fileId=gUDk5szwrI0= (sin fecha, 42 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-11T10:36:07+00:00",
+   "verificado": "2026-12-12T10:13:05+00:00",
    "oficiales": {
     "links": [
      "https://www.edetsa.com/info/pwa/institucional/costos-del-servicio",
@@ -39019,53 +39103,43 @@
       "categoria": "",
       "condicion": "",
       "tension": null,
-      "concepto": "Período Horas de Punta S/RWh",
+      "concepto": "Período Horas de Punta S/ewh",
       "unidad": "",
       "tramo": "",
       "valor": 169.34
      },
      {
+      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 kW)",
+      "categoria": "Por capacidad de suministro equivalente",
+      "condicion": "",
+      "tension": null,
+      "concepto": "En Baja Tensión",
+      "unidad": "$/kW-mes",
+      "tramo": "Referencia",
+      "valor": 43225.0
+     },
+     {
+      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 kW)",
+      "categoria": "Por capacidad de suministro equivalente",
+      "condicion": "",
+      "tension": null,
+      "concepto": "En Baja Tensión",
+      "unidad": "$/kW-mes",
+      "tramo": "Aplicación",
+      "valor": 39033.0
+     },
+     {
       "seccion": "Transcripción por OCR — Por consumo de energía:",
       "categoria": "",
       "condicion": "",
       "tension": null,
-      "concepto": "Período Horas de Resto S/RWh",
+      "concepto": "Período Horas de Resto S/Wh",
       "unidad": "",
       "tramo": "",
       "valor": 166.22
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 KW,",
-      "categoria": "Por capacidad de suministro equivalente",
-      "condicion": "",
-      "tension": null,
-      "concepto": "En Media Tensión —— S/KW-mes",
-      "unidad": "",
-      "tramo": "Referencia",
-      "valor": 38127.0
-     },
-     {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 KW,",
-      "categoria": "Por capacidad de suministro equivalente",
-      "condicion": "",
-      "tension": null,
-      "concepto": "En Media Tensión —— S/KW-mes",
-      "unidad": "",
-      "tramo": "Aplicación",
-      "valor": 34354.0
-     },
-     {
-      "seccion": "Transcripción por OCR — Por consumo de energía:",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Período Horas de Valle S/xwh",
-      "unidad": "",
-      "tramo": "",
-      "valor": 165.85
-     },
-     {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 KW,",
+      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 kW)",
       "categoria": "Por consumo de energía",
       "condicion": "",
       "tension": null,
@@ -39075,7 +39149,7 @@
       "valor": 25.93
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 KW,",
+      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 kW)",
       "categoria": "Por consumo de energía",
       "condicion": "",
       "tension": null,
@@ -39099,17 +39173,17 @@
       "categoria": "onsumo > mes mes",
       "condicion": "",
       "tension": null,
-      "concepto": "caro de Eliencia Energética — S/kWh",
+      "concepto": "cano de Eltiencia Energética — S/kWh",
       "unidad": "",
       "tramo": "",
       "valor": 24.86
      },
      {
       "seccion": "Transcripción por OCR — Tarifa 1 R (Pequeñas demandas uso residencial)",
-      "categoria": "Subsidio del Estado Nacional (SEF) - Res ERSEPT 931/26",
+      "categoria": "Subsidio del Estado Nacional (SEF) - Res ERSEPT 1.044/26",
       "condicion": "",
       "tension": null,
-      "concepto": "Bonificación Energía - Con Sub. (*\") — S/Wh",
+      "concepto": "Bonificación Energía - Con Sub. (*\") — S/xWh",
       "unidad": "",
       "tramo": "",
       "valor": -98.49
@@ -39135,7 +39209,7 @@
       "valor": 151.28
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 KW,",
+      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 kW)",
       "categoria": "Servicio de suspensión y rehabilitación",
       "condicion": "",
       "tension": null,
@@ -39145,7 +39219,7 @@
       "valor": 15448.0
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 KW,",
+      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 kW)",
       "categoria": "Servicio de suspensión y rehabilitación",
       "condicion": "",
       "tension": null,
@@ -39155,7 +39229,7 @@
       "valor": 42595.0
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 KW,",
+      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 kW)",
       "categoria": "Servicio de suspensión y rehabilitación",
       "condicion": "",
       "tension": null,
@@ -39175,7 +39249,7 @@
       "valor": 184.72
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 KW,",
+      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 kW)",
       "categoria": "Servicio de suspensión y rehabilitación",
       "condicion": "",
       "tension": null,
@@ -39189,7 +39263,7 @@
       "categoria": "Por consumo de energía",
       "condicion": "",
       "tension": null,
-      "concepto": "Período Horas de Resto S/kWn",
+      "concepto": "Período Horas de Resto S/n",
       "unidad": "",
       "tramo": "",
       "valor": 181.16
@@ -39199,7 +39273,7 @@
       "categoria": "Por consumo de energía",
       "condicion": "",
       "tension": null,
-      "concepto": "Período Horas de Valle S/n",
+      "concepto": "Período Horas de Valle",
       "unidad": "",
       "tramo": "",
       "valor": 180.75
@@ -39209,23 +39283,23 @@
       "categoria": "Por consumo de energía",
       "condicion": "",
       "tension": null,
-      "concepto": "Período Horas de Resto S/0",
+      "concepto": "Periodo Hora de Punta. SAM",
       "unidad": "",
       "tramo": "",
-      "valor": 161.84
+      "valor": 165.02
      },
      {
       "seccion": "Transcripción por OCR — Tarifa 4 (Potencias iguales o mayores a 300 kW)",
       "categoria": "Por consumo de energía",
       "condicion": "",
       "tension": null,
-      "concepto": "Período Horas de Valle S/eWn",
+      "concepto": "Período Horas de Valle",
       "unidad": "",
       "tramo": "",
       "valor": 161.47
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 KW,",
+      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 kW)",
       "categoria": "importe que corresponda según el cuadro siguiente:",
       "condicion": "",
       "tension": null,
@@ -39235,7 +39309,7 @@
       "valor": 171643.0
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 KW,",
+      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 kW)",
       "categoria": "importe que corresponda según el cuadro siguiente:",
       "condicion": "",
       "tension": null,
@@ -39245,41 +39319,21 @@
       "valor": 197339.0
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 KW,",
+      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 kW)",
       "categoria": "importe que corresponda según el cuadro siguiente:",
       "condicion": "",
       "tension": null,
-      "concepto": "Con. trif. tarifa 1 RR T1G? T2 $",
+      "concepto": "Con. trif. tarifa 1 RRT 16? T2 $",
       "unidad": "",
       "tramo": "",
       "valor": 399657.0
-     },
-     {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias iguales o mayores a 300 KW,",
-      "categoria": "importe que corresponda según el cuadro siguiente:",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Conexió de medició",
-      "unidad": "",
-      "tramo": "",
-      "valor": 616757.0
-     },
-     {
-      "seccion": "Transcripción por OCR — Tarifa 4 (Potencias iguales o mayores a 300 kW)",
-      "categoria": "Bonificación por tg phi<0,32 por la energía reactiva inductiva en defecto del 32% de la energía activa.",
-      "condicion": "",
-      "tension": null,
-      "concepto": "En Baja Tensión",
-      "unidad": "",
-      "tramo": "",
-      "valor": 36.94
      },
      {
       "seccion": "Transcripción por OCR — Tarifa 4 (Potencias iguales o mayores a 300 kW)",
       "categoria": "Recargo por tg phi>0,42 por la energía reactiva inductiva en exceso del 42% de la energía activa.",
       "condicion": "",
       "tension": null,
-      "concepto": "En Baja Tensión",
+      "concepto": "SIRVA",
       "unidad": "",
       "tramo": "",
       "valor": 184.72
@@ -39295,11 +39349,21 @@
       "valor": 21.64
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 1 R y 1 RP (Pequeñas demandas uso residencial)",
+      "seccion": "Transcripción por OCR — Tarifa 1R y 1 RP (Pequeñas demandas uso residencial)",
       "categoria": "Cargo por Energía Activa Inyectada usuaris sn Sub, Nac",
       "condicion": "",
       "tension": null,
-      "concepto": "Cargo por Energía Activa Inyectada usuarios con Sub. Nac. (*) $/Wh",
+      "concepto": "Sion",
+      "unidad": "",
+      "tramo": "",
+      "valor": 125.97
+     },
+     {
+      "seccion": "Transcripción por OCR — Tarifa 1R y 1 RP (Pequeñas demandas uso residencial)",
+      "categoria": "Cargo por Energía Activa Inyectada usuaris sn Sub, Nac",
+      "condicion": "",
+      "tension": null,
+      "concepto": "Cargo por Energía Activa Inyectada usuarios con Sub. Nac. (*) S/Wh",
       "unidad": "",
       "tramo": "",
       "valor": 51.22
@@ -39345,7 +39409,17 @@
       "valor": 10907.0
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias menores a 300 KW",
+      "seccion": "Transcripción por OCR — Tarifa 6 - Peaje (Grandes demandas)",
+      "categoria": "Por consumo de energía:",
+      "condicion": "",
+      "tension": null,
+      "concepto": "Período Horas de Punta S/KWh",
+      "unidad": "",
+      "tramo": "",
+      "valor": 23.77
+     },
+     {
+      "seccion": "Transcripción por OCR — Tarifa 6 - Peaje (Grandes demandas)",
       "categoria": "Por consumo de energía:",
       "condicion": "",
       "tension": null,
@@ -39355,8 +39429,8 @@
       "valor": 23.33
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 4 (Potencias menores a 300 KW) Cargo por Energía Activa Inyectada",
-      "categoria": "",
+      "seccion": "Transcripción por OCR — Tarifa 4 (Potencias menores a 300 kW) Cargo por Energía Activa Inyectada",
+      "categoria": "Período Horas de Punta",
       "condicion": "",
       "tension": null,
       "concepto": "Período Horas de Resto",
@@ -39365,27 +39439,17 @@
       "valor": 134.84
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias menores a 300 KW",
-      "categoria": "Por consumo de energía:",
+      "seccion": "Transcripción por OCR — Tarifa 6 - Peaje (Grandes demandas)",
+      "categoria": "Período Horas de Vall",
       "condicion": "",
       "tension": null,
-      "concepto": "Período Horas de Valle S/0nn",
+      "concepto": "sen",
       "unidad": "",
       "tramo": "",
       "valor": 23.28
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 2 (Medianas demandas)",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Cargo Fijo sin derecho a consumo — $/mes",
-      "unidad": "",
-      "tramo": "",
-      "valor": 54523.0
-     },
-     {
-      "seccion": "Transcripción por OCR — Tarifa 4 (Potencias menores a 300 KW) Cargo por Energía Activa Inyectada",
+      "seccion": "Transcripción por OCR — Tarifa 4 (Potencias menores a 300 kW) Cargo por Energía Activa Inyectada",
       "categoria": "En Media Tensión",
       "condicion": "",
       "tension": null,
@@ -39405,8 +39469,8 @@
       "valor": 149.32
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 2 (Medianas demandas)",
-      "categoria": "Tarita 4 (Grandes demantas)",
+      "seccion": "Transcripción por OCR — Tarifa 4 (Grandes demawmlas)",
+      "categoria": "",
       "condicion": "",
       "tension": null,
       "concepto": "Cargo Fijo sin derecho a consumo — $/mes",
@@ -39425,11 +39489,11 @@
       "valor": 148.92
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias menores a 300 KW",
-      "categoria": "En Media Tensión",
+      "seccion": "Transcripción por OCR — Tarifa 6 - Peaje (Grandes demandas)",
+      "categoria": "Bonificación por tg phi<0,32 por la energía reactiva inductiva en defecto del 32% de la energía activa.",
       "condicion": "",
       "tension": null,
-      "concepto": "SAA",
+      "concepto": "En Media Tensión",
       "unidad": "",
       "tramo": "",
       "valor": 30.26
@@ -39459,24 +39523,14 @@
       "categoria": "",
       "condicion": "",
       "tension": null,
-      "concepto": "Bonificación Energía - Con Sub. — S/KWh",
+      "concepto": "Bonificación Energía - Con Sub. — S/KMWh",
       "unidad": "",
       "tramo": "",
       "valor": 81.93
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 1 R Descuentos Valores Destinados a Inv. Obligatorias de Distribución Tarita 1 RP (Pequeñas demandas uso residencial con medición de Potencia) | Tarifa 1 G (Pequeñas demandas uso general)",
-      "categoria": "actual, y adecuándose al período de facturación correspondiente)",
-      "condicion": "",
-      "tension": null,
-      "concepto": "03 Consumo entre 276 y 500 KWh/mes — $/mes",
-      "unidad": "",
-      "tramo": "",
-      "valor": -3348.0
-     },
-     {
       "seccion": "Transcripción por OCR — Tarifa 4 (Potencias iguales o mayores a 300 KW) Cargo por Energía Activa Inyectada",
-      "categoria": "Cargos por Disponibilidad de Red",
+      "categoria": "bomica pebribi pelle dede cluyendo el",
       "condicion": "",
       "tension": null,
       "concepto": "C2 Consumo entre 151 y 300 kWh/mes — $/mes",
@@ -39496,13 +39550,23 @@
      },
      {
       "seccion": "Transcripción por OCR — Tarifa 4 (Potencias iguales o mayores a 300 KW) Cargo por Energía Activa Inyectada",
-      "categoria": "Cargos por Disponibilidad de Red",
+      "categoria": "bomica pebribi pelle dede cluyendo el",
       "condicion": "",
       "tension": null,
-      "concepto": "03. Consumo entre 301 y 1000 kWh/mes $/mes",
+      "concepto": "C3. Consumo entre 301 y 1000 kWh/mes $/mes",
       "unidad": "",
       "tramo": "",
       "valor": 7779.0
+     },
+     {
+      "seccion": "Transcripción por OCR — Tarifa 1 AP (Pequeñas demandas uso residencial con medición de Potencia) [yaya y pp (Pequeñas demandas uso residencial con medición de Potencia). | Tarita 1R (Pex. dem. uso residenc.)[ Wgenla:",
+      "categoria": "",
+      "condicion": "",
+      "tension": null,
+      "concepto": "Bonil. Capacidad de suministro — $/kW-mes",
+      "unidad": "",
+      "tramo": "",
+      "valor": -11630.0
      },
      {
       "seccion": "Transcripción por OCR — Tarifa 1 R Descuentos Valores Destinados a Inv. Obligatorias de Distribución Tarita 1 RP (Pequeñas demandas uso residencial con medición de Potencia) | Tarifa 1 G (Pequeñas demandas uso general)",
@@ -39515,11 +39579,11 @@
       "valor": -4908.0
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 1 AP (Poqueñas demandas uso residencial con medición de Potencia) | raya y pp (Pequeñas demandas uso residencial con medición de Potencia) | Tarita 1R (Pex. dem. uso residenc.)[_ Wgenla:",
+      "seccion": "Transcripción por OCR — Tarifa 1 AP (Pequeñas demandas uso residencial con medición de Potencia) [yaya y pp (Pequeñas demandas uso residencial con medición de Potencia). | Tarita 1R (Pex. dem. uso residenc.)[ Wgenla:",
       "categoria": "",
       "condicion": "",
       "tension": null,
-      "concepto": "Bonificación Energía - Sin Sub. —— S/RMh",
+      "concepto": "Bonificación Energía - Sin Sub. S/kWh",
       "unidad": "",
       "tramo": "",
       "valor": -157.06
@@ -39535,7 +39599,7 @@
       "valor": -14321.0
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 1 AP (Poqueñas demandas uso residencial con medición de Potencia) | raya y pp (Pequeñas demandas uso residencial con medición de Potencia) | Tarita 1R (Pex. dem. uso residenc.)[_ Wgenla:",
+      "seccion": "Transcripción por OCR — Tarifa 1 AP (Pequeñas demandas uso residencial con medición de Potencia) [yaya y pp (Pequeñas demandas uso residencial con medición de Potencia). | Tarita 1R (Pex. dem. uso residenc.)[ Wgenla:",
       "categoria": "",
       "condicion": "",
       "tension": null,
@@ -39546,7 +39610,7 @@
      },
      {
       "seccion": "Transcripción por OCR — Tarifa 4 (Potencias iguales o mayores a 300 KW) Cargo por Energía Activa Inyectada",
-      "categoria": "Cargos por Disponibilidad de Red",
+      "categoria": "bomica pebribi pelle dede cluyendo el",
       "condicion": "",
       "tension": null,
       "concepto": "Por capacidad de suministro",
@@ -39555,31 +39619,31 @@
       "valor": 2623.0
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias menores a 300 KW",
-      "categoria": "En Media Tensión",
+      "seccion": "Transcripción por OCR — Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | actual, y adecuándose al período de facturación correspondiente)",
+      "categoria": "(**) Tope según resoluciones SEN N* 300/26 y N? 304/26.",
       "condicion": "",
       "tension": null,
-      "concepto": "os precios no incluyen impuestos. | C2 Consumo entre 151 y 275 KWh/mes — $/mes",
+      "concepto": "os precios no incluyen impuestos. _ | (2 Consumo entre 151 y 275 KWh/mes — $/mes",
       "unidad": "",
       "tramo": "",
       "valor": 1173.0
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias menores a 300 KW",
-      "categoria": "(aplicable según consumo promedio de los últimos 12 meses, Incluyendo el | Tariga 1 GP (Pequeñas demandas uso general con medición de Potencia)",
+      "seccion": "Transcripción por OCR — Tarifa 6 - Peaje (Grandes demandas)",
+      "categoria": "(aplicable según consumo promedio de los últimos 12 meses, incluyendo el Tarifa 1 6P (Pequeñas demandas uso general con medición de Potencia)",
       "condicion": "",
       "tension": null,
-      "concepto": "03. Consumo entre 276 y 500 KWh/mes — $/mes",
+      "concepto": "03 Consumo entre 276 y 500 KWh/mes — $/mes",
       "unidad": "",
       "tramo": "",
       "valor": 3348.0
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias menores a 300 KW",
-      "categoria": "(aplicable según consumo promedio de los últimos 12 meses, Incluyendo el | Tariga 1 GP (Pequeñas demandas uso general con medición de Potencia)",
+      "seccion": "Transcripción por OCR — Tarifa 6 - Peaje (Grandes demandas)",
+      "categoria": "(aplicable según consumo promedio de los últimos 12 meses, incluyendo el Tarifa 1 6P (Pequeñas demandas uso general con medición de Potencia)",
       "condicion": "",
       "tension": null,
-      "concepto": "CA Consumo >500 kWh/mes",
+      "concepto": "C4 Consumo >500 kWhymes",
       "unidad": "$/mes",
       "tramo": "",
       "valor": 7004.0
@@ -39606,40 +39670,50 @@
      },
      {
       "seccion": "Transcripción por OCR — Tarifa 4 y Tarifa 6 (Grandes demandas)",
-      "categoria": "tual y adecuániose alneríodo de fasturació",
+      "categoria": "Por capacidad de suministro equivalente",
       "condicion": "",
       "tension": null,
       "concepto": "En Baja Tensión",
-      "unidad": "",
+      "unidad": "$/kW-mes",
       "tramo": "",
       "valor": 4192.0
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 1 RC (Pequeñas demandas uso residencial colectiva)",
-      "categoria": "aclual, yallecuándose al periodo de facturación correspontiente",
+      "seccion": "Transcripción por OCR — Tarifa 4 y Tarifa 6 (Grandes demandas)",
+      "categoria": "Por capacidad de suministro equivalente",
       "condicion": "",
       "tension": null,
-      "concepto": "C2 — Consumo entre 151 y 300 KWh/mes — $/mes",
+      "concepto": "En Media Tensión",
+      "unidad": "$/kW-mes",
+      "tramo": "",
+      "valor": 3773.0
+     },
+     {
+      "seccion": "Transcripción por OCR — Tarifa 1 RC (Pequeñas demandas uso residencial colectiva)",
+      "categoria": "(aplicable según consumo promedio de los últimos 12 meses, incluyendo el",
+      "condicion": "",
+      "tension": null,
+      "concepto": "151 kWh, $",
       "unidad": "",
       "tramo": "",
       "valor": 2564.0
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | — actual, y adecuándose al período de facturación correspondiente)",
+      "seccion": "Transcripción por OCR — Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | actual, y adecuándose al período de facturación correspondiente)",
       "categoria": "actual, y adecuándose al período de facturación correspondiente)",
       "condicion": "",
       "tension": null,
-      "concepto": "C4_ Consumo >500 KWh/mes",
+      "concepto": "C4_ Consumo >500 KWhvmes",
       "unidad": "$/mes",
       "tramo": "",
       "valor": 28172.0
      },
      {
       "seccion": "Transcripción por OCR — Tarifa 1 RC (Pequeñas demandas uso residencial colectiva)",
-      "categoria": "aclual, yallecuándose al periodo de facturación correspontiente",
+      "categoria": "62. Consumo entre 151 y 300 KWhvmes $/mes",
       "condicion": "",
       "tension": null,
-      "concepto": "64 Consumo >1000 kWivmes",
+      "concepto": "64 Consumo >1000 KWivmes",
       "unidad": "$/mes",
       "tramo": "",
       "valor": 25648.0
@@ -39655,11 +39729,11 @@
       "valor": -169.34
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 6 (Potencias menores a 300 KW",
-      "categoria": "Período Horas de Resto",
+      "seccion": "Transcripción por OCR — Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | actual, y adecuándose al período de facturación correspondiente)",
+      "categoria": "Por consumo de energía:",
       "condicion": "",
       "tension": null,
-      "concepto": "Son",
+      "concepto": "Período Horas de Resto",
       "unidad": "",
       "tramo": "",
       "valor": 166.22
@@ -39675,8 +39749,8 @@
       "valor": -7762.0
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | — actual, y adecuándose al período de facturación correspondiente)",
-      "categoria": "Período Horas de Resto",
+      "seccion": "Transcripción por OCR — Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | actual, y adecuándose al período de facturación correspondiente)",
+      "categoria": "Por consumo de energía:",
       "condicion": "",
       "tension": null,
       "concepto": "Período Horas de Valle",
@@ -39709,13 +39783,13 @@
       "categoria": "el actual, y adecuándose al período de facturación correspondiente)",
       "condicion": "",
       "tension": null,
-      "concepto": "C4 Cons, entre 1001 y 1100 kWh/mes $/mes",
+      "concepto": "C4 Cons, entre 1001 y 1100 kWh/mes — $/mes",
       "unidad": "",
       "tramo": "",
       "valor": -185743.0
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | — actual, y adecuándose al período de facturación correspondiente)",
+      "seccion": "Transcripción por OCR — Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | actual, y adecuándose al período de facturación correspondiente)",
       "categoria": "En Media Tensión",
       "condicion": "",
       "tension": null,
@@ -39765,8 +39839,8 @@
       "valor": -73.53
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 1 GP (Pequeñas demandas uso general con medición de Potencia)",
-      "categoria": "Taria 2 (Medianas demandas)",
+      "seccion": "Transcripción por OCR — Tarifa 2 (Medianas demandas)",
+      "categoria": "",
       "condicion": "",
       "tension": null,
       "concepto": "Por capacidad de suministro S/KW-mes",
@@ -39775,38 +39849,18 @@
       "valor": 3724.0
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 1 GP (Pequeñas demandas uso general con medición de Potencia) Tarita 4 (Potencias iguales o mayores a 300 kW",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Por capacidad de suministro",
-      "unidad": "$/kW-mes",
-      "tramo": "",
-      "valor": -35273.0
-     },
-     {
-      "seccion": "Transcripción por OCR — Tarifa 4 (Potencias iguales o mayores a 300 KW.",
-      "categoria": "Por capacidad de suministro equivalente",
-      "condicion": "",
-      "tension": null,
-      "concepto": "En Baja Tensión",
-      "unidad": "$/kW-mes",
-      "tramo": "",
-      "valor": -6345.0
-     },
-     {
       "seccion": "Transcripción por OCR — Tarifa 4 (Grandes demandas)",
       "categoria": "",
       "condicion": "",
       "tension": null,
-      "concepto": "En Media Tensión S/kW-mes",
-      "unidad": "",
+      "concepto": "En Media Tensión",
+      "unidad": "$/kW-mes",
       "tramo": "",
       "valor": -3773.0
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 1 GP (Pequeñas demandas uso general con medición de Potencia) Tarita 4 (Potencias iguales o mayores a 300 kW",
-      "categoria": "argo Fijo sin derecho a consumo ¿mes",
+      "seccion": "Transcripción por OCR — Tarifa 1 GP (Pequeñas demandas uso general con medición de Potencia) Tarita 4 (Potencias iguales o mayores a 300 KW",
+      "categoria": "dl Ijo sin derecho a consumo mes",
       "condicion": "",
       "tension": null,
       "concepto": "Cargo por Energía",
@@ -39825,14 +39879,34 @@
       "valor": -82.56
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | — actual, y adecuándose al período de facturación correspondiente)",
-      "categoria": "aroco Horas de Hasto",
+      "seccion": "Transcripción por OCR — Tarifa 1 RP Descuentos Valores Destinados a Inv. Obligatorias de Distribución | actual, y adecuándose al período de facturación correspondiente)",
+      "categoria": "poco oras de Coso",
       "condicion": "",
       "tension": null,
       "concepto": "Período Horas de Valle",
       "unidad": "$/kWh",
       "tramo": "",
       "valor": -180.75
+     },
+     {
+      "seccion": "Transcripción por OCR — Tarifa 4 (Grandes demandas)",
+      "categoria": "",
+      "condicion": "",
+      "tension": null,
+      "concepto": "Cargo Fijo sin derecho a consumo $/mes",
+      "unidad": "",
+      "tramo": "",
+      "valor": -214123.0
+     },
+     {
+      "seccion": "Transcripción por OCR — Tarifa 4 (Potencias iguales o mayores a 300 KW.",
+      "categoria": "En Media Tensión",
+      "condicion": "",
+      "tension": null,
+      "concepto": "Período Horas de Punta S/n",
+      "unidad": "",
+      "tramo": "",
+      "valor": -75.66
      },
      {
       "seccion": "Transcripción por OCR — Tarifa 4 (Potencias menores a 300 kW)",
