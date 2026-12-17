@@ -52622,5 +52622,212 @@
     ]
    }
   ]
+ },
+ {
+  "id": "epe",
+  "detectado": "2026-12-17T09:40:16+00:00",
+  "sha256": "b574c647b7c408df548dda8a20bd6efeb36075e31d47bbfe42af10aff3b7ab8f",
+  "url": "https://epe.santafe.gov.ar/institucional-api/download/906e6a53-e5c7-4255-a7bd-670de467372d",
+  "titulo": "Cuadro Tarifario Diciembre 2026 (CUT_Residencial_Diciembre_2026.pdf)",
+  "vigencia": "Consumos registrados desde el 1 de DICIEMBRE de 2026",
+  "tablas": [
+   {
+    "titulo": "Residencial sin subsidio (valores mensuales, facturación bimestral) — Primeros 75 kWh/mes…",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Residencial hasta 20 kW: 1AA Urbano / 1NA Servicio Oficial Nacional / 1OA Servicio Oficial Provincial / 1PA Servicio Oficial Municipal",
+      "unidad": "$/mes; $/kWh",
+      "valores": [
+       4088.68426,
+       252.25167,
+       276.01117,
+       375.78459,
+       452.48722
+      ],
+      "columnas": [
+       "Cuota de Servicio ($/mes)",
+       "Primeros 75 kWh/mes ($/kWh)",
+       "Siguientes 75 kWh/mes ($/kWh)",
+       "Siguientes 150 kWh/mes ($/kWh)",
+       "Excedente de 300 kWh/mes ($/kWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "1BA Rural",
+      "unidad": "$/mes; $/kWh",
+      "valores": [
+       5724.15796,
+       272.38414,
+       313.33773,
+       465.46271,
+       512.6668
+      ],
+      "columnas": [
+       "Cuota de Servicio ($/mes)",
+       "Primeros 75 kWh/mes ($/kWh)",
+       "Siguientes 75 kWh/mes ($/kWh)",
+       "Siguientes 150 kWh/mes ($/kWh)",
+       "Excedente de 300 kWh/mes ($/kWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "1CA Rural - Nocturno",
+      "unidad": "$/mes; $/kWh",
+      "valores": [
+       0.0,
+       211.98671,
+       232.46351,
+       308.526,
+       332.12804
+      ],
+      "columnas": [
+       "Cuota de Servicio ($/mes)",
+       "Primeros 75 kWh/mes ($/kWh)",
+       "Siguientes 75 kWh/mes ($/kWh)",
+       "Siguientes 150 kWh/mes ($/kWh)",
+       "Excedente de 300 kWh/mes ($/kWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "Jubilados y Pensionados Hasta 120 kWh/mes: 1DA Urbano / 1EA Rural",
+      "unidad": "$/mes; $/kWh",
+      "valores": [
+       4088.68426,
+       172.14808,
+       192.89352
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Residencial sin subsidio (valores mensuales, facturación bimestral) — Primeros 150 kWh/mes…",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Residencial 1QA",
+      "unidad": "$/mes; $/kWh",
+      "valores": [
+       4088.68426,
+       252.25167,
+       276.01117,
+       375.78459,
+       452.48722
+      ],
+      "columnas": [
+       "Cuota de Servicio ($/mes)",
+       "Primeros 150 kWh/mes ($/kWh)",
+       "Siguientes 150 kWh/mes ($/kWh)",
+       "Siguientes 200 kWh/mes ($/kWh)",
+       "Excedente de 500 kWh/mes ($/kWh)"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Residencial con subsidio — Localidades MUY CÁLIDAS - Zonas Bioambientales Ia y Ib - Norma IRAM 11603:2012.",
+    "zona": "I",
+    "limite": 300,
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "1AB / 1NB Urbano / Servicio Oficial",
+      "unidad": "$/mes; $/kWh",
+      "valores": [
+       4088.68426,
+       147.09327,
+       170.85277,
+       270.62619,
+       270.62619,
+       4088.68426,
+       214.7996,
+       347.32882,
+       452.48722
+      ],
+      "columnas": [
+       "Hasta 300 kWh/mes: Cuota de Servicio ($/mes)",
+       "Hasta 300 kWh/mes: Primeros 75 kWh/mes ($/kWh)",
+       "Hasta 300 kWh/mes: Siguientes 75 kWh/mes ($/kWh)",
+       "Hasta 300 kWh/mes: Siguientes 50 kWh/mes ($/kWh)",
+       "Hasta 300 kWh/mes: Excedente de 200 kWh/mes ($/kWh)",
+       "Mayor a 300 kWh/mes: Cuota de Servicio ($/mes)",
+       "Mayor a 300 kWh/mes: Primeros 300 kWh/mes ($/kWh)",
+       "Mayor a 300 kWh/mes: Siguientes 200 kWh/mes ($/kWh)",
+       "Mayor a 300 kWh/mes: Excedente de 500 kWh/mes ($/kWh)"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Residencial con subsidio — Localidades CÁLIDAS - Zonas Bioambientales IIa y IIb - Norma IRAM 11603:2012.",
+    "zona": "II",
+    "limite": 300,
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "1AC / 1NC Urbano / Servicio Oficial",
+      "unidad": "$/mes; $/kWh",
+      "valores": [
+       4088.68426,
+       147.09327,
+       170.85277,
+       270.62619,
+       270.62619,
+       4088.68426,
+       214.7996,
+       347.32882,
+       452.48722
+      ],
+      "columnas": [
+       "Hasta 300 kWh/mes: Cuota de Servicio ($/mes)",
+       "Hasta 300 kWh/mes: Primeros 75 kWh/mes ($/kWh)",
+       "Hasta 300 kWh/mes: Siguientes 75 kWh/mes ($/kWh)",
+       "Hasta 300 kWh/mes: Siguientes 50 kWh/mes ($/kWh)",
+       "Hasta 300 kWh/mes: Excedente de 200 kWh/mes ($/kWh)",
+       "Mayor a 300 kWh/mes: Cuota de Servicio ($/mes)",
+       "Mayor a 300 kWh/mes: Primeros 300 kWh/mes ($/kWh)",
+       "Mayor a 300 kWh/mes: Siguientes 70 kWh/mes ($/kWh)",
+       "Mayor a 300 kWh/mes: Excedente de 370 kWh/mes ($/kWh)"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Residencial con subsidio — Localidades TEMPLADAS CÁLIDAS - Zonas Bioambientales IIIa y IIIb - Norma IRAM 11603:2012.",
+    "zona": "III",
+    "limite": 200,
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "1AD / 1ND Urbano / Servicio Oficial",
+      "unidad": "$/mes; $/kWh",
+      "valores": [
+       4088.68426,
+       147.09327,
+       170.85277,
+       270.62619,
+       4088.68426,
+       186.88631,
+       270.62619,
+       452.48722
+      ],
+      "columnas": [
+       "Hasta 200 kWh/mes: Cuota de Servicio ($/mes)",
+       "Hasta 200 kWh/mes: Primeros 75 kWh/mes ($/kWh)",
+       "Hasta 200 kWh/mes: Siguientes 75 kWh/mes ($/kWh)",
+       "Hasta 200 kWh/mes: Excedente de 150 kWh/mes ($/kWh)",
+       "Mayor a 200 kWh/mes: Cuota de Servicio ($/mes)",
+       "Mayor a 200 kWh/mes: Primeros 200 kWh/mes ($/kWh)",
+       "Mayor a 200 kWh/mes: Siguientes 100 kWh/mes ($/kWh)",
+       "Mayor a 200 kWh/mes: Excedente de 300 kWh/mes ($/kWh)"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
