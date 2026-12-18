@@ -52829,5 +52829,5635 @@
     ]
    }
   ]
+ },
+ {
+  "id": "edes",
+  "detectado": "2026-12-18T15:37:24+00:00",
+  "sha256": "22bda57c3e6c951a2f89b301f447520d1ea7a099ad066a3577f75f0721487787",
+  "url": "https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202611/IF-2026-40763382-GDEBA-GMOCEBA.pdf",
+  "titulo": "Cuadro tarifario EDES S.A. (OCEBA), consumos desde el 1 de Noviembre de 2026",
+  "vigencia": "Consumos desde el 1 de Noviembre de 2026",
+  "tablas": [
+   {
+    "titulo": "T1R - Residencial (categoría según consumo mensual)",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R1",
+      "unidad": "$/mes",
+      "valores": [
+       5923.42
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R1 (consumo en kWH-Mes ≤ 100)",
+      "unidad": "$/kWh",
+      "valores": [
+       230.5992
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R2",
+      "unidad": "$/mes",
+      "valores": [
+       9086.97
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R2 ( 100 < consumo en kWH-Mes ≤ 200)",
+      "unidad": "$/kWh",
+      "valores": [
+       244.6715
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R3",
+      "unidad": "$/mes",
+      "valores": [
+       12409.44
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R3 ( 200 < consumo en kWH-Mes ≤ 400)",
+      "unidad": "$/kWh",
+      "valores": [
+       257.1585
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R4",
+      "unidad": "$/mes",
+      "valores": [
+       15414.64
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R4 ( 400 < consumo en kWH-Mes ≤ 500)",
+      "unidad": "$/kWh",
+      "valores": [
+       265.4356
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R5",
+      "unidad": "$/mes",
+      "valores": [
+       24748.92
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R5 ( 500 < consumo en kWH-Mes ≤ 700)",
+      "unidad": "$/kWh",
+      "valores": [
+       279.981
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R6",
+      "unidad": "$/mes",
+      "valores": [
+       40093.86
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R6 ( 700 < consumo en kWH-Mes ≤ 1400)",
+      "unidad": "$/kWh",
+      "valores": [
+       296.6621
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R7",
+      "unidad": "$/mes",
+      "valores": [
+       48952.64
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R7 (consumo en kWH-Mes > 1400)",
+      "unidad": "$/kWh",
+      "valores": [
+       319.302
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T2 - Medianas demandas (de 10 kW a menos de 50 kW)",
+    "filas": [
+     {
+      "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       65032.13
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       18803.38
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       13121.1
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       167.3031
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA FUERA DE PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       164.741
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       98535.32
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       12979.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       10625.81
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       163.6127
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA FUERA DE PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       161.1787
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T3BT - Grandes demandas (50 kW o más), baja tensión",
+    "filas": [
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       63076.55
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       26488.21
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       16415.92
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       53293.82
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       12698.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       5442.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       120.0028
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       116.4626
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       115.7868
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       149.7464
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       145.1061
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       144.2213
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       120.0028
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       116.4626
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       115.7868
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       149.7464
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       145.1061
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       144.2213
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       149.7464
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       145.1061
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       144.2213
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       149.7464
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       145.1061
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       144.2213
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       165.0861
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       159.8787
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       158.8852
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       163.0885
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       158.4479
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       157.5648
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       179.0139
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       173.8731
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       172.8727
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T3MT - Grandes demandas (50 kW o más), media tensión",
+    "filas": [
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       91893.8
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       19044.74
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       13225.02
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       80748.63
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       9209.25
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       3946.82
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       117.0759
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       113.6221
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       112.9627
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       146.094
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       141.5669
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       140.7037
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       117.0759
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       113.6221
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       112.9627
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       146.094
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       141.5669
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       140.7037
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       146.094
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       141.5669
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       140.7037
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       146.094
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       141.5669
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       140.7037
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       161.0596
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       155.9792
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       155.0099
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       159.4072
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       154.8753
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       154.0025
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       174.9432
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       169.9407
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       168.9701
+      ],
+      "columnas": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "edea",
+  "detectado": "2026-12-18T15:37:24+00:00",
+  "sha256": "88116a476614d9479e28fa356eed85634a18924ae5cc20b968fd3d77d7836261",
+  "url": "https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202611/IF-2026-40761345-GDEBA-GMOCEBA.pdf",
+  "titulo": "Cuadro tarifario EDEA S.A. (OCEBA), consumos desde el 1 de Noviembre de 2026",
+  "vigencia": "Consumos desde el 1 de Noviembre de 2026",
+  "tablas": [
+   {
+    "titulo": "T1R - Residencial (categoría según consumo mensual)",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R1",
+      "unidad": "$/mes",
+      "valores": [
+       4235.94
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R1 (consumo en kWH-Mes ≤ 100)",
+      "unidad": "$/kWh",
+      "valores": [
+       212.1737
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R2",
+      "unidad": "$/mes",
+      "valores": [
+       6513.17
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R2 ( 100 < consumo en kWH-Mes ≤ 200)",
+      "unidad": "$/kWh",
+      "valores": [
+       221.3733
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R3",
+      "unidad": "$/mes",
+      "valores": [
+       8904.03
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R3 ( 200 < consumo en kWH-Mes ≤ 400)",
+      "unidad": "$/kWh",
+      "valores": [
+       228.5318
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R4",
+      "unidad": "$/mes",
+      "valores": [
+       11067.04
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R4 ( 400 < consumo en kWH-Mes ≤ 500)",
+      "unidad": "$/kWh",
+      "valores": [
+       233.8367
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R5",
+      "unidad": "$/mes",
+      "valores": [
+       17783.83
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R5 ( 500 < consumo en kWH-Mes ≤ 700)",
+      "unidad": "$/kWh",
+      "valores": [
+       244.3486
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R6",
+      "unidad": "$/mes",
+      "valores": [
+       28826.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R6 ( 700 < consumo en kWH-Mes ≤ 1400)",
+      "unidad": "$/kWh",
+      "valores": [
+       255.4606
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R7",
+      "unidad": "$/mes",
+      "valores": [
+       35201.81
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R7 (consumo en kWH-Mes > 1400)",
+      "unidad": "$/kWh",
+      "valores": [
+       273.6446
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T2 - Medianas demandas (de 10 kW a menos de 50 kW)",
+    "filas": [
+     {
+      "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       44256.98
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       15096.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       10118.69
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       166.9926
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA FUERA DE PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       162.0764
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       67055.96
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       11760.41
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       8691.4
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       163.3425
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA FUERA DE PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       160.0233
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T3BT - Grandes demandas (50 kW o más), baja tensión",
+    "filas": [
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       42925.93
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       20293.98
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       12348.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       36268.45
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       11030.68
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       4727.44
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       120.8469
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       117.2925
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       116.614
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       150.7094
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       146.0505
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       145.1622
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       120.8469
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       117.2925
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       116.614
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       150.7094
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       146.0505
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       145.1622
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       150.7094
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       146.0505
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       145.1622
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios Finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       150.7094
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios Finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       146.0505
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios Finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       145.1622
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       166.1105
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       160.8822
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       159.8848
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       162.432
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       157.7766
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       156.8897
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       178.743
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       173.0696
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       172.0759
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T3MT - Grandes demandas (50 kW o más), media tensión",
+    "filas": [
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       62537.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       16447.35
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       10701.53
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       54952.26
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       8981.63
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       3849.27
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       117.9083
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       114.4406
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       113.7786
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       147.0424
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       142.4972
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       141.6305
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       117.9083
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       114.4406
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       113.7786
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       147.0424
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       142.4972
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       141.6305
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       147.0424
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       142.4972
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       141.6305
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       147.0424
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       142.4972
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       141.6305
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       162.0679
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       156.9672
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       155.994
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       158.632
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       154.0775
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       153.2174
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       174.2874
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       169.2515
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       168.2794
+      ],
+      "columnas": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "edelap",
+  "detectado": "2026-12-18T15:37:24+00:00",
+  "sha256": "5d8325f46dafd0e7658176787bb5ac7da2ae4cabfc040d0d9a0ebbe2be0fd658",
+  "url": "https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202611/IF-2026-40760799-GDEBA-GMOCEBA.pdf",
+  "titulo": "Cuadro tarifario EDELAP S.A. (OCEBA), consumos desde el 1 de Noviembre de 2026",
+  "vigencia": "Consumos desde el 1 de Noviembre de 2026",
+  "tablas": [
+   {
+    "titulo": "Página 1 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "Tarifa 1 -R1",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       5723.37
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 -R1",
+      "concepto": "Cargo Variable",
+      "unidad": "$/kwh",
+      "valores": [
+       176.786
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - R2",
+      "concepto": "Cargo Fijo 151-325",
+      "unidad": "$/mes",
+      "valores": [
+       17655.5
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - R2",
+      "concepto": "Cargo Variable 151-325",
+      "unidad": "$/kwh",
+      "valores": [
+       167.4955
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - R2",
+      "concepto": "Cargo Fijo 326-400",
+      "unidad": "$/mes",
+      "valores": [
+       20296.65
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - R2",
+      "concepto": "Cargo Variable 326-400",
+      "unidad": "$/kwh",
+      "valores": [
+       168.9573
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - R2",
+      "concepto": "Cargo Fijo 401-450",
+      "unidad": "$/mes",
+      "valores": [
+       24832.84
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - R2",
+      "concepto": "Cargo Variable 401-450",
+      "unidad": "$/kwh",
+      "valores": [
+       177.4209
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - R2",
+      "concepto": "Cargo Fijo 451-500",
+      "unidad": "$/mes",
+      "valores": [
+       28131.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - R2",
+      "concepto": "Cargo Variable 451-500",
+      "unidad": "$/kwh",
+      "valores": [
+       181.9633
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - R2",
+      "concepto": "Cargo Fijo 501-600",
+      "unidad": "$/mes",
+      "valores": [
+       42191.95
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - R2",
+      "concepto": "Cargo Variable 501-600",
+      "unidad": "$/kwh",
+      "valores": [
+       195.3683
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - R2",
+      "concepto": "Cargo Fijo 601-700",
+      "unidad": "$/mes",
+      "valores": [
+       55594.1
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - R2",
+      "concepto": "Cargo Variable 601-700",
+      "unidad": "$/kwh",
+      "valores": [
+       207.4145
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - R2",
+      "concepto": "Cargo Fijo 701-1400",
+      "unidad": "$/mes",
+      "valores": [
+       75985.05
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - R2",
+      "concepto": "Cargo Variable 701-1400",
+      "unidad": "$/kwh",
+      "valores": [
+       212.9171
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - R2",
+      "concepto": "Cargo Fijo +1400",
+      "unidad": "$/mes",
+      "valores": [
+       89954.11
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - R2",
+      "concepto": "Cargo Variable +1400",
+      "unidad": "$/kwh",
+      "valores": [
+       214.0563
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - G1",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       16717.59
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - G1",
+      "concepto": "Cargo Variable",
+      "unidad": "$/kwh",
+      "valores": [
+       272.4398
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - G2",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       122023.43
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - G2",
+      "concepto": "Cargo Variable",
+      "unidad": "$/kwh",
+      "valores": [
+       256.6324
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - G3",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       336382.56
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - G3",
+      "concepto": "Cargo Variable",
+      "unidad": "$/kwh",
+      "valores": [
+       243.2766
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 1 - AP",
+      "concepto": "Cargo Variable",
+      "unidad": "$/kwh",
+      "valores": [
+       242.49
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 2",
+      "concepto": "Cargo por Potencia",
+      "unidad": "$/kW-mes",
+      "valores": [
+       25841.91
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 2",
+      "concepto": "Cargo Variable",
+      "unidad": "$/kwh",
+      "valores": [
+       239.6518
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT < 300 kW",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       25737.73
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT < 300 kW",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       13092.6
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT < 300 kW",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       177.4593
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT < 300 kW",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       172.3074
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT < 300 kW",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       171.325
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT < 300 kW",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       20626.21
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT < 300 kW",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       9736.58
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT < 300 kW",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       161.3886
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT < 300 kW",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       156.7345
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT < 300 kW",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       155.8471
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT < 300 kW",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       11336.91
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT < 300 kW",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       2463.64
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT < 300 kW",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       144.4494
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT < 300 kW",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       139.9745
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT < 300 kW",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       139.1213
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT >= 300 kW",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       25737.73
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT >= 300 kW",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       13092.6
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT >= 300 kW",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       195.7989
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT >= 300 kW",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       190.1163
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT >= 300 kW",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       189.0133
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT >= 300 kW",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       20626.21
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT >= 300 kW",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       9736.58
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT >= 300 kW",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       178.0824
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT >= 300 kW",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       172.9585
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT >= 300 kW",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       171.9621
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT >= 300 kW",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       11336.91
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT >= 300 kW",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       2463.64
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT >= 300 kW",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       159.2423
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT >= 300 kW",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       154.2206
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT >= 300 kW",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       153.2625
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 4 - Residencial",
+      "concepto": "Cargo Fijo 0-325",
+      "unidad": "$/mes",
+      "valores": [
+       22604.31
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 4 - Residencial",
+      "concepto": "Cargo Variable 0-325",
+      "unidad": "$/kwh",
+      "valores": [
+       139.4316
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 4 - Residencial",
+      "concepto": "Cargo Fijo 326-500",
+      "unidad": "$/mes",
+      "valores": [
+       34688.84
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 2 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 326-500",
+      "unidad": "$/kwh",
+      "valores": [
+       151.5193
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo 501-700",
+      "unidad": "$/mes",
+      "valores": [
+       59821.57
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable 501-700",
+      "unidad": "$/kwh",
+      "valores": [
+       166.0901
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo +700",
+      "unidad": "$/mes",
+      "valores": [
+       81368.66
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable +700",
+      "unidad": "$/kwh",
+      "valores": [
+       167.4657
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 4 - No Residencial",
+      "concepto": "Cargo Fijo 0-325",
+      "unidad": "$/mes",
+      "valores": [
+       22604.31
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 4 - No Residencial",
+      "concepto": "Cargo Variable 0-325",
+      "unidad": "$/kwh",
+      "valores": [
+       168.0602
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 4 - No Residencial",
+      "concepto": "Cargo Fijo 326-500",
+      "unidad": "$/mes",
+      "valores": [
+       34688.84
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 4 - No Residencial",
+      "concepto": "Cargo Variable 326-500",
+      "unidad": "$/kwh",
+      "valores": [
+       181.8928
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 4 - No Residencial",
+      "concepto": "Cargo Fijo 501-700",
+      "unidad": "$/mes",
+      "valores": [
+       59821.57
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 4 - No Residencial",
+      "concepto": "Cargo Variable 501-700",
+      "unidad": "$/kwh",
+      "valores": [
+       198.1483
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 4 - No Residencial",
+      "concepto": "Cargo Fijo +700",
+      "unidad": "$/mes",
+      "valores": [
+       81368.66
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 4 - No Residencial",
+      "concepto": "Cargo Variable +700",
+      "unidad": "$/kwh",
+      "valores": [
+       199.4057
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       25737.73
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       13092.6
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       133.281
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       129.3505
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       128.6001
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       20626.21
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       120.4014
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       116.8507
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       116.1729
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       11336.91
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       115.7662
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       112.3522
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       111.7004
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       25737.73
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       13092.6
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       133.281
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       129.3505
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       128.6001
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       20626.21
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       9736.58
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       120.4014
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       116.8507
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       116.1729
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       11336.91
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       115.7662
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       112.3522
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       111.7004
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       25737.73
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       13092.6
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       166.3039
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       161.152
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       160.1696
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       20626.21
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       9736.58
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       150.2332
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       145.5791
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       144.6917
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       11336.91
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas otros prestadores",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       2463.64
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 3 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       144.4494
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       139.9745
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       139.1213
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT Otros prestadores (T1AP)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       25737.73
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT Otros prestadores (T1AP)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       13092.6
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       166.3039
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       161.152
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       160.1696
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT Otros prestadores (T1AP)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       20626.21
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT Otros prestadores (T1AP)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       9736.58
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       150.2332
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       145.5791
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       144.6917
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT—_ Otros prestadores (T1AP)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       11336.91
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT—_ Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       144.4494
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT—_ Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       139.9745
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT—_ Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       139.1213
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       25737.73
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       13092.6
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       166.3039
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       161.152
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       160.1696
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       20626.21
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       9736.58
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       150.2332
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       145.5791
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       144.6917
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT—_ Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       11336.91
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT—_ Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       144.4494
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT—_ Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       139.9745
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT—_ Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       139.1213
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       25737.73
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       13092.6
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       183.3349
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       177.5533
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - BT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       176.4503
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       20626.21
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       9736.58
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       165.6184
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       160.3955
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - MT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       159.3991
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/IKW-mes",
+      "valores": [
+       11336.91
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/kwh",
+      "valores": [
+       159.2423
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/kwh",
+      "valores": [
+       154.2206
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 - AT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/kwh",
+      "valores": [
+       153.2625
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas Servicio de Peaje",
+      "concepto": "Cargo por Potencia",
+      "unidad": "$/MW-mes",
+      "valores": [
+       17751240.77
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas Servicio de Peaje",
+      "concepto": "Cargo Variable",
+      "unidad": "$/MWh",
+      "valores": [
+       102725.1
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas Servicio de Peaje",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       17647058.76
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas Servicio de Peaje",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       13092595.34
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas Servicio de Peaje",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       36944.27
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas Servicio de Peaje",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       36145.36
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas Servicio de Peaje",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       12535543.66
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas Servicio de Peaje",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       9736580.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas Servicio de Peaje",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       20873.55
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas Servicio de Peaje",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       20572.49
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas Servicio de Peaje",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       20515.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas Servicio de Peaje",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       3246245.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas Servicio de Peaje",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       2463635.76
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas Servicio de Peaje",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       3934.42
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas Servicio de Peaje",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       3812.54
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifas Servicio de Peaje",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       3789.3
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 4 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "Tarifa 5 - Grandes demandas - BT >= 300 kW",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       17647058.76
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - Grandes demandas - BT >= 300 kW",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       13092595.34
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - Grandes demandas - BT >= 300 kW",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       40893.88
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - Grandes demandas - BT >= 300 kW",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       40096.33
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - Grandes demandas - BT >= 300 kW",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       39925.28
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - Grandes demandas - MT >= 300 kW",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       12535543.66
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - Grandes demandas - MT >= 300 kW",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       9736580.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - Grandes demandas - MT >= 300 kW",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       23177.38
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - Grandes demandas - MT >= 300 kW",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       22938.53
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - Grandes demandas - MT >= 300 kW",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       22874.07
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - Grandes demandas - AT >= 300 kW",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       3246245.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - Grandes demandas - AT >= 300 kW",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       2463635.76
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - Grandes demandas - AT >= 300 kW",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       4337.34
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - Grandes demandas - AT >= 300 kW",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       4200.56
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - Grandes demandas - AT >= 300 kW",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       4174.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (Residencial)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       17647058.76
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (Residencial)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       13092595.34
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (Residencial)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       20667.99
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (Residencial)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       20058.48
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (Residencial)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       19942.12
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (Residencial)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       12535543.66
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (Residencial)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       9736580.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (Residencial)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       7788.42
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (Residencial)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       7558.74
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (Residencial)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       7514.89
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT—_ Otros prestadores (Residencial)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       3246245.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT—_ Otros prestadores (Residencial)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       2463635.76
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT—_ Otros prestadores (Residencial)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       3153.16
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT—_ Otros prestadores (Residencial)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       3060.18
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT—_ Otros prestadores (Residencial)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       3042.42
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (T4 R)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       17647058.76
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (T4 R)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       13092595.34
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (T4 R)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       20667.99
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (T4 R)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       20058.48
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (T4 R)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       19942.12
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (T4 R)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       12535543.66
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (T4 R)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       9736580.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (T4 R)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       7788.42
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (T4 R)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       7558.74
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (T4 R)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       7514.89
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT— Otros prestadores (T4 R)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       3246245.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT— Otros prestadores (T4 R)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       2463635.76
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT— Otros prestadores (T4 R)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       3153.16
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT— Otros prestadores (T4 R)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       3060.18
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT— Otros prestadores (T4 R)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       3042.42
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (T4 NR)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       17647058.76
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (T4 NR)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       13092595.34
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (T4 NR)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       25788.87
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (T4 NR)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       24989.96
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (T4 NR)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       24837.63
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (T4 NR)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       12535543.66
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (T4 NR)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       9736580.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (T4 NR)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       9718.15
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (T4 NR)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       9417.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (T4 NR)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       9359.69
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT—_ Otros prestadores (T4 NR)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       3246245.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT—_ Otros prestadores (T4 NR)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       2463635.76
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT—_ Otros prestadores (T4 NR)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       3934.42
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT—_ Otros prestadores (T4 NR)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       3812.54
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT—_ Otros prestadores (T4 NR)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       3789.3
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (T1AP)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       17647058.76
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (T1AP)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       13092595.34
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       25788.87
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       24989.96
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       24837.63
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (T1AP)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       12535543.66
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (T1AP)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       9736580.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       9718.15
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       9417.09
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 5 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       9359.69
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT— Otros prestadores (T1AP)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       3246245.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT— Otros prestadores (T1AP)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       2463635.76
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT— Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       3934.42
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT— Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       3812.54
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT— Otros prestadores (T1AP)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       3789.3
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       17647058.76
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       13092595.34
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       25788.87
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       24989.96
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       24837.63
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       12535543.66
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       9736580.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       9718.15
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       9417.09
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       9359.69
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT—_ Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       3246245.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT—_ Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       2463635.76
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT—_ Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       3934.42
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT—_ Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       3812.54
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT—_ Otros prestadores (No Residencial < 300 kW)",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       3789.3
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       17647058.76
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       13092595.34
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       28429.88
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       27533.33
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - BT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       27362.28
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       12535543.66
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       9736580.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       10713.38
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       10375.53
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - MT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       10311.07
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Pot. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       3246245.23
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Pot. F. Pico",
+      "unidad": "$/MW-mes",
+      "valores": [
+       2463635.76
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Pico",
+      "unidad": "$/MWh",
+      "valores": [
+       4337.34
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Resto",
+      "unidad": "$/MWh",
+      "valores": [
+       4200.56
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW",
+      "concepto": "Cargo Variable Valle",
+      "unidad": "$/MWh",
+      "valores": [
+       4174.46
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · Servicio de rehabilitación",
+      "concepto": "Tarifa 1 - R1",
+      "unidad": null,
+      "valores": [
+       6182.13
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · Servicio de rehabilitación",
+      "concepto": "Tarifa 1 - G y AP",
+      "unidad": null,
+      "valores": [
+       37429.78
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · Servicio de rehabilitación",
+      "concepto": "Tarifa 2 y Tarifa 3",
+      "unidad": null,
+      "valores": [
+       82271.01
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · Conexiones domiciliarias",
+      "concepto": "Aéreas monofásicas",
+      "unidad": null,
+      "valores": [
+       44798.67
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · Conexiones domiciliarias",
+      "concepto": "Subterráneas",
+      "unidad": null,
+      "valores": [
+       100308.13
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · Conexiones domiciliarias",
+      "concepto": "Aéreas trifásicas",
+      "unidad": null,
+      "valores": [
+       61111.97
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · Conexiones domiciliarias",
+      "concepto": "Subterráneas Trifásicas",
+      "unidad": null,
+      "valores": [
+       153356.38
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · Conexiones domiciliarias",
+      "concepto": "Aéreas monofásicas",
+      "unidad": null,
+      "valores": [
+       56503.91
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · Conexiones domiciliarias",
+      "concepto": "Subterráneas",
+      "unidad": null,
+      "valores": [
+       181799.61
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · Conexiones domiciliarias",
+      "concepto": "Aéreas trifásicas",
+      "unidad": null,
+      "valores": [
+       99549.49
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · Conexiones domiciliarias",
+      "concepto": "Subterráneas Trifásicas",
+      "unidad": null,
+      "valores": [
+       187954.16
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · CARGOS POR CONTRASTE DE MEDIDORES DE ENERGÍA",
+      "concepto": "Pequeñas in situ",
+      "unidad": null,
+      "valores": [
+       6734.81
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · CARGOS POR CONTRASTE DE MEDIDORES DE ENERGÍA",
+      "concepto": "Pequeñas en Laboratorio",
+      "unidad": null,
+      "valores": [
+       8418.82
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · CARGOS POR CONTRASTE DE MEDIDORES DE ENERGÍA",
+      "concepto": "Pequeñas in situ",
+      "unidad": null,
+      "valores": [
+       10101.6
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · CARGOS POR CONTRASTE DE MEDIDORES DE ENERGÍA",
+      "concepto": "Pequeñas en Laboratorio",
+      "unidad": null,
+      "valores": [
+       15153.36
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · CARGOS POR CONTRASTE DE MEDIDORES DE ENERGÍA",
+      "concepto": "Medianas y grandes demandas in situ",
+      "unidad": null,
+      "valores": [
+       37414.88
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · CARGOS POR CONTRASTE DE MEDIDORES DE ENERGÍA",
+      "concepto": "Medianas y grandes demandas en Laboratorio",
+      "unidad": null,
+      "valores": [
+       50510.51
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · COSTO DE LA ENERGÍA NO SUMINISTRADA",
+      "concepto": "CENS T1",
+      "unidad": "$/kWh",
+      "valores": [
+       1767.86
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · COSTO DE LA ENERGÍA NO SUMINISTRADA",
+      "concepto": "CENS T2 y T3",
+      "unidad": "$/kWh",
+      "valores": [
+       8163.13
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · RECARGOS POR BAJO COSENO DE Fl",
+      "concepto": "SUMINISTROS EN BAJA TENSIÓN",
+      "unidad": "$/kvarh",
+      "valores": [
+       30.193
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · RECARGOS POR BAJO COSENO DE Fl",
+      "concepto": "SUMINISTROS EN BAJA TENSIÓN",
+      "unidad": "$/kvarh",
+      "valores": [
+       30.193
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW · RECARGOS POR BAJO COSENO DE Fl",
+      "concepto": "SUMINISTROS EN BAJA TENSIÓN",
+      "unidad": "$/kvarh",
+      "valores": [
+       30.193
+      ],
+      "columnas": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eden",
+  "detectado": "2026-12-18T15:37:24+00:00",
+  "sha256": "74d9e7d7eb3c5917ee0a75acf8ea7f0d66a9ce56f13ad09e2d65058086613b63",
+  "url": "https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202611/IF-2026-40763070-GDEBA-GMOCEBA.pdf",
+  "titulo": "Cuadro tarifario EDEN S.A. (OCEBA), consumos desde el 1 de Noviembre de 2026",
+  "vigencia": "Consumos desde el 1 de Noviembre de 2026",
+  "tablas": [
+   {
+    "titulo": "T1R - Residencial (categoría según consumo mensual)",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R1",
+      "unidad": "$/mes",
+      "valores": [
+       5304.39
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R1 (consumo en kWH-Mes ≤ 100)",
+      "unidad": "$/kWh",
+      "valores": [
+       229.0605
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R2",
+      "unidad": "$/mes",
+      "valores": [
+       8148.47
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R2 ( 100 < consumo en kWH-Mes ≤ 200)",
+      "unidad": "$/kWh",
+      "valores": [
+       236.5208
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R3",
+      "unidad": "$/mes",
+      "valores": [
+       11132.88
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R3 ( 200 < consumo en kWH-Mes ≤ 400)",
+      "unidad": "$/kWh",
+      "valores": [
+       250.909
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R4",
+      "unidad": "$/mes",
+      "valores": [
+       13833.74
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R4 ( 400 < consumo en kWH-Mes ≤ 500)",
+      "unidad": "$/kWh",
+      "valores": [
+       262.139
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R5",
+      "unidad": "$/mes",
+      "valores": [
+       22222.02
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R5 ( 500 < consumo en kWH-Mes ≤ 700)",
+      "unidad": "$/kWh",
+      "valores": [
+       272.4594
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R6",
+      "unidad": "$/mes",
+      "valores": [
+       36011.26
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R6 ( 700 < consumo en kWH-Mes ≤ 1400)",
+      "unidad": "$/kWh",
+      "valores": [
+       287.3954
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO FIJO R7",
+      "unidad": "$/mes",
+      "valores": [
+       43971.95
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "CARGO VARIABLE R7 (consumo en kWH-Mes > 1400)",
+      "unidad": "$/kWh",
+      "valores": [
+       307.7995
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T2 - Medianas demandas (de 10 kW a menos de 50 kW)",
+    "filas": [
+     {
+      "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       56674.72
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       18184.19
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       12440.78
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       165.6405
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA FUERA DE PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       162.7397
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       85870.75
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       14127.72
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       10702.82
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       162.0184
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA FUERA DE PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       159.0268
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T3BT - Grandes demandas (50 kW o más), baja tensión",
+    "filas": [
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       54969.88
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       24748.01
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       15252.89
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       46444.13
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       12451.77
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       5336.47
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       120.0028
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       116.4626
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       115.7868
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       149.7464
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       145.1061
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       144.2213
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       120.0028
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       116.4626
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       115.7868
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       149.7464
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       145.1061
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       144.2213
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       149.7464
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       145.1061
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       144.2213
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       149.7464
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       145.1061
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       144.2213
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       165.0861
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       159.8787
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       158.8852
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       161.1098
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       156.4772
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       155.5862
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       177.1307
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       171.9467
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       170.9424
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T3MT - Grandes demandas (50 kW o más), media tensión",
+    "filas": [
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       80083.43
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       19888.82
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       13171.53
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO FIJO",
+      "unidad": "$/mes",
+      "valores": [
+       70370.38
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO POR POTENCIA EN PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       9596.06
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+      "concepto": "CARGO POR POTENCIA FUERA PICO",
+      "unidad": "$/kW-mes",
+      "valores": [
+       4112.6
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       117.0759
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       113.6221
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       112.9627
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       146.094
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       141.5669
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       140.7037
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       117.0759
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       113.6221
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       112.9627
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       146.094
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       141.5669
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       140.7037
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       146.094
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       141.5669
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       140.7037
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       146.094
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       141.5669
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       140.7037
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       161.0596
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       155.9792
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       155.0099
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       157.437
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       152.9095
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       152.0482
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+      "unidad": "$/kWh",
+      "valores": [
+       173.0764
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+      "unidad": "$/kWh",
+      "valores": [
+       168.026
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+      "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+      "unidad": "$/kWh",
+      "valores": [
+       167.0395
+      ],
+      "columnas": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ejesa",
+  "detectado": "2026-12-18T15:37:24+00:00",
+  "sha256": "fa7aba3439b38209f10e663af51e4c67d16b82c047c2d6f9b180727f6913ad0d",
+  "url": "https://www.ejesa.com.ar/info/pwa/blog/GetFile?fileId=UkgRLDps50w=",
+  "titulo": "te corresponda Cuadro Tarifario Vigente Aprobados por Resolución N° 448-SUSEPU-2026, en su artículo 1°, con vigencia a partir del 1° de noviembre de 2026. <a",
+  "vigencia": null,
+  "tablas": [
+   {
+    "titulo": "T1 - Servicios residenciales (cargos plenos)",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "R1 Primeros 150 kWh/mes",
+      "unidad": null,
+      "valores": [
+       5406.0,
+       100.6488,
+       161.7658
+      ],
+      "columnas": [
+       "Cargo Fijo ($/mes)",
+       "Cargo por Uso de Red ($/kWh)",
+       "Cargo por Consumo de Energía ($/kWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "R2 Mayor a 150 y menor o igual a 200 kWh/mes",
+      "unidad": null,
+      "valores": [
+       6402.0,
+       102.2953,
+       161.8752
+      ],
+      "columnas": [
+       "Cargo Fijo ($/mes)",
+       "Cargo por Uso de Red ($/kWh)",
+       "Cargo por Consumo de Energía ($/kWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "R3 Mayor a 300 y menor o igual a 370 kWh/mes",
+      "unidad": null,
+      "valores": [
+       10757.0,
+       103.7361,
+       161.776
+      ],
+      "columnas": [
+       "Cargo Fijo ($/mes)",
+       "Cargo por Uso de Red ($/kWh)",
+       "Cargo por Consumo de Energía ($/kWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "R4 Mayor a 500 y menor o igual a 700 kWh/mes",
+      "unidad": null,
+      "valores": [
+       23486.0,
+       105.7449,
+       161.6761
+      ],
+      "columnas": [
+       "Cargo Fijo ($/mes)",
+       "Cargo por Uso de Red ($/kWh)",
+       "Cargo por Consumo de Energía ($/kWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "R5 Mayor a 700 y menor o igual a 1400 kWh/mes",
+      "unidad": null,
+      "valores": [
+       35400.0,
+       107.6675,
+       161.6452
+      ],
+      "columnas": [
+       "Cargo Fijo ($/mes)",
+       "Cargo por Uso de Red ($/kWh)",
+       "Cargo por Consumo de Energía ($/kWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "R6 Mayor a 1400 y menor o igual a 4800 kWh/mes",
+      "unidad": null,
+      "valores": [
+       61980.0,
+       111.518,
+       161.6769
+      ],
+      "columnas": [
+       "Cargo Fijo ($/mes)",
+       "Cargo por Uso de Red ($/kWh)",
+       "Cargo por Consumo de Energía ($/kWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "R7 Mayores a 4800 kWh/mes",
+      "unidad": null,
+      "valores": [
+       99168.0,
+       113.4407,
+       161.6769
+      ],
+      "columnas": [
+       "Cargo Fijo ($/mes)",
+       "Cargo por Uso de Red ($/kWh)",
+       "Cargo por Consumo de Energía ($/kWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "RE Todo el consumo",
+      "unidad": null,
+      "valores": [
+       29750.0,
+       100.6488,
+       161.7658
+      ],
+      "columnas": [
+       "Cargo Fijo ($/mes)",
+       "Cargo por Uso de Red ($/kWh)",
+       "Cargo por Consumo de Energía ($/kWh)"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "T2 - Medianas demandas (15 a < 50 kW) — cargos plenos",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       120659.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Cargo por Uso de Red",
+      "unidad": "$/kW",
+      "valores": [
+       27588.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Consumo de Energía horas punta",
+      "unidad": "$/kWh",
+      "valores": [
+       198.6306
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Consumo de Energía horas resto",
+      "unidad": "$/kWh",
+      "valores": [
+       193.3714
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": null,
+      "concepto": "Consumo de Energía horas valle",
+      "unidad": "$/kWh",
+      "valores": [
+       192.3686
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T3 BT - Grandes demandas en baja tensión (≥ 50 kW) — cargos plenos",
+    "filas": [
+     {
+      "grupo": "Menor a 300 kW",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       210732.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Menor a 300 kW",
+      "concepto": "Cargo por Uso de Red",
+      "unidad": "$/kW",
+      "valores": [
+       40589.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Menor a 300 kW",
+      "concepto": "Consumo de Energía horas punta",
+      "unidad": "$/kWh",
+      "valores": [
+       198.6306
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Menor a 300 kW",
+      "concepto": "Consumo de Energía horas resto",
+      "unidad": "$/kWh",
+      "valores": [
+       193.3714
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Menor a 300 kW",
+      "concepto": "Consumo de Energía horas valle",
+      "unidad": "$/kWh",
+      "valores": [
+       192.3686
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Mayor o igual a 300 kW",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       210732.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Mayor o igual a 300 kW",
+      "concepto": "Cargo por Uso de Red",
+      "unidad": "$/kW",
+      "valores": [
+       40589.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Mayor o igual a 300 kW",
+      "concepto": "Consumo de Energía horas punta",
+      "unidad": "$/kWh",
+      "valores": [
+       216.0165
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Mayor o igual a 300 kW",
+      "concepto": "Consumo de Energía horas resto",
+      "unidad": "$/kWh",
+      "valores": [
+       210.1145
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Mayor o igual a 300 kW",
+      "concepto": "Consumo de Energía horas valle",
+      "unidad": "$/kWh",
+      "valores": [
+       208.9884
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "T3 MT - Grandes demandas en media tensión (≥ 50 kW) — cargos plenos",
+    "filas": [
+     {
+      "grupo": "Menor a 300 kW",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       347088.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Menor a 300 kW",
+      "concepto": "Cargo por Uso de Red",
+      "unidad": "$/kW",
+      "valores": [
+       22477.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Menor a 300 kW",
+      "concepto": "Consumo de Energía horas punta",
+      "unidad": "$/kWh",
+      "valores": [
+       178.4282
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Menor a 300 kW",
+      "concepto": "Consumo de Energía horas resto",
+      "unidad": "$/kWh",
+      "valores": [
+       173.7038
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Menor a 300 kW",
+      "concepto": "Consumo de Energía horas valle",
+      "unidad": "$/kWh",
+      "valores": [
+       172.803
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Mayor o igual a 300 kW",
+      "concepto": "Cargo Fijo",
+      "unidad": "$/mes",
+      "valores": [
+       347088.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Mayor o igual a 300 kW",
+      "concepto": "Cargo por Uso de Red",
+      "unidad": "$/kW",
+      "valores": [
+       22477.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Mayor o igual a 300 kW",
+      "concepto": "Consumo de Energía horas punta",
+      "unidad": "$/kWh",
+      "valores": [
+       177.0633
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Mayor o igual a 300 kW",
+      "concepto": "Consumo de Energía horas resto",
+      "unidad": "$/kWh",
+      "valores": [
+       173.7238
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Mayor o igual a 300 kW",
+      "concepto": "Consumo de Energía horas valle",
+      "unidad": "$/kWh",
+      "valores": [
+       173.3331
+      ],
+      "columnas": null
+     }
+    ]
+   }
+  ]
  }
 ]

@@ -1,625 +1,556 @@
-Guia                                                                                                                                                                                                                                                                                Tarifario
-
-
-
-
-Cuadro Tarifario
-Resolución N° 682 -MIYSPGP-2026
-Según lo establecido en el Capítulo N°4 del R                                                  é
-                                               gimen Tarifario incluido en el Contrato de Concesión, la Empresa Distribuidora
-
-Edelap S.A. informa a sus clientes los nuevos precios, por suministro el ctrico. Cuadro tarifario vigente a partir del                                            é
-01/09/2026
-
-                                                                                             O SEF            EF                  EF 
-
-                                                                                                                                  S                                                                                                                                 O SEF            EF               (    x
-                                                                                                                                                                                                                                                                                                          E c 150
- T1-R: Uso Residencial                                                        Unidad     N                  S
-                                                                                                                         (    x
-                                                                                                                             E c 150 khw)
-                                                                                                                                             T4-R: Pequeñas Demandas Rurales Residenciales. Tarifa Social                                Unidad                 N                   S                      khw)
-
-
-  T1-R1   :                                                                                                                                  Consumo Mensual inferior o igual a 325 kWh
-
-  Consumo Mensual inferior o igual a 150 kWh
-                                                                                                                                                      Cargo ﬁjo (haya o no consumo)                                                       $/mes              22733,75
-           22733,75
-
-
-        Cargo ﬁjo (Haya o no consumo)                                          $/mes                                                                  Cargo variable por energía 0-150                                                    $/kWh              119,5673
-             59,5953
-
-                                                                                         5762,32
-          4486,87
-
-                                                                                                                                                      Cargo variable por energía 151-300                                                  $/kWh              137,4262
-             77,4542
-               77,4542
-
-        Cargo variable por energía                                            $/kWh     174,2926          107,8692
-
-  T1-R2   :                                                                                                                                           Cargo variable por energía 301-325
-
-                                                                                                                                             Consumo Mensual mayor a 325kWh e inferior o igual a 500 kWh
-                                                                                                                                                                                                                                          $/kWh              137,4262
-
-          137,4262
-
-          137,4262
-
-
-
-
-  Consumo Mensual mayor a          150 kWh e inferior o igual a 325 kWh
-                                                                                                                                                      Cargo ﬁjo                                                                           $/mes              34673,70
-           29940,08
-           34673,70
-
-
-         Cargo ﬁjo                                                             $/mes
-                                                                                        17892,17
-         12582,77
-          17892,17
-                Cargo variable por energía                                                          $/kWh              149,3267
-
-          149,3267
-
-          149,3267
-
-
-         Cargo variable por energía                                           $/kWh     165,1251
-
-         98,7377
-
-         165,1251
-
-      Consumo Mensual mayor a 500kWh e inferior o igual a 700 kWh
-  Consumo Mensual mayor a          325 kWh e inferior o igual a   400 kWh                                                                             Cargo ﬁjo                                                                           $/mes              59498,79
-           54765,17
-           59498,79
-
-         Cargo ﬁjo                                                             $/mes                                                                  Cargo variable por energía                                                          $/kWh
-                                                                                        20501,33
-         15191,93
-          20501,33
-                                                                                                                       163,6821
-
-          163,6821
-
-          163,6821
-
-
-         Cargo variable por energía                                           $/kWh     166,5695
-
-        100,1821
-
-         166,5695
-
-      Consumo Mensual mayor a 700kWh
-
-  Consumo Mensual mayor a          400 kWh e inferior o igual a 450k Wh                                                                               Cargo ﬁjo                                                                           $/mes              80789,76
-           76.056,15
-         80.789,76
-
-
-         Cargo ﬁjo                                                                                                                                    Cargo variable por energía                                                          $/kWh              165,0415            165,0415            165,0415
-                                                                               $/mes    24983,37
-         19673,97
-          24983,37
-
-
-         Cargo variable por energía                                           $/kWh     174,9039
-
-        108,5165
-
-         174,9039
-
-
-                                                                                                                                             T4-NR: Pequeñas Demandas Rurales No Residenciales                                           Unidad                 Importe
-  Consumo Mensual mayor a 450 kWh e inferior o igual a 500kWh
-
-
-         Cargo ﬁjo                                                             $/mes    28242,17
-         22932,77
-          28242,17
-       Consumo Mensual inferior o igual a 325 kWh
-
-         Cargo variable por energía                                                                                                                   Cargo ﬁjo (haya o no consumo)                                                       $/mes              22733,75
-
-                                                                              $/kWh     179,3775
-
-        112,9901
-
-         179,3775
-
-
-                                                                                                                                                      Cargo variable por energía                                                          $/kWh              145,6073
-
-
-  Consumo Mensual mayor a 500 kWh e inferior o igual a 600 kWh
-
-                                                                                                                                             Consumo Mensual mayor a 325 kWh e inferior o igual a 500 kWh
-         Cargo ﬁjo                                                             $/mes    42132,81
-         36823,40
-          42132,81
-
-                                                                                                                                                      Cargo ﬁjo                                                                           $/mes              34673,70
-
-         Cargo variable por energía                                           $/kWh     192,6088
-
-        126,2214
-
-         192,6088
-
-
-                                                                                                                                                      Cargo variable por energía                                                          $/kWh              159,2251
-
-
-  Consumo Mensual mayor a 600kWh e inferior o igual a 700 kWh
-                                                                                                                                             Consumo Mensual mayor a 500k Whe inferior o igual a 700 kWh
-         Cargo ﬁjo                                                             $/mes    55370,00
-         50060,60
-          55370,00
-
-                                                                                                                                                      Cargo ﬁjo                                                                           $/mes              59498,79
-
-         Cargo variable por energía                                           $/kWh     204,4843
-
-        138,0969
-
-         204,4843
-
-
-                                                                                                                                                      Cargo variable por energía                                                          $/kWh              175,2388
-
-
-  Consumo Mensual mayor a 700kWh e inferior o igual a 1400 kWh                                                                               Consumo Mensual mayor a 700 kWh
-                                                                                        75518,56
-         70209,15
-          75518,56
-
-         Cargo ﬁjo                                                             $/mes                                                                  Cargo ﬁjo                                                                           $/mes             80.789,76
-
-                                                                              $/kWh     209,9216
-
-        143,5342
-
-         209,9216
-
-               Cargo variable por energía                                                          $/kWh
-         Cargo variable por energía                                                                                                                                                                                                                          176,4818
-
-  Consumo Mensual mayor a 1400kWh
-
-                                                                                        89.317,04
-        84.007,64
-         89317,04
-       T1-AP: Alumbrado Público                                                                    Unidad
-         Cargo ﬁjo                                                             $/mes
-                                                                                        211,0473          144,6599           211,0473        Cargo variable por energía                                                                   $/kWh
-         Cargo variable por energía                                           $/kWh                                                                                                                                                                         218,8595
-
-
-                                                                                             O SEF            EF                  EF 
-
-                                                                                                                                  S
-  T1-R: Uso Residencial. Tarifa Social                                         Unidad    N                  S
-                                                                                                                         (    x
-                                                                                                                             E c 150 khw)    Tarifa Nº2 (Medianas Demandas)                                                              Unidad
-
-
-  T1-R  :U                  c
-                  so Residen ial                                                                                                             Por capacidad de suministro contratada                                                    $/kW-mes              26019,33
-  Consumo Mensual inferior o igual a 150 kWh
-                                                                                                                                             Cargo variable por energía                                                                   $/kWh              214,9487
-         Cargo ﬁjo (Haya o no consumo)                                         $/mes     5762,32
-          4486,87
-
-         Cargo variable por energía                                           $/kWh     132,4211           65,9977                           Tarifas por peaje entre 30 KW y 50 KW                                                       Unidad
-
-
-  T1-R2   :                                                                                                                                  Por capacidad de suministro contratada                                                    $/kW-mes          17.622.315,52
-
-  Consumo Mensual mayor a 150kWh e inferior o igual a 325kWh                                                                                 Cargo variable por energía                                                                   $/kWh             98.054,08
-
-         Cargo ﬁjo                                                             $/mes     17892,17
-          17892,17
-          17892,17
-
-                                                                                                                                                                                                                                         Unidad              BT                    MT                          AT
-         Cargo variable por energía 151-300                                   $/kWh      165,1251
-           98,7377
-             98,7377
-
-                                                                                                                                             Tarifa Nº3 (Grandes Demandas)
-
-         Cargo variable por energía 301-325                                   $/kWh
-                                                                                         165,1251
-
-         165,1251
-
-         165,1251
-
-    Cargo por Capacidad de Suministro Contratado en Punta <300KW                              $/kW-mes          25918,15
-             20814,57
-            11616,83
-
-
-  Consumo Mensual mayor a 325 kWh e inferior o igual a 400 kWh                                                                               Cargo por Capacidad de Sumimistro Cont.    Fuera de Punta <300KW           $/kW-mes                         12937,35
-              9621,13
-             2434,42
-
-
-         Cargo ﬁjo                                                             $/mes     20501,33
-          15191,93
-          20501,33
-     Cargo Variable por Energía en horario de pico <300KW                          $/kWh                         151,9229
-             138,3029
-            122,4214
-
-
-         Cargo variable por energía                                           $/kWh      166,5695
-
-         166,5695
-
-         166,5695
-
-
-                                                                                                                                             Cargo Variable por Energía en horario de resto<300KW                          $/kWh                         148,7238
-             135,4129
-            119,6428
-
-
-                                                                                                                                             Cargo Variable por Energía en horario de valle<300KW                          $/kWh                         148,3486
-             135,0740
-            119,3169
-
-
-
-
-  Consumo Mensual mayor a 400 kWh e inferior o igual a 450 kWh
-
-                                                                                                                                             Cargo Variable por Energía en horario de pico>=300KW ORG. PUB. SALUD Y EDUC.  $/kWh                         168,9471
-             153,8064
-
-         Cargo ﬁjo                                                             $/mes     24983,37
-          19673,97
-          24983,37
-
-                                                                                                                                             Cargo Variable por Energía en horario de resto>=300KW ORG. PUB. SALUD Y EDUC. $/kWh                         165,4028
-             150,6140
-
-         Cargo variable por energía                                           $/kWh      174,9039
-
-         174,9039
-
-         174,9039
-
-
-                                                                                                                                             Cargo Variable por Energía en horario de valle>=300KW ORG. PUB. SALUD Y EDUC. $/kWh                         164,9767
-             150,2291
-
-  Consumo Mensual mayor a 450 kWh e inferior o igual a 500 kWh
-                                                                                                                                             Cargo por Capacidad de Suministro Contratado en Punta >=300KW              $/kW-mes                         25918,15
-             20814,57
-            11616,83
-
-         Cargo ﬁjo                                                             $/mes     28242,17
-          22932,77
-          28242,17
-
-                                                                                                                                             Cargo por Capacidad de Sumimistro Cont. Fuera de Punta >=300KW             $/kW-mes                         12937,35
-              9621,13
-             2434,42
-
-                                                                                                                                             Cargo Variable por Energía en horario de pico>=300KW
-         Cargo variable por energía                                           $/kWh      179,3775
-
-         179,3775
-
-         179,3775
-
-                                                                                  $/kWh                         168,9471
-             153,8064
-            136,0897
-
-
-                                                                                                                                             Cargo Variable por Energía en horario de resto>=300KW
-  Consumo Mensual mayor a 500 kWh e inferior o igual a 600 kWh
-                                                                                                                                                                                                                           $/kWh                         165,4028
-             150,6140
-            132,9266
-
-
-         Cargo ﬁjo                                                             $/mes     42132,81
-          36823,40
-          42132,81
-     Cargo Variable por Energía en horario de valle>=300KW                         $/kWh                         164,9767              150,2291             132,5565
-
-         Cargo variable por energía                                           $/kWh      192,6088
-
-         192,6088
-
-         192,6088
-
-
-
-                                                                                                                                             Tarifas por peaje                                                                           Unidad              BT                    MT                          AT
-  Consumo Mensual mayor a 600 kWh e inferior o igual a 700 kWh
-
-
-         Cargo ﬁjo                                                             $/mes     55370,00
-          50060,60
-          55370,00
-
-                                                                                                                                             Cargo por Capacidad de Suministro Contratado en Punta <300KW                              $/MW-mes     17.521.135,28
-      12.417.568,81
-             3.219.820,65
-
-
-
-         Cargo variable por energía                                           $/kWh      204,4843
-
-         204,4843
-
-         204,4843
-
-    Cargo por Capacidad de Sumimistro Cont.    Fuera de Punta <300KW           $/MW-mes                    12.937.347,17
-          9.621.126,99
-          2.434.422,69
-
-
-  Consumo Mensual mayor a 700kWh e inferior o igual a 1400 kWh                                                                               Cargo Variable por Energía en horario de pico<300KW                           $/MWh                         32835,87
-             19215,87
-                   3334,44
-
-
-
-         Cargo ﬁjo                                                             $/mes     75518,56
-          70209,15
-          75518,56
-
-                                                                                                                                             Cargo Variable por Energía en horario de resto<300KW                          $/MWh                         32339,78
-             19028,93
-                   3258,75
-
-
-
-                                                                                         209,9216
-
-         209,9216
-
-         209,9216
-
-    Cargo Variable por Energía en horario de valle<300KW                          $/MWh                         32281,60
-             19007,00
-                   3249,8   8
-
-
-
-
-         Cargo variable por energía                                           $/kWh
-                                                                                                                                             Cargo Variable por Energía en horario de pico>=300KW ORG. PUB. SALUD Y EDUC. $/MWh                          36564,09
-             21423,43
-
-  Consumo Mensual mayor a 1400kWh
-
-                                                                                                                                             Cargo Variable por Energía en horario de resto>=300KW ORG. PUB. SALUD Y EDUC. $/MWh                         36096,77
-             21308,03
-
-                                                                                         89317,04
-         84.007,64
-         89.317,04
-
-         Cargo ﬁjo                                                             $/mes
-                                                                                                                                             Cargo Variable por Energía en horario de valle>=300KW ORG. PUB. SALUD Y EDUC. $/MWh                         36030,70
-             21283,13
-
-                                                                              $/kWh      211,0473           211,0473           211,0473
-                                                                                                                                             Cargo por Capacidad de Suministro Contratado en Punta >=300KW
-         Cargo variable por energía                                                                                                                                                                                     $/MW-mes                    17.521.135,28
-      12.417.568,81
-             3.219.820,65
-
-
-                                                                                                                                             Cargo por Capacidad de Sumimistro Cont. Fuera de Punta >=300KW             $/MW-mes
-  T1-G: Uso General                                                           Unidad                                                                                                                                                                12.937.347,17
-          9.621.126,99
-          2.434.422,69
-
-                                                                                                                                             Cargo Variable por Energía en horario de pico>=300KW                          $/MWh                         36564,09
-             21423,43
-                   3706,72
-
-
-  T1-         :
-     G1 Consumo Mensual inferior o igual a 800 kWh                                                                                           Cargo Variable por Energía en horario de resto>=300KW                         $/MWh                         36096,77
-             21308,03
-                   3620,57
-
-
-
-         Cargo ﬁjo (haya o no consumo)                                         $/mes     16.771,71
-                                          Cargo Variable por Energía en horario de valle>=300KW                         $/MWh                         36030,70              21283,13                    3610,49
-
-
-         Cargo variable por energía                                           $/kWh      246,5194
-
-
-
-
-  T1-         :
-     G2 Consumo Mensual mayor a 800 kWh e inferior o igual a 2000 kWh                                                                        Servicio de Rehabilitación                                                                  Unidad                                  Importe
-
-         Cargo ﬁjo                                                             $/mes
-                                                                                        122.427,50
-                                          P c
-                                                                                                                                              or                 vc        t
-                                                                                                                                                      ada ser i io in errum ido      p p        t
-                                                                                                                                                                                           or fal a de   p :
-                                                                                                                                                                                                         ago
-         Cargo variable por energía                                           $/kWh                                                                                                                                                                                              6.108,82 
-
-              :
-                                                                                         230,9278
-
-                                          Tarifa N°1 Uso Residencial                                                                  $/Serv.
-  T1-G3 Consumo Mensual mayor a 2000 kWh                                                                                                     Tarifa N°1 Uso General                                                                      $/Serv.                                36.985,95 
-
-         Cargo ﬁjo                                                             $/mes    337.341,25
-                                          Tarifa N°1 Alumbrado Público                                                                $/Serv.                                36.985,95 
-
-         Cargo variable por energía                                           $/kWh      217,7161                                            Tarifa N°2                                                                                  $/Serv.                                81.295,46 
-
-
-                                                                                                                                             Tarifa N°3                                                                                  $/Serv.                                81.295,46
-                                                                                             O SEF            EF                  EF 
-
-                                                                                                                                  S
-  T4-R: Pequeñas Demandas Rurales Residenciales                                                                               x
-                                                                                                                                                       x
-                                                                              Unidad     N                  S            (   E c 150 khw)
-                                                                                                                                             Cone          iones Domiciliarias                                                           Unidad                                 Importe
-  Consumo Mensual inferior o igual a 325 kWh
-
-
-         Cargo ﬁjo (haya o no consumo)                                         $/mes     22733,75
-         18000,13
-          22733,75
-               xó
-                                                                                                                                             Cone i n Com n          ú
-         Cargo variable por energía                                           $/kWh      137,4262
-
-         77,4542
-
-         137,4262
-
-      é
-                                                                                                                                             A reas Monof sicas  á                                                                      $/Cliente                                        
-
-                                                                                                                                                                                                                                                                                44.267,46
-
-  Consumo Mensual mayor a 325kWh e inferior o igual a 500kWh
-                                                                                                                                                        á
-                                                                                                                                             Subterr neas Monof sicas     á                                                             $/Cliente                                        
-
-                                                                                                                                                                                                                                                                                99.118,71
-
-                                                                                         34673,70
-         29940,08
-          34673,70
-
-                                                                                                                                              é             á
-                                                                                                                                             A reas Trif sicas                                                                          $/Cliente                                        
-
-                                                                                                                                                                                                                                                                                60.387,32
-
-                                                                                                                                                 á      á
-         Cargo ﬁjo                                                             $/mes
-                                                                                         149,3267
-
-         89,3547
-
-         149,3267
-
-     Subterr neas Trif sicas                                                                    $/Cliente                             151.537,92 
-
-
-         Cargo variable por energía                                           $/kWh
-                                                                                                                                                xó E p c
-                                                                                                                                             Cone i n           s e ial
-  Consumo Mensual mayor a 500 kWh e inferior o igual a 700 kWh
-                                                                                                                                              é      á
-                                                                                                                                             A reas Monof sicas                                                                         $/Cliente                               55.833,90    
-
-                                                                                                                                                 á        á
-         Cargo ﬁjo                                                             $/mes     59498,79
-         54.765,17
-         59498,79
-
-                                                                                                                                             Subterr neas Monof sicas                                                                   $/Cliente                             179.643,88     
-
-         Cargo variable por energía                                           $/kWh      163,6821
-
-        103,7101
-
-         163,6821
-
-
-                                                                                                                                              é    á
-                                                                                                                                             A reas Trif sicas                                                                          $/Cliente                               98.369,06    
-
-  Consumo Mensual mayor a 700 kWh
-
-                                                                                         80.789,76
-        76.056,15
-        80.789,76
-
-                                                                                                                                                 á      á
-                                                                                                                                             Subterr neas Trif sicas                                                                    $/Cliente                             185.725,45
-         Cargo ﬁjo                                                             $/mes
-
-         Cargo variable por energía                                           $/kWh      165,0415          105,0695           165,0415       Cargos por Contraste de Medidores de                         Energía                        Unidad                                 Importe
-
-
-  Tarifa: Clubes de barrios y pueblo                                          Unidad     Importe                                             Monof si oá    c
-                                                                                                                                             Pequeñas In Situ                                                                           $/Cliente                                6.654,95    
-
-  T1-G1: Consumo Mensual inferior o igual a 800 kWh                                                                                          Pequeñas en         Laboratorio                                                            $/Cliente
-                                                                                                                                                                                                                                                                                 8.318,99    
-
-
-
-         Cargo ﬁjo (haya o no consumo)                                         $/mes      13.746,25
-                                              á
-                                                                                                                                             Trif si o c
-         Cargo variable por energía                                           $/kWh          169,8049
-
-                                      Pequeñas in situ                                                                           $/Cliente
-                                                                                                                                                                                                                                                                                 9.981,82    
-
-  T1-G2: Consumo Mensual mayor a 800 kWh e inferior o igual a 2000 kWh                                                                       Pequeñas en         Laboratorio                                                            $/Cliente                               14.973,68    
-
-         Cargo ﬁjo                                                             $/mes     100.240,75
-
-                                                                                                                                             Medianas y grandes demandas In Situ                                                        $/Cliente                               36.971,23    
-
-         Cargo variable por energía                                           $/kWh          154,2380
-
-
-                                                                                                                                             Medianas y grandes demandas en                Laboratorio                                  $/Cliente                               49.911,57
-
-
-  T1-G3: Consumo Mensual mayor a 2000 kWh
-         Cargo ﬁjo                                                             $/mes     278.018,38
-
-                                                                                                                                             Los  c     onsumos que              c         p         tt
-                                                                                                                                                                                  orres ondan o almen e a  t p                    t                  c
-                                                                                                                                                                                                                        eríodos an eriores a las fe has de       v c    c
-                                                                                                                                                                                                                                                                     igen ia indi adas ser n                   á
-         Cargo variable por energía                                           $/kWh          140,9956
-                                                                                                                                             fact     urados         con los Cuadros Tarifarios         v t    c
-                                                                                                                                                                                                               igen es en        p t
-                                                                                                                                                                                                                            ada o or unidad. Los    c       p       t p
-                                                                                                                                                                                                                                                     orres ondien es a               eríodos
-                                                                                                                                               t
-                                                                                                                                             an eriores y             p t                           c
-                                                                                                                                                                         os eriores a esas fe has, ser n  á p    t                        có
-                                                                                                                                                                                                                      rorra eados en fun i n de los días        c p       c
-                                                                                                                                                                                                                                                                    om rendidos en                  ada        c  aso,
-  Tarifa Nº2 (Medianas Demandas)
-                                                                                                                                              p cá
-                                                                                                                                             a li          ndose los    c              t
-                                                                                                                                                                               uadros arifarios       v t    c
-                                                                                                                                                                                                         igen es en    ada momen o.t
-  Por capacidad de suministro contratada                                    $/kW-mes         20259,83
-
-  Cargo variable por energía                                                  $/kWh          140,5405
-
-
-
-
-Somos energía que                                      t   ransforma.
+                                                        ANEXO 1
+                                              CUADRO TARIFARIO DE EDELAP S.A.
+
+   TARIFA APLICABLE A "DEMANDA RESIDENCIAL", "DEMANDA NO RESIDENCIAL HASTA 10 KW", "DEMANDA ALUMBRADO
+   PÚBLICO HASTA 10 KW", "DEMANDA NO RESIDENCIAL ENTRE 10 Y 300 KW" y "GRANDES DEMANDAS GUDIS > = 300 kW"
+
+
+
+
+Tarifa 1 - R1
+                    Cargo Fijo                                              $/mes            5.723,37
+                    Cargo Variable                                          $/kWh            176,7860
+
+Tarifa 1 - R2
+                    Cargo Fijo 151-325                                      $/mes            17.655,50
+                    Cargo Variable 151-325                                  $/kWh            167,4955
+                    Cargo Fijo 326-400                                      $/mes            20.296,65
+                    Cargo Variable 326-400                                  $/kWh            168,9573
+                    Cargo Fijo 401-450                                      $/mes            24.832,84
+                    Cargo Variable 401-450                                  $/kWh            177,4209
+                    Cargo Fijo 451-500                                      $/mes            28.131,00
+                    Cargo Variable 451-500                                  $/kWh            181,9633
+                    Cargo Fijo 501-600                                      $/mes            42.191,95
+                    Cargo Variable 501-600                                  $/kWh            195,3683
+                    Cargo Fijo 601-700                                      $/mes            55.594,10
+                    Cargo Variable 601-700                                  $/kWh            207,4145
+                    Cargo Fijo 701-1400                                     $/mes            75.985,05
+                    Cargo Variable 701-1400                                 $/kWh            212,9171
+                    Cargo Fijo +1400                                        $/mes            89.954,11
+                    Cargo Variable +1400                                    $/kWh            214,0563
+
+Tarifa 1 - G1
+                    Cargo Fijo                                              $/mes            16.717,59
+                    Cargo Variable                                          $/kWh            272,4398
+
+Tarifa 1 - G2
+                    Cargo Fijo                                              $/mes           122.023,43
+                    Cargo Variable                                          $/kWh            256,6324
+
+Tarifa 1 - G3
+                    Cargo Fijo                                              $/mes           336.382,56
+                    Cargo Variable                                          $/kWh            243,2766
+
+Tarifa 1 - AP
+                    Cargo Variable                                          $/kWh            242,4900
+
+Tarifa 2
+                    Cargo por Potencia                                      $/kW-mes         25.841,91
+                    Cargo Variable                                          $/kWh            239,6518
+
+Tarifa 3 - BT < 300 kW
+                     Cargo Pot. Pico                                        $/kW-mes         25.737,73
+                     Cargo Pot. F. Pico                                     $/kW-mes         13.092,60
+                     Cargo Variable Pico                                    $/kWh            177,4593
+                     Cargo Variable Resto                                   $/kWh            172,3074
+                     Cargo Variable Valle                                   $/kWh            171,3250
+
+Tarifa 3 - MT < 300 kW
+                     Cargo Pot. Pico                                        $/kW-mes         20.626,21
+                     Cargo Pot. F. Pico                                     $/kW-mes         9.736,58
+                     Cargo Variable Pico                                    $/kWh            161,3886
+                     Cargo Variable Resto                                   $/kWh            156,7345
+                     Cargo Variable Valle                                   $/kWh            155,8471
+
+Tarifa 3 - AT < 300 kW
+                     Cargo Pot. Pico                                        $/kW-mes         11.336,91
+                     Cargo Pot. F. Pico                                     $/kW-mes         2.463,64
+                     Cargo Variable Pico                                    $/kWh            144,4494
+                     Cargo Variable Resto                                   $/kWh            139,9745
+                     Cargo Variable Valle                                   $/kWh            139,1213
+
+
+Tarifa 3 - BT >= 300 kW
+                     Cargo Pot. Pico                                        $/kW-mes         25.737,73
+                     Cargo Pot. F. Pico                                     $/kW-mes         13.092,60
+                     Cargo Variable Pico                                    $/kWh            195,7989
+                     Cargo Variable Resto                                   $/kWh            190,1163
+                     Cargo Variable Valle                                   $/kWh            189,0133
+
+Tarifa 3 - MT >= 300 kW
+                     Cargo Pot. Pico                                        $/kW-mes         20.626,21
+                     Cargo Pot. F. Pico                                     $/kW-mes         9.736,58
+                     Cargo Variable Pico                                    $/kWh            178,0824
+                     Cargo Variable Resto                                   $/kWh            172,9585
+                     Cargo Variable Valle                                   $/kWh            171,9621
+
+Tarifa 3 - AT >= 300 kW
+                     Cargo Pot. Pico                                        $/kW-mes         11.336,91
+                     Cargo Pot. F. Pico                                     $/kW-mes         2.463,64
+                     Cargo Variable Pico                                    $/kWh            159,2423
+                     Cargo Variable Resto                                   $/kWh            154,2206
+                     Cargo Variable Valle                                   $/kWh            153,2625
+
+Tarifa 4 - Residencial
+                     Cargo Fijo 0-325                                       $/mes            22.604,31
+                     Cargo Variable 0-325                                   $/kWh            139,4316
+                     Cargo Fijo 326-500                                     $/mes            34.688,84
+
+
+
+
+                                                       IF-2026-40760799-GDEBA-GMOCEBA
+
+
+                                                         Página 1
+                                                       página     1 de 5
+                    Cargo Variable 326-500                          $/kWh      151,5193
+                    Cargo Fijo 501-700                              $/mes      59.821,57
+                    Cargo Variable 501-700                          $/kWh      166,0901
+                    Cargo Fijo +700                                 $/mes      81.368,66
+                    Cargo Variable +700                             $/kWh      167,4657
+
+Tarifa 4 - No Residencial
+                     Cargo Fijo 0-325                               $/mes      22.604,31
+                     Cargo Variable 0-325                           $/kWh      168,0602
+                     Cargo Fijo 326-500                             $/mes      34.688,84
+                     Cargo Variable 326-500                         $/kWh      181,8928
+                     Cargo Fijo 501-700                             $/mes      59.821,57
+                     Cargo Variable 501-700                         $/kWh      198,1483
+                     Cargo Fijo +700                                $/mes      81.368,66
+                     Cargo Variable +700                            $/kWh      199,4057
+
+
+TABLA DE PERDIDAS DE TRANSFORMACIÓN USUARIOS RURALES
+                5 KVA monofásico                                    kWh/mes      27
+                10 KVA monofásico                                   kWh/mes      43
+                15 KVA monofásico                                   kWh/mes      52
+                16 KVA monofásico                                   kWh/mes      57
+                10 KVA trifásico                                    kWh/mes      70
+                15 KVA trifásico                                    kWh/mes      86
+                16 KVA trifásico                                    kWh/mes      91
+                20 KVA trifásico                                    kWh/mes      108
+                25 KVA trifásico                                    kWh/mes      124
+                30 KVA trifásico                                    kWh/mes      136
+                40 KVA trifásico                                    kWh/mes      166
+                50 KVA trifásico                                    kWh/mes      186
+                63 KVA trifásico                                    kWh/mes      216
+                100 KVA trifásico                                   kWh/mes      251
+
+
+                    Tarifas otros prestadores
+
+Tarifa 3 - BT Otros prestadores (Residencial)
+                     Cargo Pot. Pico                                $/kW-mes   25.737,73
+                     Cargo Pot. F. Pico                             $/kW-mes   13.092,60
+                     Cargo Variable Pico                            $/kWh      133,2810
+                     Cargo Variable Resto                           $/kWh      129,3505
+                     Cargo Variable Valle                           $/kWh      128,6001
+
+
+Tarifa 3 - MT Otros prestadores (Residencial)
+                     Cargo Pot. Pico                                $/kW-mes   20.626,21
+                     Cargo Pot. F. Pico                             $/kW-mes   9.736,58
+                     Cargo Variable Pico                            $/kWh      120,4014
+                     Cargo Variable Resto                           $/kWh      116,8507
+                     Cargo Variable Valle                           $/kWh      116,1729
+
+Tarifa 3 - AT Otros prestadores (Residencial)
+                     Cargo Pot. Pico                                $/kW-mes   11.336,91
+                     Cargo Pot. F. Pico                             $/kW-mes   2.463,64
+                     Cargo Variable Pico                            $/kWh      115,7662
+                     Cargo Variable Resto                           $/kWh      112,3522
+                     Cargo Variable Valle                           $/kWh      111,7004
+
+Tarifa 3 - BT Otros prestadores (T4 R)
+                     Cargo Pot. Pico                                $/kW-mes   25.737,73
+                     Cargo Pot. F. Pico                             $/kW-mes   13.092,60
+                     Cargo Variable Pico                            $/kWh      133,2810
+                     Cargo Variable Resto                           $/kWh      129,3505
+                     Cargo Variable Valle                           $/kWh      128,6001
+
+Tarifa 3 - MT Otros prestadores (T4 R)
+                     Cargo Pot. Pico                                $/kW-mes   20.626,21
+                     Cargo Pot. F. Pico                             $/kW-mes   9.736,58
+                     Cargo Variable Pico                            $/kWh      120,4014
+                     Cargo Variable Resto                           $/kWh      116,8507
+                     Cargo Variable Valle                           $/kWh      116,1729
+
+Tarifa 3 - AT Otros prestadores (T4 R)
+                     Cargo Pot. Pico                                $/kW-mes   11.336,91
+                     Cargo Pot. F. Pico                             $/kW-mes   2.463,64
+                     Cargo Variable Pico                            $/kWh      115,7662
+                     Cargo Variable Resto                           $/kWh      112,3522
+                     Cargo Variable Valle                           $/kWh      111,7004
+
+Tarifa 3 - BT Otros prestadores (T4 NR)
+                     Cargo Pot. Pico                                $/kW-mes   25.737,73
+                     Cargo Pot. F. Pico                             $/kW-mes   13.092,60
+                     Cargo Variable Pico                            $/kWh      166,3039
+                     Cargo Variable Resto                           $/kWh      161,1520
+                     Cargo Variable Valle                           $/kWh      160,1696
+
+Tarifa 3 - MT Otros prestadores (T4 NR)
+                     Cargo Pot. Pico                                $/kW-mes   20.626,21
+                     Cargo Pot. F. Pico                             $/kW-mes   9.736,58
+                     Cargo Variable Pico                            $/kWh      150,2332
+                     Cargo Variable Resto                           $/kWh      145,5791
+                     Cargo Variable Valle                           $/kWh      144,6917
+
+Tarifa 3 - AT Otros prestadores (T4 NR)
+                     Cargo Pot. Pico                                $/kW-mes   11.336,91
+                     Cargo Pot. F. Pico                             $/kW-mes   2.463,64
+
+
+
+
+                                                IF-2026-40760799-GDEBA-GMOCEBA
+
+
+                                                  Página 2
+                                                página     2 de 5
+                    Cargo Variable Pico                                         $/kWh        144,4494
+                    Cargo Variable Resto                                        $/kWh        139,9745
+                    Cargo Variable Valle                                        $/kWh        139,1213
+
+Tarifa 3 - BT Otros prestadores (T1AP)
+                     Cargo Pot. Pico                                            $/kW-mes    25.737,73
+                     Cargo Pot. F. Pico                                         $/kW-mes    13.092,60
+                     Cargo Variable Pico                                        $/kWh       166,3039
+                     Cargo Variable Resto                                       $/kWh       161,1520
+                     Cargo Variable Valle                                       $/kWh       160,1696
+
+Tarifa 3 - MT Otros prestadores (T1AP)
+                     Cargo Pot. Pico                                            $/kW-mes    20.626,21
+                     Cargo Pot. F. Pico                                         $/kW-mes    9.736,58
+                     Cargo Variable Pico                                        $/kWh       150,2332
+                     Cargo Variable Resto                                       $/kWh       145,5791
+                     Cargo Variable Valle                                       $/kWh       144,6917
+
+
+Tarifa 3 - AT Otros prestadores (T1AP)
+                     Cargo Pot. Pico                                            $/kW-mes    11.336,91
+                     Cargo Pot. F. Pico                                         $/kW-mes    2.463,64
+                     Cargo Variable Pico                                        $/kWh       144,4494
+                     Cargo Variable Resto                                       $/kWh       139,9745
+                     Cargo Variable Valle                                       $/kWh       139,1213
+
+Tarifa 3 - BT Otros prestadores (No Residencial < 300 kW)
+                     Cargo Pot. Pico                                            $/kW-mes    25.737,73
+                     Cargo Pot. F. Pico                                         $/kW-mes    13.092,60
+                     Cargo Variable Pico                                        $/kWh       166,3039
+                     Cargo Variable Resto                                       $/kWh       161,1520
+                     Cargo Variable Valle                                       $/kWh       160,1696
+
+Tarifa 3 - MT Otros prestadores (No Residencial < 300 kW)
+                     Cargo Pot. Pico                                            $/kW-mes    20.626,21
+                     Cargo Pot. F. Pico                                         $/kW-mes    9.736,58
+                     Cargo Variable Pico                                        $/kWh       150,2332
+                     Cargo Variable Resto                                       $/kWh       145,5791
+                     Cargo Variable Valle                                       $/kWh       144,6917
+
+Tarifa 3 - AT Otros prestadores (No Residencial < 300 kW)
+                     Cargo Pot. Pico                                            $/kW-mes    11.336,91
+                     Cargo Pot. F. Pico                                         $/kW-mes    2.463,64
+                     Cargo Variable Pico                                        $/kWh       144,4494
+                     Cargo Variable Resto                                       $/kWh       139,9745
+                     Cargo Variable Valle                                       $/kWh       139,1213
+
+Tarifa 3 - BT Otros prestadores - No Residencial >= 300 kW
+                     Cargo Pot. Pico                                            $/kW-mes    25.737,73
+                     Cargo Pot. F. Pico                                         $/kW-mes    13.092,60
+                     Cargo Variable Pico                                        $/kWh       183,3349
+                     Cargo Variable Resto                                       $/kWh       177,5533
+                     Cargo Variable Valle                                       $/kWh       176,4503
+
+Tarifa 3 - MT Otros prestadores - No Residencial >= 300 kW
+                     Cargo Pot. Pico                                            $/kW-mes    20.626,21
+                     Cargo Pot. F. Pico                                         $/kW-mes    9.736,58
+                     Cargo Variable Pico                                        $/kWh       165,6184
+                     Cargo Variable Resto                                       $/kWh       160,3955
+                     Cargo Variable Valle                                       $/kWh       159,3991
+
+Tarifa 3 - AT Otros prestadores - No Residencial >= 300 kW
+                     Cargo Pot. Pico                                            $/kW-mes    11.336,91
+                     Cargo Pot. F. Pico                                         $/kW-mes    2.463,64
+                     Cargo Variable Pico                                        $/kWh       159,2423
+                     Cargo Variable Resto                                       $/kWh       154,2206
+                     Cargo Variable Valle                                       $/kWh       153,2625
+
+
+                    Tarifas Servicio de Peaje
+
+Tarifa 5 - Medianas demandas
+                     Cargo por Potencia                                         $/MW-mes   17.751.240,77
+                     Cargo Variable                                             $/MWh       102.725,10
+
+Tarifa 5 - Grandes demandas - BT < 300 kW
+                     Cargo Pot. Pico                                            $/MW-mes   17.647.058,76
+                     Cargo Pot. F. Pico                                         $/MW-mes   13.092.595,34
+                     Cargo Variable Pico                                        $/MWh        36.944,27
+                     Cargo Variable Resto                                       $/MWh        36.145,36
+                     Cargo Variable Valle                                       $/MWh        35.993,03
+
+Tarifa 5 - Grandes demandas - MT < 300 kW
+                     Cargo Pot. Pico                                            $/MW-mes   12.535.543,66
+                     Cargo Pot. F. Pico                                         $/MW-mes   9.736.580,51
+                     Cargo Variable Pico                                        $/MWh        20.873,55
+                     Cargo Variable Resto                                       $/MWh        20.572,49
+                     Cargo Variable Valle                                       $/MWh        20.515,09
+
+
+Tarifa 5 - Grandes demandas - AT < 300 kW
+                     Cargo Pot. Pico                                            $/MW-mes   3.246.245,23
+                     Cargo Pot. F. Pico                                         $/MW-mes   2.463.635,76
+                     Cargo Variable Pico                                        $/MWh        3.934,42
+                     Cargo Variable Resto                                       $/MWh        3.812,54
+                     Cargo Variable Valle                                       $/MWh        3.789,30
+
+
+
+
+                                                            IF-2026-40760799-GDEBA-GMOCEBA
+
+
+                                                              Página 3
+                                                            página     3 de 5
+Tarifa 5 - Grandes demandas - BT >= 300 kW
+                     Cargo Pot. Pico                                $/MW-mes   17.647.058,76
+                     Cargo Pot. F. Pico                             $/MW-mes   13.092.595,34
+                     Cargo Variable Pico                            $/MWh        40.893,88
+                     Cargo Variable Resto                           $/MWh        40.096,33
+                     Cargo Variable Valle                           $/MWh        39.925,28
+
+Tarifa 5 - Grandes demandas - MT >= 300 kW
+                     Cargo Pot. Pico                                $/MW-mes   12.535.543,66
+                     Cargo Pot. F. Pico                             $/MW-mes   9.736.580,51
+                     Cargo Variable Pico                            $/MWh        23.177,38
+                     Cargo Variable Resto                           $/MWh        22.938,53
+                     Cargo Variable Valle                           $/MWh        22.874,07
+
+Tarifa 5 - Grandes demandas - AT >= 300 kW
+                     Cargo Pot. Pico                                $/MW-mes   3.246.245,23
+                     Cargo Pot. F. Pico                             $/MW-mes   2.463.635,76
+                     Cargo Variable Pico                            $/MWh        4.337,34
+                     Cargo Variable Resto                           $/MWh        4.200,56
+                     Cargo Variable Valle                           $/MWh        4.174,46
+
+Tarifa 5 - BT Otros prestadores (Residencial)
+                     Cargo Pot. Pico                                $/MW-mes   17.647.058,76
+                     Cargo Pot. F. Pico                             $/MW-mes   13.092.595,34
+                     Cargo Variable Pico                            $/MWh        20.667,99
+                     Cargo Variable Resto                           $/MWh        20.058,48
+                     Cargo Variable Valle                           $/MWh        19.942,12
+
+Tarifa 5 - MT Otros prestadores (Residencial)
+                     Cargo Pot. Pico                                $/MW-mes   12.535.543,66
+                     Cargo Pot. F. Pico                             $/MW-mes   9.736.580,51
+                     Cargo Variable Pico                            $/MWh        7.788,42
+                     Cargo Variable Resto                           $/MWh        7.558,74
+                     Cargo Variable Valle                           $/MWh        7.514,89
+
+Tarifa 5 - AT Otros prestadores (Residencial)
+                     Cargo Pot. Pico                                $/MW-mes   3.246.245,23
+                     Cargo Pot. F. Pico                             $/MW-mes   2.463.635,76
+                     Cargo Variable Pico                            $/MWh        3.153,16
+                     Cargo Variable Resto                           $/MWh        3.060,18
+                     Cargo Variable Valle                           $/MWh        3.042,42
+
+Tarifa 5 - BT Otros prestadores (T4 R)
+                     Cargo Pot. Pico                                $/MW-mes   17.647.058,76
+                     Cargo Pot. F. Pico                             $/MW-mes   13.092.595,34
+                     Cargo Variable Pico                            $/MWh        20.667,99
+                     Cargo Variable Resto                           $/MWh        20.058,48
+                     Cargo Variable Valle                           $/MWh        19.942,12
+
+Tarifa 5 - MT Otros prestadores (T4 R)
+                     Cargo Pot. Pico                                $/MW-mes   12.535.543,66
+                     Cargo Pot. F. Pico                             $/MW-mes   9.736.580,51
+                     Cargo Variable Pico                            $/MWh        7.788,42
+                     Cargo Variable Resto                           $/MWh        7.558,74
+                     Cargo Variable Valle                           $/MWh        7.514,89
+
+Tarifa 5 - AT Otros prestadores (T4 R)
+                     Cargo Pot. Pico                                $/MW-mes   3.246.245,23
+                     Cargo Pot. F. Pico                             $/MW-mes   2.463.635,76
+                     Cargo Variable Pico                            $/MWh        3.153,16
+                     Cargo Variable Resto                           $/MWh        3.060,18
+                     Cargo Variable Valle                           $/MWh        3.042,42
+
+Tarifa 5 - BT Otros prestadores (T4 NR)
+                     Cargo Pot. Pico                                $/MW-mes   17.647.058,76
+                     Cargo Pot. F. Pico                             $/MW-mes   13.092.595,34
+                     Cargo Variable Pico                            $/MWh        25.788,87
+                     Cargo Variable Resto                           $/MWh        24.989,96
+                     Cargo Variable Valle                           $/MWh        24.837,63
+
+Tarifa 5 - MT Otros prestadores (T4 NR)
+                     Cargo Pot. Pico                                $/MW-mes   12.535.543,66
+                     Cargo Pot. F. Pico                             $/MW-mes   9.736.580,51
+                     Cargo Variable Pico                            $/MWh        9.718,15
+                     Cargo Variable Resto                           $/MWh        9.417,09
+                     Cargo Variable Valle                           $/MWh        9.359,69
+
+Tarifa 5 - AT Otros prestadores (T4 NR)
+                     Cargo Pot. Pico                                $/MW-mes   3.246.245,23
+                     Cargo Pot. F. Pico                             $/MW-mes   2.463.635,76
+                     Cargo Variable Pico                            $/MWh        3.934,42
+                     Cargo Variable Resto                           $/MWh        3.812,54
+                     Cargo Variable Valle                           $/MWh        3.789,30
+
+Tarifa 5 - BT Otros prestadores (T1AP)
+                     Cargo Pot. Pico                                $/MW-mes   17.647.058,76
+                     Cargo Pot. F. Pico                             $/MW-mes   13.092.595,34
+                     Cargo Variable Pico                            $/MWh        25.788,87
+                     Cargo Variable Resto                           $/MWh        24.989,96
+                     Cargo Variable Valle                           $/MWh        24.837,63
+
+Tarifa 5 - MT Otros prestadores (T1AP)
+                     Cargo Pot. Pico                                $/MW-mes   12.535.543,66
+                     Cargo Pot. F. Pico                             $/MW-mes   9.736.580,51
+                     Cargo Variable Pico                            $/MWh        9.718,15
+                     Cargo Variable Resto                           $/MWh        9.417,09
+
+
+
+                                                IF-2026-40760799-GDEBA-GMOCEBA
+
+
+                                                  Página 4
+                                                página     4 de 5
+                      Cargo Variable Valle                                      $/MWh        9.359,69
+
+Tarifa 5 - AT Otros prestadores (T1AP)
+                     Cargo Pot. Pico                                            $/MW-mes   3.246.245,23
+                     Cargo Pot. F. Pico                                         $/MW-mes   2.463.635,76
+                     Cargo Variable Pico                                        $/MWh        3.934,42
+                     Cargo Variable Resto                                       $/MWh        3.812,54
+                     Cargo Variable Valle                                       $/MWh        3.789,30
+
+Tarifa 5 - BT Otros prestadores (No Residencial < 300 kW)
+                     Cargo Pot. Pico                                            $/MW-mes   17.647.058,76
+                     Cargo Pot. F. Pico                                         $/MW-mes   13.092.595,34
+                     Cargo Variable Pico                                        $/MWh        25.788,87
+                     Cargo Variable Resto                                       $/MWh        24.989,96
+                     Cargo Variable Valle                                       $/MWh        24.837,63
+
+Tarifa 5 - MT Otros prestadores (No Residencial < 300 kW)
+                     Cargo Pot. Pico                                            $/MW-mes   12.535.543,66
+                     Cargo Pot. F. Pico                                         $/MW-mes   9.736.580,51
+                     Cargo Variable Pico                                        $/MWh        9.718,15
+                     Cargo Variable Resto                                       $/MWh        9.417,09
+                     Cargo Variable Valle                                       $/MWh        9.359,69
+
+Tarifa 5 - AT Otros prestadores (No Residencial < 300 kW)
+                     Cargo Pot. Pico                                            $/MW-mes   3.246.245,23
+                     Cargo Pot. F. Pico                                         $/MW-mes   2.463.635,76
+                     Cargo Variable Pico                                        $/MWh        3.934,42
+                     Cargo Variable Resto                                       $/MWh        3.812,54
+                     Cargo Variable Valle                                       $/MWh        3.789,30
+
+Tarifa 5 - BT Otros prestadores - No Residencial >= 300 kW
+                     Cargo Pot. Pico                                            $/MW-mes   17.647.058,76
+                     Cargo Pot. F. Pico                                         $/MW-mes   13.092.595,34
+                     Cargo Variable Pico                                        $/MWh        28.429,88
+                     Cargo Variable Resto                                       $/MWh        27.533,33
+                     Cargo Variable Valle                                       $/MWh        27.362,28
+
+Tarifa 5 - MT Otros prestadores - No Residencial >= 300 kW
+                     Cargo Pot. Pico                                            $/MW-mes   12.535.543,66
+                     Cargo Pot. F. Pico                                         $/MW-mes   9.736.580,51
+                     Cargo Variable Pico                                        $/MWh        10.713,38
+                     Cargo Variable Resto                                       $/MWh        10.375,53
+                     Cargo Variable Valle                                       $/MWh        10.311,07
+
+Tarifa 5 - AT Otros prestadores - No Residencial >= 300 kW
+                     Cargo Pot. Pico                                            $/MW-mes   3.246.245,23
+                     Cargo Pot. F. Pico                                         $/MW-mes   2.463.635,76
+                     Cargo Variable Pico                                        $/MWh        4.337,34
+                     Cargo Variable Resto                                       $/MWh        4.200,56
+                     Cargo Variable Valle                                       $/MWh        4.174,46
+
+
+Servicio de rehabilitación
+                     Tarifa 1 - R1                                              $           6.182,13
+                     Tarifa 1 - G y AP                                          $           37.429,78
+                     Tarifa 2 y Tarifa 3                                        $           82.271,01
+
+Conexiones domiciliarias
+                   Comunes
+                   Aéreas monofásicas                                           $            44.798,67
+                   Subterráneas                                                 $           100.308,13
+                   Aéreas trifásicas                                            $            61.111,97
+                   Subterráneas Trifásicas                                      $           153.356,38
+
+                      Especiales
+                      Aéreas monofásicas                                        $            56.503,91
+                      Subterráneas                                              $           181.799,61
+                      Aéreas trifásicas                                         $            99.549,49
+                      Subterráneas Trifásicas                                   $           187.954,16
+
+
+CARGOS POR CONTRASTE DE MEDIDORES DE ENERGÍA
+               MONOFÁSICO
+               Pequeñas in situ                                                 $            6.734,81
+               Pequeñas en Laboratorio                                          $            8.418,82
+               TRIFÁSICO
+               Pequeñas in situ                                                 $           10.101,60
+               Pequeñas en Laboratorio                                          $           15.153,36
+               Medianas y grandes demandas in situ                              $           37.414,88
+               Medianas y grandes demandas en Laboratorio                       $           50.510,51
+
+
+COSTO DE LA ENERGÍA NO SUMINISTRADA
+                CENS T1                                                         $/kWh        1.767,86
+                CENS T2 y T3                                                    $/kWh        8.163,13
+
+
+RECARGOS POR BAJO COSENO DE FI
+               SUMINISTROS EN BAJA TENSIÓN                                      $/kvarh      30,1930
+               SUMINISTROS EN BAJA TENSIÓN                                      $/kvarh      30,1930
+               SUMINISTROS EN BAJA TENSIÓN                                      $/kvarh      30,1930
+
+
+
+
+                                                            IF-2026-40760799-GDEBA-GMOCEBA
+
+
+                                                              Página 5
+                                                            página     5 de 5
+                        GOBIERNO DE LA PROVINCIA DE BUENOS AIRES
+   2026 - "Año de los Derechos Humanos por la Memoria, la Verdad y la Justicia. A 50 años de la última
+                                      Dictadura cívico militar"
+
+                                                            Hoja Adicional de Firmas
+                                                                   Informe
+
+Número: IF-2026-40760799-GDEBA-GMOCEBA
+
+                                                                                                     LA PLATA, BUENOS AIRES
+                                                                                                  Viernes 13 de Noviembre de 2026
+
+Referencia: 1_ANEXO 1 EDELAP Residencial pleno y resto
+
+
+El documento fue importado por el sistema GEDO con un total de 5 pagina/s.
+
+Digitally signed by GDE BUENOS AIRES                                        Digitally signed by GDE BUENOS AIRES
+DN: cn=GDE BUENOS AIRES, c=AR, o=MINISTERIO DE GOBIERNO BS.AS.,             DN: cn=GDE BUENOS AIRES, c=AR, o=MINISTERIO DE GOBIERNO BS.AS.,
+ou=SUBSECRETARIA DE GOBIERNO DIGITAL, serialNumber=CUIT 30715124234         ou=SUBSECRETARIA DE GOBIERNO DIGITAL, serialNumber=CUIT 30715124234
+Date: 2026.11.12 13:13:14 -03'00'                                           Date: 2026.11.13 09:25:26 -03'00'
+
+Miguel Angel Fernandez                                                      CELINA RAQUEL CADENASSO
+Personal Profesional                                                        Jefe de Área
+Gerencia Mercados                                                           Gerencia Mercados
+Organismo de Control de la Energía Eléctrica de Buenos Aires                Organismo de Control de la Energía Eléctrica de Buenos Aires
+
+
+
+
+                                                                                                                Digitally signed by GDE BUENOS AIRES
+                                                                                                                DN: cn=GDE BUENOS AIRES, c=AR, o=MINISTERIO DE
+                                                                                                                GOBIERNO BS.AS., ou=SUBSECRETARIA DE
+                                                                                                                GOBIERNO DIGITAL, serialNumber=CUIT 30715124234
+                                                                                                                Date: 2026.11.13 09:25:26 -03'00'
 
