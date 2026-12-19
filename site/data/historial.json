@@ -58459,5 +58459,1192 @@
     ]
    }
   ]
+ },
+ {
+  "id": "edes",
+  "detectado": "2026-12-19T14:53:29+00:00",
+  "sha256": "b80f7381aee495a6694ef12ac61423be37034d5da5224812ac8a14362033cb09",
+  "url": "https://www.infoedes.com/wp-content/uploads/2026/12/EDES-Cuadro-Tarifario-Diciembre_2.pdf",
+  "titulo": "Cuadro tarifario",
+  "vigencia": null,
+  "tablas": [
+   {
+    "titulo": "Página 1 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "T1 - Pequeñas demandas (menos de 10 KW de demanda)",
+      "concepto": "(consumo en KWH-Mes < 100)",
+      "unidad": null,
+      "valores": [
+       5923.42,
+       230.5992
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1 - Pequeñas demandas (menos de 10 KW de demanda) · Cargo R3 (200 < consumo en KWH-Mes s 400)",
+      "concepto": "Cargo R4 (400 < consumo en KWH-Mes < 500)",
+      "unidad": null,
+      "valores": [
+       15414.64,
+       265.4356
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1 - Pequeñas demandas (menos de 10 KW de demanda) · Cargo R3 (200 < consumo en KWH-Mes s 400)",
+      "concepto": "Cargo R5 (500 < consumo en KWH-Mes s 700)",
+      "unidad": null,
+      "valores": [
+       24748.92,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1 - Pequeñas demandas (menos de 10 KW de demanda) · Cargo R6 (700 < consumo en KWH-Mes s 1400)",
+      "concepto": "Cargo R7 (consumo en KWH-Mes > 1400)",
+      "unidad": null,
+      "valores": [
+       48952.64,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1 - Pequeñas demandas (menos de 10 KW de demanda) · Cargo RE1 (consumo en KWH-Mes < 500)",
+      "concepto": "Cargo RE2 (600 < consumo en KWH-Mes s 700)",
+      "unidad": null,
+      "valores": [
+       26718.31,
+       271.6809
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1 - Pequeñas demandas (menos de 10 KW de demanda) · Cargo RE1 (consumo en KWH-Mes < 500)",
+      "concepto": "Cargo RES (700 < consumo en KWH-Mes < 1400)",
+      "unidad": null,
+      "valores": [
+       30041.11,
+       283.4353
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1-G: Servicios generales Bajos Consumos",
+      "concepto": "Cargo GBC (consumo en KWH-Mes s 1000)",
+      "unidad": null,
+      "valores": [
+       null,
+       368.8012
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1-G: Servicios generales Altos Consumos · Cargo GAC1 (1000 < consumo en KWH-Mes s 2000) 114386,50. — 308,1138",
+      "concepto": "Cargo GAC2 (consumo en KWH-Mes > 2000)",
+      "unidad": null,
+      "valores": [
+       148240.36,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1-G: Servicio general Estacional",
+      "concepto": "Cargo GE1 (0 < consumo en kWH-Mes < 2000)",
+      "unidad": null,
+      "valores": [
+       40149.0,
+       338.2766
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa T1G BC y AC",
+      "concepto": "Tarifa T1GE",
+      "unidad": null,
+      "valores": [
+       32903.43
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa T1G BC y AC",
+      "concepto": "Tarifa 1AP",
+      "unidad": null,
+      "valores": [
+       32903.43
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 2 · 26488,21 19044,74. WWmes",
+      "concepto": "rarita 3",
+      "unidad": null,
+      "valores": [
+       80875.79
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 2 · 16415,92 18225,02 WkWemes",
+      "concepto": "aña",
+      "unidad": null,
+      "valores": [
+       101089.86
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T3 - Grandes demandas (Suministros > 50 KW de demanda) · Suministros > 300 KW de demanda (usuarios finales)",
+      "concepto": ":",
+      "unidad": null,
+      "valores": [
+       63076.55,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 4 · Cargo por servicio de conexión",
+      "concepto": "Tarifa T1RE",
+      "unidad": null,
+      "valores": [
+       47193.69,
+       127743.45
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 4 · Cargo por servicio de conexión",
+      "concepto": "Tarifa T1G BO",
+      "unidad": null,
+      "valores": [
+       53377.4,
+       162486.67
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa T1G AC · 179,0139 174,9432 $imes",
+      "concepto": "Tarifa 1AP",
+      "unidad": null,
+      "valores": [
+       53377.4,
+       162486.67
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa T1G AC · 172,8727 168,9701 SKW-mes",
+      "concepto": "Tarifa 3",
+      "unidad": null,
+      "valores": [
+       366142.22
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa T1G AC · 172,8727 168,9701 SKW-mes",
+      "concepto": "Tarifa 4",
+      "unidad": null,
+      "valores": [
+       null,
+       159638.56
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa T1G AC · Conexiones subterraneas",
+      "concepto": "Tarifa TIR",
+      "unidad": null,
+      "valores": [
+       101301.57,
+       134254.73
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa T1G AC · Conexiones subterraneas",
+      "concepto": "Tarifa TRE",
+      "unidad": null,
+      "valores": [
+       127743.45,
+       154592.86
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa T1G AC · Conexiones subterraneas",
+      "concepto": "Tarifa T1G B",
+      "unidad": null,
+      "valores": [
+       162486.67,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4 - Pequeñas demandas rurales (menos de 10 KW de demanda) · TAR: Residencial",
+      "concepto": "Cargo Variable 1 (consumo en KWH-Mes < 500)",
+      "unidad": null,
+      "valores": [
+       22026.9,
+       218.6605
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa T1G AC · Conexiones subterraneas",
+      "concepto": "Tarifa T1G AC",
+      "unidad": null,
+      "valores": [
+       162486.67
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa T1G AC · Conexiones subterraneas",
+      "concepto": "Tarifa T1GE",
+      "unidad": null,
+      "valores": [
+       null,
+       247916.55
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa T1G AC · Conexiones subterraneas",
+      "concepto": "Tarifa 1AP",
+      "unidad": null,
+      "valores": [
+       162486.67
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4 - Pequeñas demandas rurales (menos de 10 KW de demanda) · Cargo Variable 2. (500 < consumo en KWH-Mes s 700)",
+      "concepto": "Cargo Variable 3 (700 < consumo en KWH-Mes < 1400)",
+      "unidad": null,
+      "valores": [
+       null,
+       241.2118
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4 - Pequeñas demandas rurales (menos de 10 KW de demanda) · Cargo Variable 2. (500 < consumo en KWH-Mes s 700)",
+      "concepto": "Cargo Variable 4 (consumo en KWH-Mes > 1400)",
+      "unidad": null,
+      "valores": [
+       44648.92,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3",
+      "concepto": "Tarifa 4",
+      "unidad": null,
+      "valores": [
+       159638.56,
+       193243.25
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4NR: No Residencial",
+      "concepto": "Cargo Variable 1 (consumo en KWH-Mes < 500)",
+      "unidad": null,
+      "valores": [
+       22026.9,
+       255.5388
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4NR: No Residencial · Cargo Variable 2 . (500 < consumo en KWH-Mes s 700)",
+      "concepto": "Cargo Variable 3. (700 < consumo en KWH-Mes < 1400)",
+      "unidad": null,
+      "valores": [
+       39112.25,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4NR: No Residencial · Cargo Variable 2 . (500 < consumo en KWH-Mes s 700)",
+      "concepto": "Cargo Variable 4. (consumo en KWH-Mes > 1400)",
+      "unidad": null,
+      "valores": [
+       44648.92,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa 3 · Medianas y grandes demandas in situ",
+      "concepto": "Medianas y grandes demandas en Laboratorio",
+      "unidad": null,
+      "valores": [
+       50959.38
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 2 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "T1R: Residencial",
+      "concepto": "Cargo variable 1 (consumo en KWH-Mes < 100)",
+      "unidad": null,
+      "valores": [
+       5923.42,
+       117.7136,
+       230.5992
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1R: Residencial",
+      "concepto": "Cargo variable 2 (100 < consumo en KWH-Mes < 200)",
+      "unidad": null,
+      "valores": [
+       9086.97,
+       133.8473,
+       244.6715
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1R: Residencial",
+      "concepto": "Cargo variable 3 (200 < consumo en KWH-Mes < 400)",
+      "unidad": null,
+      "valores": [
+       12409.44,
+       147.9386,
+       257.1585
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1R: Residencial",
+      "concepto": "Cargo variable 4 (400 < consumo en KWH-Mes < 500)",
+      "unidad": null,
+      "valores": [
+       15414.64,
+       157.8095,
+       265.4356
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1R: Residencial",
+      "concepto": "Cargo variable 5 (500 < consumo en KWH-Mes < 700)",
+      "unidad": null,
+      "valores": [
+       24748.92,
+       172.3549,
+       279.981
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1R: Residencial",
+      "concepto": "Cargo variable 6 (700 < consumo en KWH-Mes s 1400)",
+      "unidad": null,
+      "valores": [
+       40093.86,
+       189.0359,
+       296.6621
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1R: Residencial",
+      "concepto": "Cargo variable 7 (consumo en KWH-Mes > 1400)",
+      "unidad": null,
+      "valores": [
+       48952.64,
+       211.6758,
+       319.302
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1R: Residencial · TIRE: Residencial Estacional",
+      "concepto": "Cargo variable 1 (consumo en KWh-Mes < 500)",
+      "unidad": null,
+      "valores": [
+       23554.34,
+       null,
+       255.1027
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1R: Residencial · TIRE: Residencial Estacional",
+      "concepto": "Cargo variable 2 (500 < consumo en KWH-Mes < 700)",
+      "unidad": null,
+      "valores": [
+       26718.31,
+       116.0519,
+       271.6809
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1R: Residencial · TIRE: Residencial Estacional",
+      "concepto": "Cargo variable 3. (700 < consumo en KWH-Mes s 1400)",
+      "unidad": null,
+      "valores": [
+       30041.11,
+       127.5834,
+       283.4353
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1R: Residencial · TIRE: Residencial Estacional",
+      "concepto": "Cargo variable 4 (consumo en KWH-Mes > 1400)",
+      "unidad": null,
+      "valores": [
+       33046.53,
+       150.6034,
+       306.7547
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1R: Residencial",
+      "concepto": "Cargo variable 1 (consumo en KWH-Mes < 500)",
+      "unidad": null,
+      "valores": [
+       22026.9,
+       108.4215,
+       218.6605
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1R: Residencial",
+      "concepto": "Cargo variable 2 (500 < consumo en KWH-Mes < 700)",
+      "unidad": null,
+      "valores": [
+       null,
+       120.3864,
+       230.6254
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1R: Residencial",
+      "concepto": "Cargo variable 3 (700 < consumo en KWH-Mes < 1400)",
+      "unidad": null,
+      "valores": [
+       39112.25,
+       130.9728,
+       241.2118
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1R: Residencial",
+      "concepto": "Cargo variable 4 (consumo en KWH-Mes > 1400)",
+      "unidad": null,
+      "valores": [
+       44648.92,
+       147.6269,
+       null
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 3 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "T1G-EBP - Entidad de bien público",
+      "concepto": "Cargo variable 1 (consumo en KWH-Mes s 100)",
+      "unidad": null,
+      "valores": [
+       5923.42,
+       117.7136
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1G-EBP - Entidad de bien público",
+      "concepto": "Cargo variable 2 (100 < consumo en KWH-Mes s 200)",
+      "unidad": null,
+      "valores": [
+       9086.97,
+       133.8473
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa Social Y EBP · Cargo variable R2 (100 < consumo en kWH-Mes s 300 o primeros 150) — 332497 84.7011 1906.5264 2600.00",
+      "concepto": "Cargo variable R2 (300 < consumo en kWH-Mes s 200)",
+      "unidad": null,
+      "valores": [
+       9086.97,
+       null,
+       244.6715,
+       4400.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1G-EBP - Entidad de bien público",
+      "concepto": "Cargo variable 3 (200 < consumo en KWH-Mes < 400)",
+      "unidad": null,
+      "valores": [
+       12409.44,
+       147.9386
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1G-EBP - Entidad de bien público",
+      "concepto": "Cargo variable 4 (400 < consumo en KWH-Mes s 500)",
+      "unidad": null,
+      "valores": [
+       15414.64,
+       157.8095
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1G-EBP - Entidad de bien público",
+      "concepto": "Cargo variable 5 (500 < consumo en KWH-Mes s 700)",
+      "unidad": null,
+      "valores": [
+       24748.92,
+       172.3549
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1G-EBP - Entidad de bien público",
+      "concepto": "Cargo variable 6 (700 < consumo en KWH-Mes < 1400)",
+      "unidad": null,
+      "valores": [
+       40093.86,
+       189.0359
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1G-EBP - Entidad de bien público",
+      "concepto": "Cargo variable 7 (consumo en KWH-Mes > 1400)",
+      "unidad": null,
+      "valores": [
+       48952.64,
+       211.6758
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4G-EBP - Entidad de bien público",
+      "concepto": "Cargo variable 1 (consumo en KWH-Mes s 500)",
+      "unidad": null,
+      "valores": [
+       22026.9,
+       108.4215
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa Social Y EBP · Cargo variable RO 700 < consumo en KWH-Mes < 1400 (excedente 40093,86 298,6621 296,6621 27000,00",
+      "concepto": "Cargo variable R7 consumo en KWH-Mes > 1400 (excedente)",
+      "unidad": null,
+      "valores": [
+       48952.64,
+       319.302,
+       319.302,
+       27000.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4G-EBP - Entidad de bien público",
+      "concepto": "Cargo variable 2 (500 < consumo en KWH-Mes < 700)",
+      "unidad": null,
+      "valores": [
+       30411.54,
+       120.3864
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4G-EBP - Entidad de bien público",
+      "concepto": "Cargo variable 3 (700 < consumo en KWH-Mes < 1400)",
+      "unidad": null,
+      "valores": [
+       39112.25,
+       130.9728
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa Social Y EBP · TAR: Residencial",
+      "concepto": "(consumo en kWH-Mes primeros 100)",
+      "unidad": null,
+      "valores": [
+       7427.22,
+       76.3688,
+       186.6078,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4G-EBP - Entidad de bien público",
+      "concepto": "Cargo variable 4 (consumo en KWH-Mes > 1400)",
+      "unidad": null,
+      "valores": [
+       44648.92,
+       147.6269
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa Social Y EBP · TAR: Residencial",
+      "concepto": "(100 < consumo en KWH-Mes < 150)",
+      "unidad": null,
+      "valores": [
+       7427.22,
+       76.3688,
+       186.6078,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R1 · (200 < consumo en kWH-Mes < 300 o siguientes 100) 22026,90 218,6605 218,6605 12,000.00",
+      "concepto": "(800 < consumo en KWH-Mes < 400)",
+      "unidad": null,
+      "valores": [
+       22026.9,
+       218.6605,
+       218.6605,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R1 · (200 < consumo en kWH-Mes < 300 o siguientes 100) 22026,90 218,6605 218,6605 12,000.00",
+      "concepto": "(400 < consumo en KWH-Mes <500)",
+      "unidad": null,
+      "valores": [
+       22026.9,
+       218.6605,
+       218.6605,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R2",
+      "concepto": "(500 < consumo en KWH-Mes < 700)",
+      "unidad": null,
+      "valores": [
+       30411.54,
+       230.6254,
+       230.6254,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R3",
+      "concepto": "(700 < consumo en KWH-Mes < 1400)",
+      "unidad": null,
+      "valores": [
+       39112.25,
+       241.2118,
+       241.2118,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R4",
+      "concepto": "(consumo en KWH-Mes > 1400)",
+      "unidad": null,
+      "valores": [
+       44648.92,
+       257.8659,
+       257.8659,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R4 · Cargo variable RS (200 < consumo en KWH-Mes s 800 o segundos 150) 12409,44 257,1585 12000,00",
+      "concepto": "Cargo variable 3. (300 < consumo en KWH-Mes s 400)",
+      "unidad": null,
+      "valores": [
+       12409.44,
+       null,
+       12000.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R4 · Cargo variable RS (200 < consumo en KWH-Mes s 800 o segundos 150) 12409,44 257,1585 12000,00",
+      "concepto": "Cargo variable 4. (400 < consumo en KWH-Mes <500)",
+      "unidad": null,
+      "valores": [
+       15414.64,
+       null,
+       17500.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R4 · Cargo variable R6 700 < consumo en KWH-Mes < 1400 (excedente) 40093,86 296/6621 27000,00",
+      "concepto": "Cargo variable R7 consumo en KWH-Mes > 1400 (excedente)",
+      "unidad": null,
+      "valores": [
+       48952.64,
+       319.302,
+       27000.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R4 · (consumo en kWH-Mes primeros 100)",
+      "concepto": "(100 < consumo en kWH-Mes < 300)",
+      "unidad": null,
+      "valores": [
+       7427.22,
+       null,
+       3600.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R4 · (consumo en kWH-Mes primeros 100)",
+      "concepto": "(800 < consumo en kWH-Mes < 200)",
+      "unidad": null,
+      "valores": [
+       22026.9,
+       null,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R4 · (consumo en kWH-Mes primeros 100)",
+      "concepto": "(200 < consumo en kWH-Mes s 300)",
+      "unidad": null,
+      "valores": [
+       22026.9,
+       null,
+       12000.0
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R4 · (consumo en kWH-Mes primeros 100)",
+      "concepto": "(800 < consumo en kWH-Mes < 400)",
+      "unidad": null,
+      "valores": [
+       22026.9,
+       null,
+       12000.0
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 4 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "T3 - Grandes demandas · Clubes de barrio y pueblo",
+      "concepto": "Cargo variable 1 - (consumo en KWH-Mes < 100)",
+      "unidad": null,
+      "valores": [
+       null,
+       117.7136
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T3 - Grandes demandas · Clubes de barrio y pueblo",
+      "concepto": "Cargo variable 2. (100 < consumo en KWH-Mes s 200)",
+      "unidad": null,
+      "valores": [
+       9086.97,
+       133.8473
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T3 - Grandes demandas · Clubes de barrio y pueblo",
+      "concepto": "'argo variable 3 (200 < consumo en KWH-Mes < 400)",
+      "unidad": null,
+      "valores": [
+       12409.44,
+       147.9386
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T3 - Grandes demandas · Clubes de barrio y pueblo",
+      "concepto": "Cargo variable 4 (400 < consumo en KWH-Mes < 500)",
+      "unidad": null,
+      "valores": [
+       15414.64,
+       157.8095
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T3 - Grandes demandas · Cargo variable 5. (500 < consumo en KWH-Mes < 700)",
+      "concepto": "Cargo variable 6 (700 < consumo en KWH-Mes < 1400)",
+      "unidad": null,
+      "valores": [
+       40093.86,
+       189.0359
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T3 - Grandes demandas · Cargo variable 5. (500 < consumo en KWH-Mes < 700)",
+      "concepto": "Cargo variable 7 — (consumo en KWH-Mes > 1400)",
+      "unidad": null,
+      "valores": [
+       null,
+       211.6758
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1RE: Residencial Estacional Club",
+      "concepto": "Cargo variable 1 (400 < consumo en KWH-Mes s 500)",
+      "unidad": null,
+      "valores": [
+       23554.34,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1RE: Residencial Estacional Club · Cargo variable 2 (500 < consumo en KWH-Mes < 700)",
+      "concepto": "Cargo variable 3 (700 < consumo en KWH-Mes < 1400)",
+      "unidad": null,
+      "valores": [
+       30041.11,
+       127.5834
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1RE: Residencial Estacional Club · Cargo variable 2 (500 < consumo en KWH-Mes < 700)",
+      "concepto": "Cargo variable 4 (consumo en KWH-Mes > 1400)",
+      "unidad": null,
+      "valores": [
+       33046.53,
+       150.6034
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1G: Servicio General Bajos Consumos",
+      "concepto": "Cargo variable (consumo en KWH-Mes < 1000)",
+      "unidad": null,
+      "valores": [
+       23013.74,
+       221.6609
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1G: Servicio General Altos Consumos",
+      "concepto": "Cargo variable (1000 < consumo en KWH-Mes <2000)",
+      "unidad": null,
+      "valores": [
+       108842.04,
+       161.5179
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1GE: Servicio General Estacional Club",
+      "concepto": "Cargo variable (consumo en KWH-Mes < 2000)",
+      "unidad": null,
+      "valores": [
+       40149.0,
+       null
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R: Residencial Club",
+      "concepto": "Cargo variable 2 (500 < consumo en KWH-Mes < 700)",
+      "unidad": null,
+      "valores": [
+       30411.54,
+       120.3864
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R: Residencial Club",
+      "concepto": "Cargo variable 3 (700 < consumo en KWH-Mes < 1400)",
+      "unidad": null,
+      "valores": [
+       39112.25,
+       130.9728
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R: Residencial Club",
+      "concepto": "Cargo variable 4 (consumo en KWH-Mes > 1400)",
+      "unidad": null,
+      "valores": [
+       44648.92,
+       147.6269
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R: Residencial Club · TANR: No Residencial Club",
+      "concepto": "Cargo variable 1 (490 < consumo en KWH-Mes < 500)",
+      "unidad": null,
+      "valores": [
+       22026.9,
+       116.3823
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R: Residencial Club · TANR: No Residencial Club",
+      "concepto": "Cargo variable 2 (500 < consumo en KWH-Mes s 700)",
+      "unidad": null,
+      "valores": [
+       30411.54,
+       129.9092
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R: Residencial Club · TANR: No Residencial Club",
+      "concepto": "Cargo variable 3. (700 < consumo en KWH-Mes s 1400)",
+      "unidad": null,
+      "valores": [
+       39112.25,
+       141.9991
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R: Residencial Club · TANR: No Residencial Club",
+      "concepto": "Cargo variable 4 (consumo en KWH-Mes > 1400)",
+      "unidad": null,
+      "valores": [
+       44648.92,
+       null
+      ],
+      "columnas": null
+     }
+    ]
+   },
+   {
+    "titulo": "Página 7 — transcripción por OCR",
+    "filas": [
+     {
+      "grupo": "Tarifa de inyección para Usuarios-Generadores · TAR y TIRE: Residencial y residencial estacional",
+      "concepto": "Precio variable por energía",
+      "unidad": null,
+      "valores": [
+       127.0083
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "Tarifa de inyección para Usuarios-Generadores · TAR y TIRE: Residencial y residencial estacional",
+      "concepto": "Precio variable por energía (hasta 200 kwh/mes para beneficiarios del SEF",
+      "unidad": null,
+      "valores": [
+       43.7275
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1G y T1GE: Servicio general y general estacional",
+      "concepto": "Precio variable por energía",
+      "unidad": null,
+      "valores": [
+       157.3229
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2BT Suministros en baja tensión",
+      "concepto": "Precio variable por energía en pico",
+      "unidad": null,
+      "valores": [
+       149.7464
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2BT Suministros en baja tensión",
+      "concepto": "Precio variable por energía fuera de pico",
+      "unidad": null,
+      "valores": [
+       144.9499
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT Suministros en media tensión · peo verso por energía o pico",
+      "concepto": "recio variable por energía fuera de pico",
+      "unidad": null,
+      "valores": [
+       141.4146
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R: Residencial",
+      "concepto": "Precio variable por energía N1",
+      "unidad": null,
+      "valores": [
+       114.0413
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4R: Residencial",
+      "concepto": "Precio variable por energía N2 hasta 200 kwh/mes para beneficiarios del SEF",
+      "unidad": null,
+      "valores": [
+       39.3282
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T4NR: No Residencial",
+      "concepto": "Precio variable por energía",
+      "unidad": null,
+      "valores": [
+       142.1165
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1R: Residencial y residencial estacional",
+      "concepto": "Precio variable por energía N2",
+      "unidad": null,
+      "valores": [
+       43.7275
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T1G: Servicio general y servicio general estacional",
+      "concepto": "Precio variable por energía",
+      "unidad": null,
+      "valores": [
+       43.5363
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2BT: Suministros en baja tensión",
+      "concepto": "Precio variable por energía en pico",
+      "unidad": null,
+      "valores": [
+       41.089
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2BT: Suministros en baja tensión",
+      "concepto": "Precio variable por energía fuera de pico",
+      "unidad": null,
+      "valores": [
+       40.1742
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT: Suministros en media tensión",
+      "concepto": "Precio variable por energía en pico",
+      "unidad": null,
+      "valores": [
+       40.0868
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T2MT: Suministros en media tensión",
+      "concepto": "Precio variable por energía fuera de pico",
+      "unidad": null,
+      "valores": [
+       39.1943
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T3BT: Suministros en baja tensión",
+      "concepto": "Precio variable por energía en pico",
+      "unidad": null,
+      "valores": [
+       41.089
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T3BT: Suministros en baja tensión",
+      "concepto": "Precio variable por energía en resto",
+      "unidad": null,
+      "valores": [
+       40.204
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T3MT: Suministros en media tensión",
+      "concepto": "Precio variable por energía en pico",
+      "unidad": null,
+      "valores": [
+       40.0868
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T3MT: Suministros en media tensión",
+      "concepto": "Precio variable por energía en resto",
+      "unidad": null,
+      "valores": [
+       39.2234
+      ],
+      "columnas": null
+     },
+     {
+      "grupo": "T3MT: Suministros en media tensión",
+      "concepto": "Precio variable por energía en valle",
+      "unidad": null,
+      "valores": [
+       39.0586
+      ],
+      "columnas": null
+     }
+    ]
+   }
+  ]
  }
 ]

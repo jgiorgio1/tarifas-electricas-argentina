@@ -1,4 +1,4 @@
-                                                 ANEXO 3
+                                                ANEXO 45
                                        CUADRO TARIFARIO DE EDEN S.A.
 
  TARIFA APLICABLE A "DEMANDA RESIDENCIAL", "DEMANDA NO RESIDENCIAL HASTA 10 KW", "DEMANDA ALUMBRADO
@@ -8,161 +8,161 @@
 
 T1 - PEQUEÑAS DEMANDAS (menos de 10 kW de demanda)
     T1R - RESIDENCIAL
-       CARGO FIJO R1                                                                                   5.304,39 $/mes
-       CARGO VARIABLE R1        (consumo en kWH-Mes ≤ 100)                                            229,0605 $/kWh
-       CARGO FIJO R2                                                                                   8.148,47 $/mes
-       CARGO VARIABLE R2 ( 100 < consumo en kWH-Mes ≤ 200)                                            236,5208 $/kWh
-       CARGO FIJO R3                                                                                 11.132,88 $/mes
-       CARGO VARIABLE R3 ( 200 < consumo en kWH-Mes ≤ 400)                                            250,9090 $/kWh
-       CARGO FIJO R4                                                                                 13.833,74 $/mes
-       CARGO VARIABLE R4 ( 400 < consumo en kWH-Mes ≤ 500)                                            262,1390 $/kWh
-       CARGO FIJO R5                                                                                 22.222,02 $/mes
-       CARGO VARIABLE R5 ( 500 < consumo en kWH-Mes ≤ 700)                                            272,4594 $/kWh
-       CARGO FIJO R6                                                                                 36.011,26 $/mes
-       CARGO VARIABLE R6 ( 700 < consumo en kWH-Mes ≤ 1400)                                           287,3954 $/kWh
-       CARGO FIJO R7                                                                                 43.971,95 $/mes
-       CARGO VARIABLE R7 (consumo en kWH-Mes > 1400)                                                  307,7995 $/kWh
+       CARGO FIJO R1                                                                                   5.240,40 $/mes
+       CARGO VARIABLE R1        (consumo en kWH-Mes ≤ 100)                                            227,7806 $/kWh
+       CARGO FIJO R2                                                                                   8.049,70 $/mes
+       CARGO VARIABLE R2 ( 100 < consumo en kWH-Mes ≤ 200)                                            235,0049 $/kWh
+       CARGO FIJO R3                                                                                 10.997,62 $/mes
+       CARGO VARIABLE R3 ( 200 < consumo en kWH-Mes ≤ 400)                                            249,1032 $/kWh
+       CARGO FIJO R4                                                                                 13.665,46 $/mes
+       CARGO VARIABLE R4 ( 400 < consumo en kWH-Mes ≤ 500)                                            260,0835 $/kWh
+       CARGO FIJO R5                                                                                 21.951,19 $/mes
+       CARGO VARIABLE R5 ( 500 < consumo en kWH-Mes ≤ 700)                                            270,2730 $/kWh
+       CARGO FIJO R6                                                                                 35.571,83 $/mes
+       CARGO VARIABLE R6 ( 700 < consumo en kWH-Mes ≤ 1400)                                           285,0233 $/kWh
+       CARGO FIJO R7                                                                                 43.435,19 $/mes
+       CARGO VARIABLE R7 (consumo en kWH-Mes > 1400)                                                  305,1694 $/kWh
     T1RE - RESIDENCIAL ESTACIONAL
-       CARGO FIJO RE1                                                                                21.386,23 $/mes
-       CARGO VARIABLE RE1 (consumo en kWH-Mes ≤ 500)                                                  259,8977 $/kWh
-       CARGO FIJO RE2                                                                                24.229,47 $/mes
-       CARGO VARIABLE RE2 ( 500 < consumo en kWH-Mes ≤ 700)                                           274,5804 $/kWh
-       CARGO FIJO RE3                                                                                27.215,38 $/mes
-       CARGO VARIABLE RE3 ( 700 < consumo en kWH-Mes ≤ 1400)                                          286,2670 $/kWh
-       CARGO FIJO RE4                                                                                29.915,87 $/mes
-       CARGO VARIABLE RE4 (consumo en kWH-Mes > 1400)                                                 307,0093 $/kWh
+       CARGO FIJO RE1                                                                                21.131,54 $/mes
+       CARGO VARIABLE RE1 (consumo en kWH-Mes ≤ 500)                                                  261,1283 $/kWh
+       CARGO FIJO RE2                                                                                23.940,02 $/mes
+       CARGO VARIABLE RE2 ( 500 < consumo en kWH-Mes ≤ 700)                                           275,6542 $/kWh
+       CARGO FIJO RE3                                                                                26.889,42 $/mes
+       CARGO VARIABLE RE3 ( 700 < consumo en kWH-Mes ≤ 1400)                                          287,2038 $/kWh
+       CARGO FIJO RE4                                                                                29.556,89 $/mes
+       CARGO VARIABLE RE4 (consumo en kWH-Mes > 1400)                                                 307,6937 $/kWh
     T1G - SERVICIO GENERAL BAJOS CONSUMOS
-       CARGO FIJO GBC                                                                                21.305,83 $/mes
-       CARGO VARIABLE GBC (consumo en kWH-Mes ≤ 1000)                                                 356,7090 $/kWh
+       CARGO FIJO GBC                                                                                21.048,95 $/mes
+       CARGO VARIABLE GBC (consumo en kWH-Mes ≤ 1000)                                                 332,7078 $/kWh
     T1G - SERVICIO GENERAL ALTOS CONSUMOS
-       CARGO FIJO GAC1                                                                              105.916,11 $/mes
-       CARGO VARIABLE ( 1000 < consumo en kWH-Mes < 2000)                                             296,5459 $/kWh
-       CARGO FIJO GAC2                                                                              136.337,35 $/mes
-       CARGO VARIABLE ( consumo en kWH-Mes >= 2000)                                                   297,2125 $/kWh
+       CARGO FIJO GAC1                                                                              105.088,12 $/mes
+       CARGO VARIABLE ( 1000 < consumo en kWH-Mes < 2000)                                             272,8155 $/kWh
+       CARGO FIJO GAC2                                                                              135.137,42 $/mes
+       CARGO VARIABLE ( consumo en kWH-Mes >= 2000)                                                   273,4718 $/kWh
     T1GE - SERVICIO GENERAL ESTACIONAL
-       CARGO FIJO GE1                                                                                35.875,52 $/mes
-       CARGO VARIABLE GE1 ( 0 < consumo en kWH-Mes < 2000)                                            346,0255 $/kWh
-       CARGO FIJO GE2                                                                                44.362,46 $/mes
-       CARGO VARIABLE GE2 ( consumo en kWH-Mes >= 2000)                                               387,0484 $/kWh
+       CARGO FIJO GE1                                                                                35.445,88 $/mes
+       CARGO VARIABLE GE1 ( 0 < consumo en kWH-Mes < 2000)                                            325,3564 $/kWh
+       CARGO FIJO GE2                                                                                43.815,73 $/mes
+       CARGO VARIABLE GE2 ( consumo en kWH-Mes >= 2000)                                               367,9353 $/kWh
     T1AP - ALUMBRADO PÚBLICO
-       CARGO FIJO                                                                                     9.285,80 $/factura
-       CARGO VARIABLE                                                                                267,3601 $/kWh
+       CARGO FIJO                                                                                     9.175,69 $/factura
+       CARGO VARIABLE                                                                                244,0304 $/kWh
 
 T2 - MEDIANAS DEMANDAS (de 10 kW a menos de 50 kW de demanda)
    T2BT -SUMINISTROS EN BAJA TENSIÓN
-      CARGO FIJO                                                                                     56.674,72 $/mes
-      CARGO POR POTENCIA EN PICO                                                                     18.184,19 $/kW-mes
-      CARGO POR POTENCIA FUERA PICO                                                                  12.440,78 $/kW-mes
-      CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                    165,6405 $/kWh
-      CARGO VARIABLE POR ENERGÍA DEMANDADA FUERA DE PICO                                              162,7397 $/kWh
+      CARGO FIJO                                                                                     56.002,69 $/mes
+      CARGO POR POTENCIA EN PICO                                                                     18.203,50 $/kW-mes
+      CARGO POR POTENCIA FUERA PICO                                                                  12.392,27 $/kW-mes
+      CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                    142,5672 $/kWh
+      CARGO VARIABLE POR ENERGÍA DEMANDADA FUERA DE PICO                                              141,4992 $/kWh
    T2MT - SUMINISTROS EN MEDIA TENSIÓN
-      CARGO FIJO                                                                                     85.870,75 $/mes
-      CARGO POR POTENCIA EN PICO                                                                     14.127,72 $/kW-mes
-      CARGO POR POTENCIA FUERA PICO                                                                  10.702,82 $/kW-mes
-      CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                    162,0184 $/kWh
-      CARGO VARIABLE POR ENERGÍA DEMANDADA FUERA DE PICO                                              159,0268 $/kWh
+      CARGO FIJO                                                                                     84.852,52 $/mes
+      CARGO POR POTENCIA EN PICO                                                                     14.185,14 $/kW-mes
+      CARGO POR POTENCIA FUERA PICO                                                                  10.670,64 $/kW-mes
+      CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                    139,5018 $/kWh
+      CARGO VARIABLE POR ENERGÍA DEMANDADA FUERA DE PICO                                              138,3008 $/kWh
 
 T3 - GRANDES DEMANDAS
    T3BT - SUMINISTROS EN BAJA TENSIÓN
       SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)
-      CARGO FIJO                                                                                     54.969,88 $/mes
-      CARGO POR POTENCIA EN PICO                                                                     24.748,01 $/kW-mes
-      CARGO POR POTENCIA FUERA PICO                                                                  15.252,89 $/kW-mes
+      CARGO FIJO                                                                                     54.318,06 $/mes
+      CARGO POR POTENCIA EN PICO                                                                     24.765,71 $/kW-mes
+      CARGO POR POTENCIA FUERA PICO                                                                  15.203,70 $/kW-mes
       SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)
-      CARGO FIJO                                                                                     46.444,13 $/mes
-      CARGO POR POTENCIA EN PICO                                                                     12.451,77 $/kW-mes
-      CARGO POR POTENCIA FUERA PICO                                                                   5.336,47 $/kW-mes
+      CARGO FIJO                                                                                     45.893,41 $/mes
+      CARGO POR POTENCIA EN PICO                                                                     12.615,27 $/kW-mes
+      CARGO POR POTENCIA FUERA PICO                                                                   5.406,55 $/kW-mes
    CARGOS VARIABLES
       DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)
-      CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                    120,0028 $/kWh
-      CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                   116,4626 $/kWh
-      CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                   115,7868 $/kWh
+      CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                    117,5969 $/kWh
+      CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                   114,9777 $/kWh
+      CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                   114,6707 $/kWh
       DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)
-      CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                    149,7464 $/kWh
-      CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                   145,1061 $/kWh
-      CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                   144,2213 $/kWh
+      CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                    126,9041 $/kWh
+      CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                   124,0227 $/kWh
+      CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                   123,6848 $/kWh
       DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)
-      CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                    120,0028 $/kWh
-      CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                   116,4626 $/kWh
-      CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                   115,7868 $/kWh
+      CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                    117,5969 $/kWh
+      CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                   114,9777 $/kWh
+      CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                   114,6707 $/kWh
       DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)
-      CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                    149,7464 $/kWh
-      CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                   145,1061 $/kWh
-      CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                   144,2213 $/kWh
+      CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                    126,9041 $/kWh
+      CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                   124,0227 $/kWh
+      CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                   123,6848 $/kWh
 
 
 
 
-                                                                   IF-2026-40763070-GDEBA-GMOCEBA
+                                                                   IF-2026-27778714-GDEBA-GMOCEBA
                                                                Página 1
 
                                                                   página 1 de 5
      DISTRIBUIDORES MUNICIPALES(Alumbrado Público)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                      149,7464 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                     145,1061 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                     144,2213 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                      126,9041 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                     124,0227 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                     123,6848 $/kWh
      DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       149,7464 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      145,1061 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      144,2213 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       126,9041 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      124,0227 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      123,6848 $/kWh
      DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       165,0861 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      159,8787 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      158,8852 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       141,0776 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      137,7976 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      137,4138 $/kWh
      USUARIOS FINALES Suministros entre 50 y 300kW de Demanda
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       161,1098 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      156,4772 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      155,5862 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       138,1080 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      135,2341 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      134,8901 $/kWh
      USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       177,1307 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      171,9467 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      170,9424 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       152,9517 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      149,6944 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      149,3000 $/kWh
   T3MT - SUMINISTROS EN MEDIA TENSIÓN
      SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)
-     CARGO FIJO                                                                                        80.083,43 $/mes
-     CARGO POR POTENCIA EN PICO                                                                        19.888,82 $/kW-mes
-     CARGO POR POTENCIA FUERA PICO                                                                     13.171,53 $/kW-mes
+     CARGO FIJO                                                                                        79.133,82 $/mes
+     CARGO POR POTENCIA EN PICO                                                                        19.960,82 $/kW-mes
+     CARGO POR POTENCIA FUERA PICO                                                                     13.145,60 $/kW-mes
      SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)
-     CARGO FIJO                                                                                        70.370,38 $/mes
-     CARGO POR POTENCIA EN PICO                                                                         9.596,06 $/kW-mes
-     CARGO POR POTENCIA FUERA PICO                                                                      4.112,60 $/kW-mes
+     CARGO FIJO                                                                                        69.535,94 $/mes
+     CARGO POR POTENCIA EN PICO                                                                         9.790,11 $/kW-mes
+     CARGO POR POTENCIA FUERA PICO                                                                      4.195,76 $/kW-mes
   CARGOS VARIABLES
      DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       117,0759 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      113,6221 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      112,9627 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       114,7286 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      112,1734 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      111,8738 $/kWh
      DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       146,0940 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      141,5669 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      140,7037 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       123,8089 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      120,9978 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      120,6681 $/kWh
      DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       117,0759 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      113,6221 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      112,9627 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       114,7286 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      112,1734 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      111,8738 $/kWh
      DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       146,0940 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      141,5669 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      140,7037 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       123,8089 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      120,9978 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      120,6681 $/kWh
      DISTRIBUIDORES MUNICIPALES(Alumbrado Público)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                      146,0940 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                     141,5669 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                     140,7037 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                      123,8089 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                     120,9978 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                     120,6681 $/kWh
      DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       146,0940 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      141,5669 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      140,7037 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       123,8089 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      120,9978 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      120,6681 $/kWh
      DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       161,0596 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      155,9792 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      155,0099 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       137,6367 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      134,4366 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      134,0622 $/kWh
      USUARIOS FINALES Suministros entre 50 y 300kW de Demanda
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                      157,4370 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                     152,9095 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                     152,0482 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                      134,9925 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                     132,1810 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                     131,8533 $/kWh
      USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       173,0764 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      168,0260 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      167,0395 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       149,4833 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      146,3126 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      145,9211 $/kWh
   T3AT - SUMINISTROS EN ALTA TENSIÓN
      CARGO FIJO                                                                                                 $/mes
      CARGO POR POTENCIA EN PICO                                                                                 $/kW-mes
@@ -173,28 +173,28 @@ T3 - GRANDES DEMANDAS
 
 T4 - PEQUEÑAS DEMANDAS RURALES (menos de 10 kW de potencia)
    T4R- PEQUEÑAS DEMANDAS RURALES RESIDENCIALES
-     CARGO FIJO T4R1                                                                                   22.195,71 $/mes
-     CARGO VARIABLE T4R1 (consumo en kWH-Mes ≤ 500)                                                     221,3189 $/kWh
-     CARGO FIJO T4R2                                                                                   29.895,04 $/mes
-     CARGO VARIABLE T4R2 ( 500 < consumo en kWH-Mes ≤ 700)                                              230,3354 $/kWh
-     CARGO FIJO T4R3                                                                                   37.883,04 $/mes
-     CARGO VARIABLE T4R3 ( 700 < consumo en kWH-Mes ≤ 1400)                                             237,1086 $/kWh
-     CARGO FIJO T4R4                                                                                   42.966,54 $/mes
-     CARGO VARIABLE T4R4        (consumo en kWH-Mes > 1400)                                             251,2858 $/kWh
+     CARGO FIJO T4R1                                                                                   21.931,11 $/mes
+     CARGO VARIABLE T4R1 (consumo en kWH-Mes ≤ 500)                                                     220,6827 $/kWh
+     CARGO FIJO T4R2                                                                                   29.536,36 $/mes
+     CARGO VARIABLE T4R2 ( 500 < consumo en kWH-Mes ≤ 700)                                              229,5851 $/kWh
+     CARGO FIJO T4R3                                                                                   37.426,77 $/mes
+     CARGO VARIABLE T4R3 ( 700 < consumo en kWH-Mes ≤ 1400)                                             236,2712 $/kWh
+     CARGO FIJO T4R4                                                                                   42.448,15 $/mes
+     CARGO VARIABLE T4R4        (consumo en kWH-Mes > 1400)                                             250,2679 $/kWh
   T4NR- PEQUEÑAS DEMANDAS RURALES NO RESIDENCIALES
-     CARGO FIJO T4NR1                                                                                  22.195,71 $/mes
-     CARGO VARIABLE T4NR1 (consumo en kWH-Mes ≤ 500)                                                    258,1972 $/kWh
-     CARGO FIJO T4NR2                                                                                  29.895,04 $/mes
-     CARGO VARIABLE T4NR2 ( 500 < consumo en kWH-Mes ≤ 700)                                             268,7757 $/kWh
-     CARGO FIJO T4NR3                                                                                  37.883,04 $/mes
-     CARGO VARIABLE T4NR3 ( 700 < consumo en kWH-Mes ≤ 1400)                                            277,0523 $/kWh
-     CARGO FIJO T4NR4                                                                                  42.966,54 $/mes
-     CARGO VARIABLE T4NR4        (consumo en kWH-Mes > 1400)                                            293,9779 $/kWh
+     CARGO FIJO T4NR1                                                                                  21.931,11 $/mes
+     CARGO VARIABLE T4NR1 (consumo en kWH-Mes ≤ 500)                                                    237,6421 $/kWh
+     CARGO FIJO T4NR2                                                                                  29.536,36 $/mes
+     CARGO VARIABLE T4NR2 ( 500 < consumo en kWH-Mes ≤ 700)                                             248,0820 $/kWh
+     CARGO FIJO T4NR3                                                                                  37.426,77 $/mes
+     CARGO VARIABLE T4NR3 ( 700 < consumo en kWH-Mes ≤ 1400)                                            256,2479 $/kWh
+     CARGO FIJO T4NR4                                                                                  42.448,15 $/mes
+     CARGO VARIABLE T4NR4        (consumo en kWH-Mes > 1400)                                            272,9496 $/kWh
 
 
 
 
-                                                                      IF-2026-40763070-GDEBA-GMOCEBA
+                                                                      IF-2026-27778714-GDEBA-GMOCEBA
                                                                   Página 2
 
                                                                        página 2 de 5
@@ -217,145 +217,145 @@ T4 - PEQUEÑAS DEMANDAS RURALES (menos de 10 kW de potencia)
 T5 - SERVICIO DE PEAJE
   T5BT - SUMINISTROS EN BAJA TENSIÓN
      SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)
-     CARGO FIJO                                                                                        11.685,62 $/mes
-     CARGO POR POTENCIA EN PICO                                                                        19.268,45 $/kW-mes
-     CARGO POR POTENCIA FUERA PICO                                                                     11.458,77 $/kW-mes
+     CARGO FIJO                                                                                        11.547,06 $/mes
+     CARGO POR POTENCIA EN PICO                                                                        19.069,97 $/kW-mes
+     CARGO POR POTENCIA FUERA PICO                                                                     11.334,08 $/kW-mes
      SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)
-     CARGO FIJO                                                                                         9.291,35 $/mes
-     CARGO POR POTENCIA EN PICO                                                                         6.372,23 $/kW-mes
-     CARGO POR POTENCIA FUERA PICO                                                                      2.910,38 $/kW-mes
+     CARGO FIJO                                                                                         9.181,17 $/mes
+     CARGO POR POTENCIA EN PICO                                                                         6.326,66 $/kW-mes
+     CARGO POR POTENCIA FUERA PICO                                                                      2.888,73 $/kW-mes
   CARGOS VARIABLES
      DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         7,4298 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        7,2106 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        7,1688 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         7,2809 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        7,1187 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        7,0997 $/kWh
      DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         9,2713 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        8,9841 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        8,9293 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         7,8571 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        7,6787 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        7,6578 $/kWh
      DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         7,4298 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        7,2106 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        7,1688 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         7,2809 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        7,1187 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        7,0997 $/kWh
      DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         9,2713 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        8,9841 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        8,9293 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         7,8571 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        7,6787 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        7,6578 $/kWh
      DISTRIBUIDORES MUNICIPALES(Alumbrado Público)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                        9,2713 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                       8,9841 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                       8,9293 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                        7,8571 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                       7,6787 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                       7,6578 $/kWh
      DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         9,2713 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        8,9841 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        8,9293 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         7,8571 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        7,6787 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        7,6578 $/kWh
      DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                        10,2211 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        9,8987 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        9,8372 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         8,7346 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        8,5316 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        8,5078 $/kWh
      USUARIOS FINALES Suministros entre 50 y 300kW de Demanda
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       15,6860 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      15,3984 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      15,3454 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       14,1708 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      13,9921 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      13,9729 $/kWh
      USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                        17,3918 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                       17,1306 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                       17,0745 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                        15,7925 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                       15,6497 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                       15,6313 $/kWh
   T5MT - SUMINISTROS EN MEDIA TENSIÓN
      SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)
-     CARGO FIJO                                                                                        17.607,51 $/mes
-     CARGO POR POTENCIA EN PICO                                                                        12.127,22 $/kW-mes
-     CARGO POR POTENCIA FUERA PICO                                                                      8.388,37 $/kW-mes
+     CARGO FIJO                                                                                        17.398,72 $/mes
+     CARGO POR POTENCIA EN PICO                                                                        11.999,75 $/kW-mes
+     CARGO POR POTENCIA FUERA PICO                                                                      8.294,22 $/kW-mes
      SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)
-     CARGO FIJO                                                                                        14.074,35 $/mes
-     CARGO POR POTENCIA EN PICO                                                                         3.911,39 $/kW-mes
-     CARGO POR POTENCIA FUERA PICO                                                                      1.676,17 $/kW-mes
+     CARGO FIJO                                                                                        13.907,46 $/mes
+     CARGO POR POTENCIA EN PICO                                                                         3.895,00 $/kW-mes
+     CARGO POR POTENCIA FUERA PICO                                                                      1.669,15 $/kW-mes
   CARGOS VARIABLES
      DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         4,5029 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        4,3701 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        4,3447 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         4,4126 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        4,3144 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        4,3028 $/kWh
      DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         5,6190 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        5,4449 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        5,4117 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         4,7619 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        4,6538 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        4,6411 $/kWh
 
 
 
 
-                                                                      IF-2026-40763070-GDEBA-GMOCEBA
+                                                                      IF-2026-27778714-GDEBA-GMOCEBA
                                                                   Página 3
 
                                                                        página 3 de 5
      DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                          4,5029 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                         4,3701 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                         4,3447 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         4,4126 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        4,3144 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        4,3028 $/kWh
      DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                          5,6190 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                         5,4449 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                         5,4117 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         4,7619 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        4,6538 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        4,6411 $/kWh
      DISTRIBUIDORES MUNICIPALES(Alumbrado Público)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         5,6190 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        5,4449 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        5,4117 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                        4,7619 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                       4,6538 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                       4,6411 $/kWh
      DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                          5,6190 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                         5,4449 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                         5,4117 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         4,7619 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        4,6538 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        4,6411 $/kWh
      DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                          6,1946 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                         5,9992 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                         5,9619 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         5,2937 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                        5,1706 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                        5,1562 $/kWh
      USUARIOS FINALES Suministros entre 50 y 300kW de Demanda
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                        12,0530 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                       11,8741 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                       11,8473 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       11,0948 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      10,9819 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      10,9755 $/kWh
      USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                        13,3715 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                       13,2345 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                       13,1948 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                       12,3578 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                      12,2921 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                      12,2753 $/kWh
   T5AT - SUMINISTROS EN ALTA TENSIÓN
-     CARGO FIJO                                                                                                     $/mes
-     CARGO POR POTENCIA EN PICO                                                                                     $/kW-mes
-     CARGO POR POTENCIA FUERA PICO                                                                                  $/kW-mes
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                                   $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                                  $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                                  $/kWh
+     CARGO FIJO                                                                                                    $/mes
+     CARGO POR POTENCIA EN PICO                                                                                    $/kW-mes
+     CARGO POR POTENCIA FUERA PICO                                                                                 $/kW-mes
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                                  $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO                                                                 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE                                                                 $/kWh
 
 T6 - SERVICIO DE PEAJE A USUARIOS DE MEDIANAS DEMANDAS
 
   T6BT - SUMINISTROS EN BAJA TENSIÓN
-     CARGO FIJO                                                                                         29.775,87 $/mes
-     CARGO POR POTENCIA EN PICO                                                                          7.804,72 $/kW-mes
-     CARGO POR POTENCIA FUERA PICO                                                                       3.775,63 $/kW-mes
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         20,5397 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA FUERA DE PICO                                                   20,3066 $/kWh
+     CARGO FIJO                                                                                        29.422,80 $/mes
+     CARGO POR POTENCIA EN PICO                                                                         7.727,01 $/kW-mes
+     CARGO POR POTENCIA FUERA PICO                                                                      3.735,54 $/kW-mes
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                        18,9492 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA FUERA DE PICO                                                  18,8300 $/kWh
 
   T6MT - SUMINISTROS EN MEDIA TENSIÓN
-     CARGO FIJO                                                                                         58.987,16 $/mes
-     CARGO POR POTENCIA EN PICO                                                                          4.670,89 $/kW-mes
-     CARGO POR POTENCIA FUERA PICO                                                                       2.430,93 $/kW-mes
-     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                         16,9152 $/kWh
-     CARGO VARIABLE POR ENERGÍA DEMANDADA FUERA DE PICO                                                   16,6373 $/kWh
+     CARGO FIJO                                                                                        58.287,70 $/mes
+     CARGO POR POTENCIA EN PICO                                                                         4.627,83 $/kW-mes
+     CARGO POR POTENCIA FUERA PICO                                                                      2.405,71 $/kW-mes
+     CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO                                                        15,8813 $/kWh
+     CARGO VARIABLE POR ENERGÍA DEMANDADA FUERA DE PICO                                                  15,6746 $/kWh
 
 RECARGOS POR BAJO COSENO DE FI
 
-     SUMINISTROS EN BAJA TENSIÓN                                                                          30,1932 $/kvarh
-     SUMINISTROS EN MEDIA TENSIÓN                                                                         30,1932 $/kvarh
-     SUMINISTROS EN ALTA TENSIÓN                                                                          30,1932 $/kvarh
+     SUMINISTROS EN BAJA TENSIÓN                                                                         29,8352 $/kvarh
+     SUMINISTROS EN MEDIA TENSIÓN                                                                        29,8352 $/kvarh
+     SUMINISTROS EN ALTA TENSIÓN                                                                         29,8352 $/kvarh
 
 SERVICIO DE REHABILITACION
 
   PARA SERVICIO INTERRUMPIDO POR FALTA DE PAGO
-     TARIFA T1R                                                                                          5.575,75   $
-     TARIFA T1RE                                                                                         8.356,19   $
-     TARIFA T1G BC y AC                                                                                 32.903,43   $
-     TARIFA T1GE                                                                                        32.903,43   $
-     TATIFA 1AP                                                                                         32.903,43   $
-     TARIFAS 2                                                                                          80.875,79   $
-     TARIFAS 3                                                                                         101.089,86   $
-     TARIFA 4                                                                                           32.903,43   $
+     TARIFA T1R                                                                                         5.509,63   $
+     TARIFA T1RE                                                                                        8.257,11   $
+     TARIFA T1G BC y AC                                                                                32.513,27   $
+     TARIFA T1GE                                                                                       32.513,27   $
+     TATIFA 1AP                                                                                        32.513,27   $
+     TARIFAS 2                                                                                         79.916,78   $
+     TARIFAS 3                                                                                         99.891,17   $
+     TARIFA 4                                                                                          32.513,27   $
 
 CARGO POR SERVICIO DE CONEXION
 
@@ -363,81 +363,81 @@ CARGO POR SERVICIO DE CONEXION
 
      MONOFASICAS
 
-     TARIFA T1R                                                                                         44.368,65   $
-     TARIFA T1RE                                                                                        47.193,69   $
-     TARIFA T1G BC                                                                                      53.377,40   $
-     TARIFA T1G AC                                                                                      53.377,40   $
-     TARIFA T1GE                                                                                        75.669,12   $
-     TATIFA 1AP                                                                                         53.377,40   $
-     TARIFAS 2                                                                                                -     $
-     TARIFAS 3                                                                                                -     $
-     TARIFA 4                                                                                           58.988,52   $
+     TARIFA T1R                                                                                        43.842,54   $
+     TARIFA T1RE                                                                                       46.634,08   $
+     TARIFA T1G BC                                                                                     52.744,47   $
+     TARIFA T1G AC                                                                                     52.744,47   $
+     TARIFA T1GE                                                                                       74.771,86   $
+     TATIFA 1AP                                                                                        52.744,47   $
+     TARIFAS 2                                                                                               -     $
+     TARIFAS 3                                                                                               -     $
+     TARIFA 4                                                                                          58.289,05   $
 
 
 
 
-                                                                      IF-2026-40763070-GDEBA-GMOCEBA
+                                                                      IF-2026-27778714-GDEBA-GMOCEBA
                                                                   Página 4
 
                                                                        página 4 de 5
      TRIFASICAS
 
-     TARIFA T1R                                                                        101.301,57   $
-     TARIFA T1RE                                                                       127.743,45   $
-     TARIFA T1G BC                                                                     162.486,67   $
-     TARIFA T1G AC                                                                     162.486,67   $
-     TARIFA T1GE                                                                       204.879,17   $
-     TATIFA 1AP                                                                        162.486,67   $
-     TARIFAS 2                                                                         244.094,47   $
-     TARIFAS 3                                                                         366.142,22   $
-     TARIFA 4                                                                          159.638,56   $
+     TARIFA T1R                                                                        100.100,37   $
+     TARIFA T1RE                                                                       126.228,71   $
+     TARIFA T1G BC                                                                     160.559,95   $
+     TARIFA T1G AC                                                                     160.559,95   $
+     TARIFA T1GE                                                                       202.449,78   $
+     TATIFA 1AP                                                                        160.559,95   $
+     TARIFAS 2                                                                         241.200,07   $
+     TARIFAS 3                                                                         361.800,61   $
+     TARIFA 4                                                                          157.745,61   $
 
   CONEXIONES SUBTERRANEAS
 
      MONOFASICAS
 
-     TARIFA T1R                                                                        101.301,57   $
-     TARIFA T1RE                                                                       127.743,45   $
-     TARIFA T1G BC                                                                     162.486,67   $
-     TARIFA T1G AC                                                                     162.486,67   $
-     TARIFA T1GE                                                                       204.879,17   $
-     TATIFA 1AP                                                                        162.486,67   $
+     TARIFA T1R                                                                        100.100,37   $
+     TARIFA T1RE                                                                       126.228,71   $
+     TARIFA T1G BC                                                                     160.559,95   $
+     TARIFA T1G AC                                                                     160.559,95   $
+     TARIFA T1GE                                                                       202.449,78   $
+     TATIFA 1AP                                                                        160.559,95   $
      TARIFAS 2                                                                                -     $
      TARIFAS 3                                                                                -     $
-     TARIFA 4                                                                          159.638,56   $
+     TARIFA 4                                                                          157.745,61   $
 
      TRIFASICAS
 
-     TARIFA T1R                                                                        134.254,73   $
-     TARIFA T1RE                                                                       154.592,86   $
-     TARIFA T1G BC                                                                     215.291,48   $
-     TARIFA T1G AC                                                                     215.291,48   $
-     TARIFA T1GE                                                                       247.916,55   $
-     TATIFA 1AP                                                                        215.291,48   $
-     TARIFAS 2                                                                         345.803,06   $
-     TARIFAS 3                                                                         520.735,59   $
-     TARIFA 4                                                                          193.243,25   $
+     TARIFA T1R                                                                        132.662,77   $
+     TARIFA T1RE                                                                       152.759,74   $
+     TARIFA T1G BC                                                                     212.738,61   $
+     TARIFA T1G AC                                                                     212.738,61   $
+     TARIFA T1GE                                                                       244.976,83   $
+     TATIFA 1AP                                                                        212.738,61   $
+     TARIFAS 2                                                                         341.702,63   $
+     TARIFAS 3                                                                         514.560,86   $
+     TARIFA 4                                                                          190.951,83   $
 
   CARGOS POR CONTRASTE DE MEDIDORES DE ENERGIA
      MONOFASICO
-     Pequeñas in situ                                                                    6.794,76   $
-     Pequeñas en Laboratorio                                                             8.493,57   $
+     Pequeñas in situ                                                                    6.714,19   $
+     Pequeñas en Laboratorio                                                             8.392,86   $
      TRIFASICO                                                                                -
-     Pequeñas in situ                                                                   10.191,36   $
-     Pequeñas en Laboratorio                                                            15.287,81   $
-     Medianas y grandes demandas in situ                                                37.747,16   $
-     Medianas y grandes demandas en Laboratorio                                         50.959,38   $
+     Pequeñas in situ                                                                   10.070,52   $
+     Pequeñas en Laboratorio                                                            15.106,54   $
+     Medianas y grandes demandas in situ                                                37.299,56   $
+     Medianas y grandes demandas en Laboratorio                                         50.355,12   $
 
 
 
 COSTO DE LA ENERGIA NO SUMINISTRADA
-     CENS T1                                                                             2.290,61 $/kWh
-     CENS T2 y T3                                                                        7.411,05 $/kWh
+     CENS T1                                                                             2.277,81 $/kWh
+     CENS T2 y T3                                                                        6.352,97 $/kWh
 
 
 
 
-                                                      IF-2026-40763070-GDEBA-GMOCEBA
+                                                      IF-2026-27778714-GDEBA-GMOCEBA
                                                   Página 5
 
                                                      página 5 de 5
@@ -448,12 +448,12 @@ COSTO DE LA ENERGIA NO SUMINISTRADA
                                                             Hoja Adicional de Firmas
                                                                      Anexo
 
-Número: IF-2026-40763070-GDEBA-GMOCEBA
+Número: IF-2026-27778714-GDEBA-GMOCEBA
 
-                                                                                          LA PLATA, BUENOS AIRES
-                                                                                       Viernes 13 de Noviembre de 2026
+                                                                                       LA PLATA, BUENOS AIRES
+                                                                                        Viernes 7 de Agosto de 2026
 
-Referencia: 3_ANEXO 3 EDEN Residencial pleno y resto
+Referencia: 45_ANEXO 45 EDEN Residencial pleno y resto
 
 
 El documento fue importado por el sistema GEDO con un total de 5 pagina/s.
@@ -461,7 +461,7 @@ El documento fue importado por el sistema GEDO con un total de 5 pagina/s.
 Digitally signed by GDE BUENOS AIRES
 DN: cn=GDE BUENOS AIRES, c=AR, o=MINISTERIO DE GOBIERNO BS.AS.,
 ou=SUBSECRETARIA DE GOBIERNO DIGITAL, serialNumber=CUIT 30715124234
-Date: 2026.11.13 09:31:02 -03'00'
+Date: 2026.08.07 13:27:38 -03'00'
 
 CELINA RAQUEL CADENASSO
 Jefe de Área
@@ -471,9 +471,9 @@ Organismo de Control de la Energía Eléctrica de Buenos Aires
 
 
 
-                                                                                               Digitally signed by GDE BUENOS AIRES
-                                                                                               DN: cn=GDE BUENOS AIRES, c=AR, o=MINISTERIO DE
-                                                                                               GOBIERNO BS.AS., ou=SUBSECRETARIA DE
-                                                                                               GOBIERNO DIGITAL, serialNumber=CUIT 30715124234
-                                                                                               Date: 2026.11.13 09:31:03 -03'00'
+                                                                                            Digitally signed by GDE BUENOS AIRES
+                                                                                            DN: cn=GDE BUENOS AIRES, c=AR, o=MINISTERIO DE
+                                                                                            GOBIERNO BS.AS., ou=SUBSECRETARIA DE
+                                                                                            GOBIERNO DIGITAL, serialNumber=CUIT 30715124234
+                                                                                            Date: 2026.08.07 13:27:38 -03'00'
 
