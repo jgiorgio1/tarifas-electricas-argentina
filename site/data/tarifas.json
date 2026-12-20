@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T14:53:29+00:00",
+ "generado": "2026-12-20T15:04:54+00:00",
  "distribuidoras": [
   {
    "id": "edenor",
@@ -1005,7 +1005,7 @@
     "extra: OK https://www.edenor.com/files/2026-12/Cuadro-Tarifario.pdf (2026-12, 32 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "https://www.edenor.com/institucional/marco-regulatorio",
@@ -1885,7 +1885,7 @@
     "extra: OK https://www.edesur.com.ar/wp-content/uploads/2026/12/CT_DIC26_web.jpg (2026-12, 0 tablas)",
     "se: ningún archivo descargable (6 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "https://www.edesur.com.ar/tarifas-cuadro-tarifario/"
@@ -1966,1189 +1966,849 @@
    "nota": "OCEBA no responde desde el servidor del scraper: se usa la copia más reciente guardada por el Internet Archive.",
    "estado": "ok",
    "documento": {
-    "url": "https://www.infoedes.com/wp-content/uploads/2026/12/EDES-Cuadro-Tarifario-Diciembre_2.pdf",
-    "titulo": "Cuadro tarifario",
-    "pagina": "https://www.infoedes.com/cuadro-tarifario/",
-    "origen": "Distribuidora",
+    "url": "https://web.archive.org/web/20260905145912id_/https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202609/IF-2026-27779022-GDEBA-GMOCEBA.pdf",
+    "titulo": "Cuadro tarifario EDES S.A. (OCEBA), consumos desde el 1 de Septiembre de 2026 — copia archivada",
+    "pagina": "https://www.oceba.gba.gov.ar/nueva_web/s.php?i=17",
+    "origen": "Ente regulador / organismo provincial",
     "tipo": "pdf",
-    "sha256": "b80f7381aee495a6694ef12ac61423be37034d5da5224812ac8a14362033cb09",
-    "bytes": 14115735,
-    "via": "fuente oficial de referencia"
+    "sha256": "ff2b23ae3a7b3fbbdfa37d856f4276553faff8825ca487f38f75c907fc5ba355",
+    "bytes": 220432,
+    "via": "búsqueda automática",
+    "archivado": {
+     "servicio": "Internet Archive (Wayback Machine)",
+     "url_original": "https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202609/IF-2026-27779022-GDEBA-GMOCEBA.pdf",
+     "captura": "2026-09-05",
+     "pagina_captura": "https://web.archive.org/web/20261012004310/https://oceba.gba.gov.ar/nueva_web/s.php?i=17"
+    },
+    "resolucion": "https://oceba.gba.gov.ar/nueva_web/adjuntos/ct202609/Reso_682_26.pdf"
    },
-   "vigencia": null,
+   "vigencia": "Consumos desde el 1 de Septiembre de 2026",
    "tablas": [
     {
-     "titulo": "Página 1 — transcripción por OCR",
+     "titulo": "T1R - Residencial (categoría según consumo mensual)",
      "filas": [
       {
-       "grupo": "T1 - Pequeñas demandas (menos de 10 KW de demanda)",
-       "concepto": "(consumo en KWH-Mes < 100)",
-       "unidad": null,
+       "grupo": null,
+       "concepto": "CARGO FIJO R1",
+       "unidad": "$/mes",
        "valores": [
-        5923.42,
-        230.5992
+        5852.09
        ],
        "columnas": null
       },
       {
-       "grupo": "T1 - Pequeñas demandas (menos de 10 KW de demanda) · Cargo R3 (200 < consumo en KWH-Mes s 400)",
-       "concepto": "Cargo R4 (400 < consumo en KWH-Mes < 500)",
-       "unidad": null,
+       "grupo": null,
+       "concepto": "CARGO VARIABLE R1 (consumo en kWH-Mes ≤ 100)",
+       "unidad": "$/kWh",
        "valores": [
-        15414.64,
-        265.4356
+        229.2413
        ],
        "columnas": null
       },
       {
-       "grupo": "T1 - Pequeñas demandas (menos de 10 KW de demanda) · Cargo R3 (200 < consumo en KWH-Mes s 400)",
-       "concepto": "Cargo R5 (500 < consumo en KWH-Mes s 700)",
-       "unidad": null,
+       "grupo": null,
+       "concepto": "CARGO FIJO R2",
+       "unidad": "$/mes",
        "valores": [
-        24748.92,
-        null
+        8977.07
        ],
        "columnas": null
       },
       {
-       "grupo": "T1 - Pequeñas demandas (menos de 10 KW de demanda) · Cargo R6 (700 < consumo en KWH-Mes s 1400)",
-       "concepto": "Cargo R7 (consumo en KWH-Mes > 1400)",
-       "unidad": null,
+       "grupo": null,
+       "concepto": "CARGO VARIABLE R2 ( 100 < consumo en kWH-Mes ≤ 200)",
+       "unidad": "$/kWh",
        "valores": [
-        48952.64,
-        null
+        243.0037
        ],
        "columnas": null
       },
       {
-       "grupo": "T1 - Pequeñas demandas (menos de 10 KW de demanda) · Cargo RE1 (consumo en KWH-Mes < 500)",
-       "concepto": "Cargo RE2 (600 < consumo en KWH-Mes s 700)",
-       "unidad": null,
+       "grupo": null,
+       "concepto": "CARGO FIJO R3",
+       "unidad": "$/mes",
        "valores": [
-        26718.31,
-        271.6809
+        12259.05
        ],
        "columnas": null
       },
       {
-       "grupo": "T1 - Pequeñas demandas (menos de 10 KW de demanda) · Cargo RE1 (consumo en KWH-Mes < 500)",
-       "concepto": "Cargo RES (700 < consumo en KWH-Mes < 1400)",
-       "unidad": null,
+       "grupo": null,
+       "concepto": "CARGO VARIABLE R3 ( 200 < consumo en kWH-Mes ≤ 400)",
+       "unidad": "$/kWh",
        "valores": [
-        30041.11,
-        283.4353
+        255.2269
        ],
        "columnas": null
       },
       {
-       "grupo": "T1-G: Servicios generales Bajos Consumos",
-       "concepto": "Cargo GBC (consumo en KWH-Mes s 1000)",
-       "unidad": null,
+       "grupo": null,
+       "concepto": "CARGO FIJO R4",
+       "unidad": "$/mes",
        "valores": [
-        null,
-        368.8012
+        15227.62
        ],
        "columnas": null
       },
       {
-       "grupo": "T1-G: Servicios generales Altos Consumos · Cargo GAC1 (1000 < consumo en KWH-Mes s 2000) 114386,50. — 308,1138",
-       "concepto": "Cargo GAC2 (consumo en KWH-Mes > 2000)",
-       "unidad": null,
+       "grupo": null,
+       "concepto": "CARGO VARIABLE R4 ( 400 < consumo en kWH-Mes ≤ 500)",
+       "unidad": "$/kWh",
        "valores": [
-        148240.36,
-        null
+        263.2928
        ],
        "columnas": null
       },
       {
-       "grupo": "T1-G: Servicio general Estacional",
-       "concepto": "Cargo GE1 (0 < consumo en kWH-Mes < 2000)",
-       "unidad": null,
+       "grupo": null,
+       "concepto": "CARGO FIJO R5",
+       "unidad": "$/mes",
        "valores": [
-        40149.0,
-        338.2766
+        24448.12
        ],
        "columnas": null
       },
       {
-       "grupo": "Tarifa T1G BC y AC",
-       "concepto": "Tarifa T1GE",
-       "unidad": null,
+       "grupo": null,
+       "concepto": "CARGO VARIABLE R5 ( 500 < consumo en kWH-Mes ≤ 700)",
+       "unidad": "$/kWh",
        "valores": [
-        32903.43
+        277.6572
        ],
        "columnas": null
       },
       {
-       "grupo": "Tarifa T1G BC y AC",
-       "concepto": "Tarifa 1AP",
-       "unidad": null,
+       "grupo": null,
+       "concepto": "CARGO FIJO R6",
+       "unidad": "$/mes",
        "valores": [
-        32903.43
+        39606.03
        ],
        "columnas": null
       },
       {
-       "grupo": "Tarifa 2 · 26488,21 19044,74. WWmes",
-       "concepto": "rarita 3",
-       "unidad": null,
+       "grupo": null,
+       "concepto": "CARGO VARIABLE R6 ( 700 < consumo en kWH-Mes ≤ 1400)",
+       "unidad": "$/kWh",
        "valores": [
-        80875.79
+        294.1319
        ],
        "columnas": null
       },
       {
-       "grupo": "Tarifa 2 · 16415,92 18225,02 WkWemes",
-       "concepto": "aña",
-       "unidad": null,
+       "grupo": null,
+       "concepto": "CARGO FIJO R7",
+       "unidad": "$/mes",
        "valores": [
-        101089.86
+        48356.83
        ],
        "columnas": null
       },
       {
-       "grupo": "T3 - Grandes demandas (Suministros > 50 KW de demanda) · Suministros > 300 KW de demanda (usuarios finales)",
-       "concepto": ":",
-       "unidad": null,
+       "grupo": null,
+       "concepto": "CARGO VARIABLE R7 (consumo en kWH-Mes > 1400)",
+       "unidad": "$/kWh",
        "valores": [
-        63076.55,
-        null
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "Tarifa 4 · Cargo por servicio de conexión",
-       "concepto": "Tarifa T1RE",
-       "unidad": null,
-       "valores": [
-        47193.69,
-        127743.45
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "Tarifa 4 · Cargo por servicio de conexión",
-       "concepto": "Tarifa T1G BO",
-       "unidad": null,
-       "valores": [
-        53377.4,
-        162486.67
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "Tarifa T1G AC · 179,0139 174,9432 $imes",
-       "concepto": "Tarifa 1AP",
-       "unidad": null,
-       "valores": [
-        53377.4,
-        162486.67
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "Tarifa T1G AC · 172,8727 168,9701 SKW-mes",
-       "concepto": "Tarifa 3",
-       "unidad": null,
-       "valores": [
-        366142.22
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "Tarifa T1G AC · 172,8727 168,9701 SKW-mes",
-       "concepto": "Tarifa 4",
-       "unidad": null,
-       "valores": [
-        null,
-        159638.56
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "Tarifa T1G AC · Conexiones subterraneas",
-       "concepto": "Tarifa TIR",
-       "unidad": null,
-       "valores": [
-        101301.57,
-        134254.73
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "Tarifa T1G AC · Conexiones subterraneas",
-       "concepto": "Tarifa TRE",
-       "unidad": null,
-       "valores": [
-        127743.45,
-        154592.86
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "Tarifa T1G AC · Conexiones subterraneas",
-       "concepto": "Tarifa T1G B",
-       "unidad": null,
-       "valores": [
-        162486.67,
-        null
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "T4 - Pequeñas demandas rurales (menos de 10 KW de demanda) · TAR: Residencial",
-       "concepto": "Cargo Variable 1 (consumo en KWH-Mes < 500)",
-       "unidad": null,
-       "valores": [
-        22026.9,
-        218.6605
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "Tarifa T1G AC · Conexiones subterraneas",
-       "concepto": "Tarifa T1G AC",
-       "unidad": null,
-       "valores": [
-        162486.67
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "Tarifa T1G AC · Conexiones subterraneas",
-       "concepto": "Tarifa T1GE",
-       "unidad": null,
-       "valores": [
-        null,
-        247916.55
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "Tarifa T1G AC · Conexiones subterraneas",
-       "concepto": "Tarifa 1AP",
-       "unidad": null,
-       "valores": [
-        162486.67
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "T4 - Pequeñas demandas rurales (menos de 10 KW de demanda) · Cargo Variable 2. (500 < consumo en KWH-Mes s 700)",
-       "concepto": "Cargo Variable 3 (700 < consumo en KWH-Mes < 1400)",
-       "unidad": null,
-       "valores": [
-        null,
-        241.2118
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "T4 - Pequeñas demandas rurales (menos de 10 KW de demanda) · Cargo Variable 2. (500 < consumo en KWH-Mes s 700)",
-       "concepto": "Cargo Variable 4 (consumo en KWH-Mes > 1400)",
-       "unidad": null,
-       "valores": [
-        44648.92,
-        null
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "Tarifa 3",
-       "concepto": "Tarifa 4",
-       "unidad": null,
-       "valores": [
-        159638.56,
-        193243.25
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "T4NR: No Residencial",
-       "concepto": "Cargo Variable 1 (consumo en KWH-Mes < 500)",
-       "unidad": null,
-       "valores": [
-        22026.9,
-        255.5388
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "T4NR: No Residencial · Cargo Variable 2 . (500 < consumo en KWH-Mes s 700)",
-       "concepto": "Cargo Variable 3. (700 < consumo en KWH-Mes < 1400)",
-       "unidad": null,
-       "valores": [
-        39112.25,
-        null
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "T4NR: No Residencial · Cargo Variable 2 . (500 < consumo en KWH-Mes s 700)",
-       "concepto": "Cargo Variable 4. (consumo en KWH-Mes > 1400)",
-       "unidad": null,
-       "valores": [
-        44648.92,
-        null
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "Tarifa 3 · Medianas y grandes demandas in situ",
-       "concepto": "Medianas y grandes demandas en Laboratorio",
-       "unidad": null,
-       "valores": [
-        50959.38
+        316.4873
        ],
        "columnas": null
       }
      ]
     },
     {
-     "titulo": "Página 2 — transcripción por OCR",
+     "titulo": "T2 - Medianas demandas (de 10 kW a menos de 50 kW)",
      "filas": [
       {
-       "grupo": "T1R: Residencial",
-       "concepto": "Cargo variable 1 (consumo en KWH-Mes < 100)",
-       "unidad": null,
+       "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+       "concepto": "CARGO FIJO",
+       "unidad": "$/mes",
        "valores": [
-        5923.42,
-        117.7136,
-        230.5992
+        64261.0
        ],
        "columnas": null
       },
       {
-       "grupo": "T1R: Residencial",
-       "concepto": "Cargo variable 2 (100 < consumo en KWH-Mes < 200)",
-       "unidad": null,
+       "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+       "concepto": "CARGO POR POTENCIA EN PICO",
+       "unidad": "$/kW-mes",
        "valores": [
-        9086.97,
-        133.8473,
-        244.6715
+        18815.35
        ],
        "columnas": null
       },
       {
-       "grupo": "T1R: Residencial",
-       "concepto": "Cargo variable 3 (200 < consumo en KWH-Mes < 400)",
-       "unidad": null,
+       "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+       "concepto": "CARGO POR POTENCIA FUERA PICO",
+       "unidad": "$/kW-mes",
        "valores": [
-        12409.44,
-        147.9386,
-        257.1585
+        13064.53
        ],
        "columnas": null
       },
       {
-       "grupo": "T1R: Residencial",
-       "concepto": "Cargo variable 4 (400 < consumo en KWH-Mes < 500)",
-       "unidad": null,
+       "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        15414.64,
-        157.8095,
-        265.4356
+        144.2101
        ],
        "columnas": null
       },
       {
-       "grupo": "T1R: Residencial",
-       "concepto": "Cargo variable 5 (500 < consumo en KWH-Mes < 700)",
-       "unidad": null,
+       "grupo": "T2BT -SUMINISTROS EN BAJA TENSIÓN",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA FUERA DE PICO",
+       "unidad": "$/kWh",
        "valores": [
-        24748.92,
-        172.3549,
-        279.981
+        143.4767
        ],
        "columnas": null
       },
       {
-       "grupo": "T1R: Residencial",
-       "concepto": "Cargo variable 6 (700 < consumo en KWH-Mes s 1400)",
-       "unidad": null,
+       "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+       "concepto": "CARGO FIJO",
+       "unidad": "$/mes",
        "valores": [
-        40093.86,
-        189.0359,
-        296.6621
+        97366.92
        ],
        "columnas": null
       },
       {
-       "grupo": "T1R: Residencial",
-       "concepto": "Cargo variable 7 (consumo en KWH-Mes > 1400)",
-       "unidad": null,
+       "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+       "concepto": "CARGO POR POTENCIA EN PICO",
+       "unidad": "$/kW-mes",
        "valores": [
-        48952.64,
-        211.6758,
-        319.302
+        13050.27
        ],
        "columnas": null
       },
       {
-       "grupo": "T1R: Residencial · TIRE: Residencial Estacional",
-       "concepto": "Cargo variable 1 (consumo en KWh-Mes < 500)",
-       "unidad": null,
+       "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+       "concepto": "CARGO POR POTENCIA FUERA PICO",
+       "unidad": "$/kW-mes",
        "valores": [
-        23554.34,
-        null,
-        255.1027
+        10594.54
        ],
        "columnas": null
       },
       {
-       "grupo": "T1R: Residencial · TIRE: Residencial Estacional",
-       "concepto": "Cargo variable 2 (500 < consumo en KWH-Mes < 700)",
-       "unidad": null,
+       "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        26718.31,
-        116.0519,
-        271.6809
+        141.0772
        ],
        "columnas": null
       },
       {
-       "grupo": "T1R: Residencial · TIRE: Residencial Estacional",
-       "concepto": "Cargo variable 3. (700 < consumo en KWH-Mes s 1400)",
-       "unidad": null,
+       "grupo": "T2MT - SUMINISTROS EN MEDIA TENSIÓN",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA FUERA DE PICO",
+       "unidad": "$/kWh",
        "valores": [
-        30041.11,
-        127.5834,
-        283.4353
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "T1R: Residencial · TIRE: Residencial Estacional",
-       "concepto": "Cargo variable 4 (consumo en KWH-Mes > 1400)",
-       "unidad": null,
-       "valores": [
-        33046.53,
-        150.6034,
-        306.7547
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "T1R: Residencial",
-       "concepto": "Cargo variable 1 (consumo en KWH-Mes < 500)",
-       "unidad": null,
-       "valores": [
-        22026.9,
-        108.4215,
-        218.6605
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "T1R: Residencial",
-       "concepto": "Cargo variable 2 (500 < consumo en KWH-Mes < 700)",
-       "unidad": null,
-       "valores": [
-        null,
-        120.3864,
-        230.6254
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "T1R: Residencial",
-       "concepto": "Cargo variable 3 (700 < consumo en KWH-Mes < 1400)",
-       "unidad": null,
-       "valores": [
-        39112.25,
-        130.9728,
-        241.2118
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "T1R: Residencial",
-       "concepto": "Cargo variable 4 (consumo en KWH-Mes > 1400)",
-       "unidad": null,
-       "valores": [
-        44648.92,
-        147.6269,
-        null
+        140.4272
        ],
        "columnas": null
       }
      ]
     },
     {
-     "titulo": "Página 3 — transcripción por OCR",
+     "titulo": "T3BT - Grandes demandas (50 kW o más), baja tensión",
      "filas": [
       {
-       "grupo": "T1G-EBP - Entidad de bien público",
-       "concepto": "Cargo variable 1 (consumo en KWH-Mes s 100)",
-       "unidad": null,
+       "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+       "concepto": "CARGO FIJO",
+       "unidad": "$/mes",
        "valores": [
-        5923.42,
-        117.7136
+        62328.6
        ],
        "columnas": null
       },
       {
-       "grupo": "T1G-EBP - Entidad de bien público",
-       "concepto": "Cargo variable 2 (100 < consumo en KWH-Mes s 200)",
-       "unidad": null,
+       "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+       "concepto": "CARGO POR POTENCIA EN PICO",
+       "unidad": "$/kW-mes",
        "valores": [
-        9086.97,
-        133.8473
+        26485.28
        ],
        "columnas": null
       },
       {
-       "grupo": "Tarifa Social Y EBP · Cargo variable R2 (100 < consumo en kWH-Mes s 300 o primeros 150) — 332497 84.7011 1906.5264 2600.00",
-       "concepto": "Cargo variable R2 (300 < consumo en kWH-Mes s 200)",
-       "unidad": null,
+       "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+       "concepto": "CARGO POR POTENCIA FUERA PICO",
+       "unidad": "$/kW-mes",
        "valores": [
-        9086.97,
-        null,
-        244.6715,
-        4400.0
+        16352.94
        ],
        "columnas": null
       },
       {
-       "grupo": "T1G-EBP - Entidad de bien público",
-       "concepto": "Cargo variable 3 (200 < consumo en KWH-Mes < 400)",
-       "unidad": null,
+       "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+       "concepto": "CARGO FIJO",
+       "unidad": "$/mes",
        "valores": [
-        12409.44,
-        147.9386
+        52661.87
        ],
        "columnas": null
       },
       {
-       "grupo": "T1G-EBP - Entidad de bien público",
-       "concepto": "Cargo variable 4 (400 < consumo en KWH-Mes s 500)",
-       "unidad": null,
+       "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+       "concepto": "CARGO POR POTENCIA EN PICO",
+       "unidad": "$/kW-mes",
        "valores": [
-        15414.64,
-        157.8095
+        12858.58
        ],
        "columnas": null
       },
       {
-       "grupo": "T1G-EBP - Entidad de bien público",
-       "concepto": "Cargo variable 5 (500 < consumo en KWH-Mes s 700)",
-       "unidad": null,
+       "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+       "concepto": "CARGO POR POTENCIA FUERA PICO",
+       "unidad": "$/kW-mes",
        "valores": [
-        24748.92,
-        172.3549
+        5510.82
        ],
        "columnas": null
       },
       {
-       "grupo": "T1G-EBP - Entidad de bien público",
-       "concepto": "Cargo variable 6 (700 < consumo en KWH-Mes < 1400)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        40093.86,
-        189.0359
+        117.5969
        ],
        "columnas": null
       },
       {
-       "grupo": "T1G-EBP - Entidad de bien público",
-       "concepto": "Cargo variable 7 (consumo en KWH-Mes > 1400)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
        "valores": [
-        48952.64,
-        211.6758
+        114.9777
        ],
        "columnas": null
       },
       {
-       "grupo": "T4G-EBP - Entidad de bien público",
-       "concepto": "Cargo variable 1 (consumo en KWH-Mes s 500)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
        "valores": [
-        22026.9,
-        108.4215
+        114.6707
        ],
        "columnas": null
       },
       {
-       "grupo": "Tarifa Social Y EBP · Cargo variable RO 700 < consumo en KWH-Mes < 1400 (excedente 40093,86 298,6621 296,6621 27000,00",
-       "concepto": "Cargo variable R7 consumo en KWH-Mes > 1400 (excedente)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        48952.64,
-        319.302,
-        319.302,
-        27000.0
+        126.9041
        ],
        "columnas": null
       },
       {
-       "grupo": "T4G-EBP - Entidad de bien público",
-       "concepto": "Cargo variable 2 (500 < consumo en KWH-Mes < 700)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
        "valores": [
-        30411.54,
-        120.3864
+        124.0227
        ],
        "columnas": null
       },
       {
-       "grupo": "T4G-EBP - Entidad de bien público",
-       "concepto": "Cargo variable 3 (700 < consumo en KWH-Mes < 1400)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
        "valores": [
-        39112.25,
-        130.9728
+        123.6848
        ],
        "columnas": null
       },
       {
-       "grupo": "Tarifa Social Y EBP · TAR: Residencial",
-       "concepto": "(consumo en kWH-Mes primeros 100)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        7427.22,
-        76.3688,
-        186.6078,
-        null
+        117.5969
        ],
        "columnas": null
       },
       {
-       "grupo": "T4G-EBP - Entidad de bien público",
-       "concepto": "Cargo variable 4 (consumo en KWH-Mes > 1400)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
        "valores": [
-        44648.92,
-        147.6269
+        114.9777
        ],
        "columnas": null
       },
       {
-       "grupo": "Tarifa Social Y EBP · TAR: Residencial",
-       "concepto": "(100 < consumo en KWH-Mes < 150)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
        "valores": [
-        7427.22,
-        76.3688,
-        186.6078,
-        null
+        114.6707
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R1 · (200 < consumo en kWH-Mes < 300 o siguientes 100) 22026,90 218,6605 218,6605 12,000.00",
-       "concepto": "(800 < consumo en KWH-Mes < 400)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        22026.9,
-        218.6605,
-        218.6605,
-        null
+        126.9041
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R1 · (200 < consumo en kWH-Mes < 300 o siguientes 100) 22026,90 218,6605 218,6605 12,000.00",
-       "concepto": "(400 < consumo en KWH-Mes <500)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
        "valores": [
-        22026.9,
-        218.6605,
-        218.6605,
-        null
+        124.0227
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R2",
-       "concepto": "(500 < consumo en KWH-Mes < 700)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
        "valores": [
-        30411.54,
-        230.6254,
-        230.6254,
-        null
+        123.6848
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R3",
-       "concepto": "(700 < consumo en KWH-Mes < 1400)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        39112.25,
-        241.2118,
-        241.2118,
-        null
+        126.9041
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R4",
-       "concepto": "(consumo en KWH-Mes > 1400)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
        "valores": [
-        44648.92,
-        257.8659,
-        257.8659,
-        null
+        124.0227
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R4 · Cargo variable RS (200 < consumo en KWH-Mes s 800 o segundos 150) 12409,44 257,1585 12000,00",
-       "concepto": "Cargo variable 3. (300 < consumo en KWH-Mes s 400)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
        "valores": [
-        12409.44,
-        null,
-        12000.0
+        123.6848
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R4 · Cargo variable RS (200 < consumo en KWH-Mes s 800 o segundos 150) 12409,44 257,1585 12000,00",
-       "concepto": "Cargo variable 4. (400 < consumo en KWH-Mes <500)",
-       "unidad": null,
+       "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        15414.64,
-        null,
-        17500.0
+        126.9041
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R4 · Cargo variable R6 700 < consumo en KWH-Mes < 1400 (excedente) 40093,86 296/6621 27000,00",
-       "concepto": "Cargo variable R7 consumo en KWH-Mes > 1400 (excedente)",
-       "unidad": null,
+       "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
        "valores": [
-        48952.64,
-        319.302,
-        27000.0
+        124.0227
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R4 · (consumo en kWH-Mes primeros 100)",
-       "concepto": "(100 < consumo en kWH-Mes < 300)",
-       "unidad": null,
+       "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
        "valores": [
-        7427.22,
-        null,
-        3600.0
+        123.6848
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R4 · (consumo en kWH-Mes primeros 100)",
-       "concepto": "(800 < consumo en kWH-Mes < 200)",
-       "unidad": null,
+       "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        22026.9,
-        null,
-        null
+        141.0776
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R4 · (consumo en kWH-Mes primeros 100)",
-       "concepto": "(200 < consumo en kWH-Mes s 300)",
-       "unidad": null,
+       "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
        "valores": [
-        22026.9,
-        null,
-        12000.0
+        137.7976
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R4 · (consumo en kWH-Mes primeros 100)",
-       "concepto": "(800 < consumo en kWH-Mes < 400)",
-       "unidad": null,
+       "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
        "valores": [
-        22026.9,
-        null,
-        12000.0
+        137.4138
+       ],
+       "columnas": null
+      },
+      {
+       "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
+       "valores": [
+        140.0631
+       ],
+       "columnas": null
+      },
+      {
+       "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
+       "valores": [
+        137.1814
+       ],
+       "columnas": null
+      },
+      {
+       "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
+       "valores": [
+        136.8452
+       ],
+       "columnas": null
+      },
+      {
+       "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
+       "valores": [
+        154.8125
+       ],
+       "columnas": null
+      },
+      {
+       "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
+       "valores": [
+        151.598
+       ],
+       "columnas": null
+      },
+      {
+       "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
+       "valores": [
+        151.2074
        ],
        "columnas": null
       }
      ]
     },
     {
-     "titulo": "Página 4 — transcripción por OCR",
+     "titulo": "T3MT - Grandes demandas (50 kW o más), media tensión",
      "filas": [
       {
-       "grupo": "T3 - Grandes demandas · Clubes de barrio y pueblo",
-       "concepto": "Cargo variable 1 - (consumo en KWH-Mes < 100)",
-       "unidad": null,
+       "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+       "concepto": "CARGO FIJO",
+       "unidad": "$/mes",
        "valores": [
-        null,
-        117.7136
+        90804.15
        ],
        "columnas": null
       },
       {
-       "grupo": "T3 - Grandes demandas · Clubes de barrio y pueblo",
-       "concepto": "Cargo variable 2. (100 < consumo en KWH-Mes s 200)",
-       "unidad": null,
+       "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+       "concepto": "CARGO POR POTENCIA EN PICO",
+       "unidad": "$/kW-mes",
        "valores": [
-        9086.97,
-        133.8473
+        19116.83
        ],
        "columnas": null
       },
       {
-       "grupo": "T3 - Grandes demandas · Clubes de barrio y pueblo",
-       "concepto": "'argo variable 3 (200 < consumo en KWH-Mes < 400)",
-       "unidad": null,
+       "grupo": "SUMINISTROS >= a 50 kW de demanda (Usuarios Finales)",
+       "concepto": "CARGO POR POTENCIA FUERA PICO",
+       "unidad": "$/kW-mes",
        "valores": [
-        12409.44,
-        147.9386
+        13194.21
        ],
        "columnas": null
       },
       {
-       "grupo": "T3 - Grandes demandas · Clubes de barrio y pueblo",
-       "concepto": "Cargo variable 4 (400 < consumo en KWH-Mes < 500)",
-       "unidad": null,
+       "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+       "concepto": "CARGO FIJO",
+       "unidad": "$/mes",
        "valores": [
-        15414.64,
-        157.8095
+        79791.14
        ],
        "columnas": null
       },
       {
-       "grupo": "T3 - Grandes demandas · Cargo variable 5. (500 < consumo en KWH-Mes < 700)",
-       "concepto": "Cargo variable 6 (700 < consumo en KWH-Mes < 1400)",
-       "unidad": null,
+       "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+       "concepto": "CARGO POR POTENCIA EN PICO",
+       "unidad": "$/kW-mes",
        "valores": [
-        40093.86,
-        189.0359
+        9397.97
        ],
        "columnas": null
       },
       {
-       "grupo": "T3 - Grandes demandas · Cargo variable 5. (500 < consumo en KWH-Mes < 700)",
-       "concepto": "Cargo variable 7 — (consumo en KWH-Mes > 1400)",
-       "unidad": null,
+       "grupo": "SUMINISTROS >= a 50 kW de demanda (Distribuidores Municipales)",
+       "concepto": "CARGO POR POTENCIA FUERA PICO",
+       "unidad": "$/kW-mes",
        "valores": [
-        null,
-        211.6758
+        4027.7
        ],
        "columnas": null
       },
       {
-       "grupo": "T1RE: Residencial Estacional Club",
-       "concepto": "Cargo variable 1 (400 < consumo en KWH-Mes s 500)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        23554.34,
-        null
+        114.7286
        ],
        "columnas": null
       },
       {
-       "grupo": "T1RE: Residencial Estacional Club · Cargo variable 2 (500 < consumo en KWH-Mes < 700)",
-       "concepto": "Cargo variable 3 (700 < consumo en KWH-Mes < 1400)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
        "valores": [
-        30041.11,
-        127.5834
+        112.1734
        ],
        "columnas": null
       },
       {
-       "grupo": "T1RE: Residencial Estacional Club · Cargo variable 2 (500 < consumo en KWH-Mes < 700)",
-       "concepto": "Cargo variable 4 (consumo en KWH-Mes > 1400)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4R.)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
        "valores": [
-        33046.53,
-        150.6034
+        111.8738
        ],
        "columnas": null
       },
       {
-       "grupo": "T1G: Servicio General Bajos Consumos",
-       "concepto": "Cargo variable (consumo en KWH-Mes < 1000)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        23013.74,
-        221.6609
+        123.8089
        ],
        "columnas": null
       },
       {
-       "grupo": "T1G: Servicio General Altos Consumos",
-       "concepto": "Cargo variable (1000 < consumo en KWH-Mes <2000)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
        "valores": [
-        108842.04,
-        161.5179
+        120.9978
        ],
        "columnas": null
       },
       {
-       "grupo": "T1GE: Servicio General Estacional Club",
-       "concepto": "Cargo variable (consumo en KWH-Mes < 2000)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW T4NR.)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
        "valores": [
-        40149.0,
-        null
+        120.6681
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R: Residencial Club",
-       "concepto": "Cargo variable 2 (500 < consumo en KWH-Mes < 700)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        30411.54,
-        120.3864
+        114.7286
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R: Residencial Club",
-       "concepto": "Cargo variable 3 (700 < consumo en KWH-Mes < 1400)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
        "valores": [
-        39112.25,
-        130.9728
+        112.1734
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R: Residencial Club",
-       "concepto": "Cargo variable 4 (consumo en KWH-Mes > 1400)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.Residenciales)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
        "valores": [
-        44648.92,
-        147.6269
+        111.8738
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R: Residencial Club · TANR: No Residencial Club",
-       "concepto": "Cargo variable 1 (490 < consumo en KWH-Mes < 500)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        22026.9,
-        116.3823
+        123.8089
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R: Residencial Club · TANR: No Residencial Club",
-       "concepto": "Cargo variable 2 (500 < consumo en KWH-Mes s 700)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
        "valores": [
-        30411.54,
-        129.9092
+        120.9978
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R: Residencial Club · TANR: No Residencial Club",
-       "concepto": "Cargo variable 3. (700 < consumo en KWH-Mes s 1400)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Usuarios finales < a 10 kW.No Res)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
        "valores": [
-        39112.25,
-        141.9991
+        120.6681
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R: Residencial Club · TANR: No Residencial Club",
-       "concepto": "Cargo variable 4 (consumo en KWH-Mes > 1400)",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        44648.92,
-        null
-       ],
-       "columnas": null
-      }
-     ]
-    },
-    {
-     "titulo": "Página 7 — transcripción por OCR",
-     "filas": [
-      {
-       "grupo": "Tarifa de inyección para Usuarios-Generadores · TAR y TIRE: Residencial y residencial estacional",
-       "concepto": "Precio variable por energía",
-       "unidad": null,
-       "valores": [
-        127.0083
+        123.8089
        ],
        "columnas": null
       },
       {
-       "grupo": "Tarifa de inyección para Usuarios-Generadores · TAR y TIRE: Residencial y residencial estacional",
-       "concepto": "Precio variable por energía (hasta 200 kwh/mes para beneficiarios del SEF",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
        "valores": [
-        43.7275
+        120.9978
        ],
        "columnas": null
       },
       {
-       "grupo": "T1G y T1GE: Servicio general y general estacional",
-       "concepto": "Precio variable por energía",
-       "unidad": null,
+       "grupo": "DISTRIBUIDORES MUNICIPALES(Alumbrado Público)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
        "valores": [
-        157.3229
+        120.6681
        ],
        "columnas": null
       },
       {
-       "grupo": "T2BT Suministros en baja tensión",
-       "concepto": "Precio variable por energía en pico",
-       "unidad": null,
+       "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        149.7464
+        123.8089
        ],
        "columnas": null
       },
       {
-       "grupo": "T2BT Suministros en baja tensión",
-       "concepto": "Precio variable por energía fuera de pico",
-       "unidad": null,
+       "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
        "valores": [
-        144.9499
+        120.9978
        ],
        "columnas": null
       },
       {
-       "grupo": "T2MT Suministros en media tensión · peo verso por energía o pico",
-       "concepto": "recio variable por energía fuera de pico",
-       "unidad": null,
+       "grupo": "DIST. MUNICIPALES (Usuarios finales Suministros entre 10 y 300kW de Demanda)",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
        "valores": [
-        141.4146
+        120.6681
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R: Residencial",
-       "concepto": "Precio variable por energía N1",
-       "unidad": null,
+       "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        114.0413
+        137.6367
        ],
        "columnas": null
       },
       {
-       "grupo": "T4R: Residencial",
-       "concepto": "Precio variable por energía N2 hasta 200 kwh/mes para beneficiarios del SEF",
-       "unidad": null,
+       "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
        "valores": [
-        39.3282
+        134.4366
        ],
        "columnas": null
       },
       {
-       "grupo": "T4NR: No Residencial",
-       "concepto": "Precio variable por energía",
-       "unidad": null,
+       "grupo": "DIST. MUNICIPALES ( Usuarios Finales Suministros Mayor o igual a 300 kW de Demanda )",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
        "valores": [
-        142.1165
+        134.0622
        ],
        "columnas": null
       },
       {
-       "grupo": "T1R: Residencial y residencial estacional",
-       "concepto": "Precio variable por energía N2",
-       "unidad": null,
+       "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        43.7275
+        136.9393
        ],
        "columnas": null
       },
       {
-       "grupo": "T1G: Servicio general y servicio general estacional",
-       "concepto": "Precio variable por energía",
-       "unidad": null,
+       "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
        "valores": [
-        43.5363
+        134.1235
        ],
        "columnas": null
       },
       {
-       "grupo": "T2BT: Suministros en baja tensión",
-       "concepto": "Precio variable por energía en pico",
-       "unidad": null,
+       "grupo": "USUARIOS FINALES Suministros entre 50 y 300kW de Demanda",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
        "valores": [
-        41.089
+        133.7844
        ],
        "columnas": null
       },
       {
-       "grupo": "T2BT: Suministros en baja tensión",
-       "concepto": "Precio variable por energía fuera de pico",
-       "unidad": null,
+       "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN PICO",
+       "unidad": "$/kWh",
        "valores": [
-        40.1742
+        151.3279
        ],
        "columnas": null
       },
       {
-       "grupo": "T2MT: Suministros en media tensión",
-       "concepto": "Precio variable por energía en pico",
-       "unidad": null,
+       "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN RESTO",
+       "unidad": "$/kWh",
        "valores": [
-        40.0868
+        148.2045
        ],
        "columnas": null
       },
       {
-       "grupo": "T2MT: Suministros en media tensión",
-       "concepto": "Precio variable por energía fuera de pico",
-       "unidad": null,
+       "grupo": "USUARIOS FINALES Suministros Mayor o igual a 300 kW de Demanda",
+       "concepto": "CARGO VARIABLE POR ENERGÍA DEMANDADA EN VALLE",
+       "unidad": "$/kWh",
        "valores": [
-        39.1943
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "T3BT: Suministros en baja tensión",
-       "concepto": "Precio variable por energía en pico",
-       "unidad": null,
-       "valores": [
-        41.089
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "T3BT: Suministros en baja tensión",
-       "concepto": "Precio variable por energía en resto",
-       "unidad": null,
-       "valores": [
-        40.204
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "T3MT: Suministros en media tensión",
-       "concepto": "Precio variable por energía en pico",
-       "unidad": null,
-       "valores": [
-        40.0868
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "T3MT: Suministros en media tensión",
-       "concepto": "Precio variable por energía en resto",
-       "unidad": null,
-       "valores": [
-        39.2234
-       ],
-       "columnas": null
-      },
-      {
-       "grupo": "T3MT: Suministros en media tensión",
-       "concepto": "Precio variable por energía en valle",
-       "unidad": null,
-       "valores": [
-        39.0586
+        147.8289
        ],
        "columnas": null
       }
@@ -3157,10 +2817,10 @@
    ],
    "intentos": [
     "primary: OK https://web.archive.org/web/20260905145912id_/https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202609/IF-2026-27779022-GDEBA-GMOCEBA.pdf (2026-09, 4 tablas)",
-    "extra: OK https://www.infoedes.com/wp-content/uploads/2026/12/EDES-Cuadro-Tarifario-Diciembre_2.pdf (2026-12, 5 tablas)",
+    "extra: LookupError: sin enlaces candidatos en https://www.infoedes.com/cuadro-tarifario/",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "https://www.infoedes.com/cuadro-tarifario/",
@@ -3168,29 +2828,28 @@
     ],
     "nota": null
    },
-   "comparable": null,
-   "texto": false,
-   "escaneado": true,
-   "ocr": true,
-   "periodo_documento": "2026-12",
-   "candidatos": [
-    {
-     "url": "https://web.archive.org/web/20260905145912id_/https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202609/IF-2026-27779022-GDEBA-GMOCEBA.pdf",
-     "titulo": "Cuadro tarifario EDES S.A. (OCEBA), consumos desde el 1 de Septiembre de 2026 — copia archivada",
-     "origen": "Ente regulador / organismo provincial",
-     "periodo": "2026-09",
-     "valores": true,
-     "usado": false
+   "comparable": {
+    "cargo_fijo": {
+     "valor": 5852.09,
+     "unidad": "$/mes",
+     "concepto": "CARGO FIJO R1",
+     "grupo": null,
+     "columna": null
     },
-    {
-     "url": "https://www.infoedes.com/wp-content/uploads/2026/12/EDES-Cuadro-Tarifario-Diciembre_2.pdf",
-     "titulo": "Cuadro tarifario",
-     "origen": "Distribuidora",
-     "periodo": "2026-12",
-     "valores": true,
-     "usado": true
-    }
-   ],
+    "cargo_variable": {
+     "valor": 229.2413,
+     "unidad": "$/kWh",
+     "concepto": "CARGO VARIABLE R1 (consumo en kWH-Mes ≤ 100)",
+     "grupo": null,
+     "columna": null
+    },
+    "nota": "T1R R1 (consumo ≤ 100 kWh-mes)"
+   },
+   "texto": true,
+   "escaneado": false,
+   "ocr": false,
+   "parser": "oceba",
+   "periodo_documento": "2026-09",
    "archivo_nacional": {
     "url": null,
     "pagina": "https://www.argentina.gob.ar/economia/energia/energia-electrica/estadisticas/cuadros-tarifarios-edessa",
@@ -3206,8 +2865,8 @@
      "resultado": "sin_archivo"
     }
    },
-   "mes_referencia": "2026-12",
-   "mes_referencia_origen": "URL del documento",
+   "mes_referencia": "2026-09",
+   "mes_referencia_origen": "vigencia",
    "regulador": {
     "sigla": "OCEBA",
     "nombre": "Organismo de Control de Energía Eléctrica de la Provincia de Buenos Aires",
@@ -3215,298 +2874,715 @@
     "nota": null,
     "fuente": "https://www.argentina.gob.ar/energia/entes-reguladores-provinciales-de-energia-electrica-y-gas-natural"
    },
-   "simulador": null,
-   "demanda": null,
+   "simulador": {
+    "periodo": "mes",
+    "criterio": "T1R residencial",
+    "categorias": [
+     {
+      "nombre": "R1",
+      "hasta": 100,
+      "fijo": 5852.09,
+      "escalones": [
+       [
+        null,
+        229.2413
+       ]
+      ]
+     },
+     {
+      "nombre": "R2",
+      "hasta": 200,
+      "fijo": 8977.07,
+      "escalones": [
+       [
+        null,
+        243.0037
+       ]
+      ]
+     },
+     {
+      "nombre": "R3",
+      "hasta": 400,
+      "fijo": 12259.05,
+      "escalones": [
+       [
+        null,
+        255.2269
+       ]
+      ]
+     },
+     {
+      "nombre": "R4",
+      "hasta": 500,
+      "fijo": 15227.62,
+      "escalones": [
+       [
+        null,
+        263.2928
+       ]
+      ]
+     },
+     {
+      "nombre": "R5",
+      "hasta": 700,
+      "fijo": 24448.12,
+      "escalones": [
+       [
+        null,
+        277.6572
+       ]
+      ]
+     },
+     {
+      "nombre": "R6",
+      "hasta": 1400,
+      "fijo": 39606.03,
+      "escalones": [
+       [
+        null,
+        294.1319
+       ]
+      ]
+     },
+     {
+      "nombre": "R7",
+      "hasta": null,
+      "fijo": 48356.83,
+      "escalones": [
+       [
+        null,
+        316.4873
+       ]
+      ]
+     }
+    ]
+   },
+   "demanda": {
+    "criterio": "Usuarios finales; límites de potencia según el cuadro OCEBA",
+    "tarifas": [
+     {
+      "nombre": "T2BT",
+      "tension": "BT",
+      "desde_kw": 10,
+      "hasta_kw": 50,
+      "fijo": 64261.0,
+      "potencia": [
+       [
+        "Potencia en pico",
+        18815.35
+       ],
+       [
+        "Potencia fuera de pico",
+        13064.53
+       ]
+      ],
+      "energia": {
+       "pico": 144.2101,
+       "fuera_pico": 143.4767
+      }
+     },
+     {
+      "nombre": "T2MT",
+      "tension": "MT",
+      "desde_kw": 10,
+      "hasta_kw": 50,
+      "fijo": 97366.92,
+      "potencia": [
+       [
+        "Potencia en pico",
+        13050.27
+       ],
+       [
+        "Potencia fuera de pico",
+        10594.54
+       ]
+      ],
+      "energia": {
+       "pico": 141.0772,
+       "fuera_pico": 140.4272
+      }
+     },
+     {
+      "nombre": "T3BT (50–300 kW)",
+      "tension": "BT",
+      "desde_kw": 50,
+      "hasta_kw": 300,
+      "fijo": 62328.6,
+      "potencia": [
+       [
+        "Potencia en pico",
+        26485.28
+       ],
+       [
+        "Potencia fuera de pico",
+        16352.94
+       ]
+      ],
+      "energia": {
+       "pico": 140.0631,
+       "resto": 137.1814,
+       "valle": 136.8452
+      }
+     },
+     {
+      "nombre": "T3BT (300+ kW)",
+      "tension": "BT",
+      "desde_kw": 300,
+      "hasta_kw": null,
+      "fijo": 62328.6,
+      "potencia": [
+       [
+        "Potencia en pico",
+        26485.28
+       ],
+       [
+        "Potencia fuera de pico",
+        16352.94
+       ]
+      ],
+      "energia": {
+       "pico": 154.8125,
+       "resto": 151.598,
+       "valle": 151.2074
+      }
+     },
+     {
+      "nombre": "T3MT (50–300 kW)",
+      "tension": "MT",
+      "desde_kw": 50,
+      "hasta_kw": 300,
+      "fijo": 90804.15,
+      "potencia": [
+       [
+        "Potencia en pico",
+        19116.83
+       ],
+       [
+        "Potencia fuera de pico",
+        13194.21
+       ]
+      ],
+      "energia": {
+       "pico": 136.9393,
+       "resto": 134.1235,
+       "valle": 133.7844
+      }
+     },
+     {
+      "nombre": "T3MT (300+ kW)",
+      "tension": "MT",
+      "desde_kw": 300,
+      "hasta_kw": null,
+      "fijo": 90804.15,
+      "potencia": [
+       [
+        "Potencia en pico",
+        19116.83
+       ],
+       [
+        "Potencia fuera de pico",
+        13194.21
+       ]
+      ],
+      "energia": {
+       "pico": 151.3279,
+       "resto": 148.2045,
+       "valle": 147.8289
+      }
+     }
+    ]
+   },
    "simulador_ocr": null,
    "inyeccion": null,
    "normalizado": {
     "filas": [
      {
-      "seccion": "Transcripción por OCR — Tarifa T1G BC y AC",
-      "categoria": "",
-      "condicion": "",
+      "seccion": "Residencial (T1) — sin subsidio",
+      "categoria": "R1",
+      "condicion": "hasta 100 kWh/mes",
       "tension": null,
-      "concepto": "Tarifa T1GE",
-      "unidad": "",
+      "concepto": "Cargo fijo",
       "tramo": "",
-      "valor": 32903.43
+      "unidad": "$/mes",
+      "valor": 5852.09
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa T1G BC y AC",
-      "categoria": "",
-      "condicion": "",
+      "seccion": "Residencial (T1) — sin subsidio",
+      "categoria": "R1",
+      "condicion": "hasta 100 kWh/mes",
       "tension": null,
-      "concepto": "Tarifa 1AP",
-      "unidad": "",
-      "tramo": "",
-      "valor": 32903.43
+      "concepto": "Energía",
+      "tramo": "todo el consumo",
+      "unidad": "$/kWh",
+      "valor": 229.2413
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 2",
-      "categoria": "26488,21 19044,74. WWmes",
-      "condicion": "",
+      "seccion": "Residencial (T1) — sin subsidio",
+      "categoria": "R2",
+      "condicion": "más de 100 y hasta 200 kWh/mes",
       "tension": null,
-      "concepto": "rarita 3",
-      "unidad": "",
+      "concepto": "Cargo fijo",
       "tramo": "",
-      "valor": 80875.79
+      "unidad": "$/mes",
+      "valor": 8977.07
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 2",
-      "categoria": "16415,92 18225,02 WkWemes",
-      "condicion": "",
+      "seccion": "Residencial (T1) — sin subsidio",
+      "categoria": "R2",
+      "condicion": "más de 100 y hasta 200 kWh/mes",
       "tension": null,
-      "concepto": "aña",
-      "unidad": "",
-      "tramo": "",
-      "valor": 101089.86
+      "concepto": "Energía",
+      "tramo": "todo el consumo",
+      "unidad": "$/kWh",
+      "valor": 243.0037
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa T1G AC",
-      "categoria": "172,8727 168,9701 SKW-mes",
-      "condicion": "",
+      "seccion": "Residencial (T1) — sin subsidio",
+      "categoria": "R3",
+      "condicion": "más de 200 y hasta 400 kWh/mes",
       "tension": null,
-      "concepto": "Tarifa 3",
-      "unidad": "",
+      "concepto": "Cargo fijo",
       "tramo": "",
-      "valor": 366142.22
+      "unidad": "$/mes",
+      "valor": 12259.05
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa T1G AC",
-      "categoria": "Conexiones subterraneas",
-      "condicion": "",
+      "seccion": "Residencial (T1) — sin subsidio",
+      "categoria": "R3",
+      "condicion": "más de 200 y hasta 400 kWh/mes",
       "tension": null,
-      "concepto": "Tarifa T1G AC",
-      "unidad": "",
-      "tramo": "",
-      "valor": 162486.67
+      "concepto": "Energía",
+      "tramo": "todo el consumo",
+      "unidad": "$/kWh",
+      "valor": 255.2269
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa T1G AC",
-      "categoria": "Conexiones subterraneas",
-      "condicion": "",
+      "seccion": "Residencial (T1) — sin subsidio",
+      "categoria": "R4",
+      "condicion": "más de 400 y hasta 500 kWh/mes",
       "tension": null,
-      "concepto": "Tarifa 1AP",
-      "unidad": "",
+      "concepto": "Cargo fijo",
       "tramo": "",
-      "valor": 162486.67
+      "unidad": "$/mes",
+      "valor": 15227.62
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa 3",
-      "categoria": "Medianas y grandes demandas in situ",
-      "condicion": "",
+      "seccion": "Residencial (T1) — sin subsidio",
+      "categoria": "R4",
+      "condicion": "más de 400 y hasta 500 kWh/mes",
       "tension": null,
-      "concepto": "Medianas y grandes demandas en Laboratorio",
-      "unidad": "",
-      "tramo": "",
-      "valor": 50959.38
+      "concepto": "Energía",
+      "tramo": "todo el consumo",
+      "unidad": "$/kWh",
+      "valor": 263.2928
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa de inyección para Usuarios-Generadores",
-      "categoria": "TAR y TIRE: Residencial y residencial estacional",
-      "condicion": "",
+      "seccion": "Residencial (T1) — sin subsidio",
+      "categoria": "R5",
+      "condicion": "más de 500 y hasta 700 kWh/mes",
       "tension": null,
-      "concepto": "Precio variable por energía",
-      "unidad": "",
+      "concepto": "Cargo fijo",
       "tramo": "",
-      "valor": 127.0083
+      "unidad": "$/mes",
+      "valor": 24448.12
      },
      {
-      "seccion": "Transcripción por OCR — Tarifa de inyección para Usuarios-Generadores",
-      "categoria": "TAR y TIRE: Residencial y residencial estacional",
-      "condicion": "",
+      "seccion": "Residencial (T1) — sin subsidio",
+      "categoria": "R5",
+      "condicion": "más de 500 y hasta 700 kWh/mes",
       "tension": null,
-      "concepto": "Precio variable por energía (hasta 200 kwh/mes para beneficiarios del SEF",
-      "unidad": "",
-      "tramo": "",
-      "valor": 43.7275
+      "concepto": "Energía",
+      "tramo": "todo el consumo",
+      "unidad": "$/kWh",
+      "valor": 277.6572
      },
      {
-      "seccion": "Transcripción por OCR — T1G y T1GE: Servicio general y general estacional",
-      "categoria": "",
-      "condicion": "",
+      "seccion": "Residencial (T1) — sin subsidio",
+      "categoria": "R6",
+      "condicion": "más de 700 y hasta 1400 kWh/mes",
       "tension": null,
-      "concepto": "Precio variable por energía",
-      "unidad": "",
+      "concepto": "Cargo fijo",
       "tramo": "",
-      "valor": 157.3229
+      "unidad": "$/mes",
+      "valor": 39606.03
      },
      {
-      "seccion": "Transcripción por OCR — T2BT Suministros en baja tensión",
-      "categoria": "",
-      "condicion": "",
+      "seccion": "Residencial (T1) — sin subsidio",
+      "categoria": "R6",
+      "condicion": "más de 700 y hasta 1400 kWh/mes",
       "tension": null,
-      "concepto": "Precio variable por energía en pico",
-      "unidad": "",
-      "tramo": "",
-      "valor": 149.7464
+      "concepto": "Energía",
+      "tramo": "todo el consumo",
+      "unidad": "$/kWh",
+      "valor": 294.1319
      },
      {
-      "seccion": "Transcripción por OCR — T2BT Suministros en baja tensión",
-      "categoria": "",
-      "condicion": "",
+      "seccion": "Residencial (T1) — sin subsidio",
+      "categoria": "R7",
+      "condicion": "más de 1400 kWh/mes",
       "tension": null,
-      "concepto": "Precio variable por energía fuera de pico",
-      "unidad": "",
+      "concepto": "Cargo fijo",
       "tramo": "",
-      "valor": 144.9499
+      "unidad": "$/mes",
+      "valor": 48356.83
      },
      {
-      "seccion": "Transcripción por OCR — T2MT Suministros en media tensión",
-      "categoria": "peo verso por energía o pico",
-      "condicion": "",
+      "seccion": "Residencial (T1) — sin subsidio",
+      "categoria": "R7",
+      "condicion": "más de 1400 kWh/mes",
       "tension": null,
-      "concepto": "recio variable por energía fuera de pico",
-      "unidad": "",
-      "tramo": "",
-      "valor": 141.4146
+      "concepto": "Energía",
+      "tramo": "todo el consumo",
+      "unidad": "$/kWh",
+      "valor": 316.4873
      },
      {
-      "seccion": "Transcripción por OCR — T4R: Residencial",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Precio variable por energía N1",
-      "unidad": "",
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T2BT",
+      "condicion": "desde 10 hasta menos de 50 kW",
+      "tension": "BT",
+      "concepto": "Cargo fijo",
       "tramo": "",
-      "valor": 114.0413
+      "unidad": "$/mes",
+      "valor": 64261.0
      },
      {
-      "seccion": "Transcripción por OCR — T4R: Residencial",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Precio variable por energía N2 hasta 200 kwh/mes para beneficiarios del SEF",
-      "unidad": "",
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T2BT",
+      "condicion": "desde 10 hasta menos de 50 kW",
+      "tension": "BT",
+      "concepto": "Potencia en pico",
       "tramo": "",
-      "valor": 39.3282
+      "unidad": "$/kW-mes",
+      "valor": 18815.35
      },
      {
-      "seccion": "Transcripción por OCR — T4NR: No Residencial",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Precio variable por energía",
-      "unidad": "",
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T2BT",
+      "condicion": "desde 10 hasta menos de 50 kW",
+      "tension": "BT",
+      "concepto": "Potencia fuera de pico",
       "tramo": "",
-      "valor": 142.1165
+      "unidad": "$/kW-mes",
+      "valor": 13064.53
      },
      {
-      "seccion": "Transcripción por OCR — T1R: Residencial y residencial estacional",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Precio variable por energía N2",
-      "unidad": "",
-      "tramo": "",
-      "valor": 43.7275
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T2BT",
+      "condicion": "desde 10 hasta menos de 50 kW",
+      "tension": "BT",
+      "concepto": "Energía",
+      "tramo": "pico",
+      "unidad": "$/kWh",
+      "valor": 144.2101
      },
      {
-      "seccion": "Transcripción por OCR — T1G: Servicio general y servicio general estacional",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Precio variable por energía",
-      "unidad": "",
-      "tramo": "",
-      "valor": 43.5363
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T2BT",
+      "condicion": "desde 10 hasta menos de 50 kW",
+      "tension": "BT",
+      "concepto": "Energía",
+      "tramo": "fuera de pico",
+      "unidad": "$/kWh",
+      "valor": 143.4767
      },
      {
-      "seccion": "Transcripción por OCR — T2BT: Suministros en baja tensión",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Precio variable por energía en pico",
-      "unidad": "",
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T2MT",
+      "condicion": "desde 10 hasta menos de 50 kW",
+      "tension": "MT",
+      "concepto": "Cargo fijo",
       "tramo": "",
-      "valor": 41.089
+      "unidad": "$/mes",
+      "valor": 97366.92
      },
      {
-      "seccion": "Transcripción por OCR — T2BT: Suministros en baja tensión",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Precio variable por energía fuera de pico",
-      "unidad": "",
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T2MT",
+      "condicion": "desde 10 hasta menos de 50 kW",
+      "tension": "MT",
+      "concepto": "Potencia en pico",
       "tramo": "",
-      "valor": 40.1742
+      "unidad": "$/kW-mes",
+      "valor": 13050.27
      },
      {
-      "seccion": "Transcripción por OCR — T2MT: Suministros en media tensión",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Precio variable por energía en pico",
-      "unidad": "",
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T2MT",
+      "condicion": "desde 10 hasta menos de 50 kW",
+      "tension": "MT",
+      "concepto": "Potencia fuera de pico",
       "tramo": "",
-      "valor": 40.0868
+      "unidad": "$/kW-mes",
+      "valor": 10594.54
      },
      {
-      "seccion": "Transcripción por OCR — T2MT: Suministros en media tensión",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Precio variable por energía fuera de pico",
-      "unidad": "",
-      "tramo": "",
-      "valor": 39.1943
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T2MT",
+      "condicion": "desde 10 hasta menos de 50 kW",
+      "tension": "MT",
+      "concepto": "Energía",
+      "tramo": "pico",
+      "unidad": "$/kWh",
+      "valor": 141.0772
      },
      {
-      "seccion": "Transcripción por OCR — T3BT: Suministros en baja tensión",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Precio variable por energía en pico",
-      "unidad": "",
-      "tramo": "",
-      "valor": 41.089
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T2MT",
+      "condicion": "desde 10 hasta menos de 50 kW",
+      "tension": "MT",
+      "concepto": "Energía",
+      "tramo": "fuera de pico",
+      "unidad": "$/kWh",
+      "valor": 140.4272
      },
      {
-      "seccion": "Transcripción por OCR — T3BT: Suministros en baja tensión",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Precio variable por energía en resto",
-      "unidad": "",
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3BT (50–300 kW)",
+      "condicion": "desde 50 hasta menos de 300 kW",
+      "tension": "BT",
+      "concepto": "Cargo fijo",
       "tramo": "",
-      "valor": 40.204
+      "unidad": "$/mes",
+      "valor": 62328.6
      },
      {
-      "seccion": "Transcripción por OCR — T3MT: Suministros en media tensión",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Precio variable por energía en pico",
-      "unidad": "",
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3BT (50–300 kW)",
+      "condicion": "desde 50 hasta menos de 300 kW",
+      "tension": "BT",
+      "concepto": "Potencia en pico",
       "tramo": "",
-      "valor": 40.0868
+      "unidad": "$/kW-mes",
+      "valor": 26485.28
      },
      {
-      "seccion": "Transcripción por OCR — T3MT: Suministros en media tensión",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Precio variable por energía en resto",
-      "unidad": "",
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3BT (50–300 kW)",
+      "condicion": "desde 50 hasta menos de 300 kW",
+      "tension": "BT",
+      "concepto": "Potencia fuera de pico",
       "tramo": "",
-      "valor": 39.2234
+      "unidad": "$/kW-mes",
+      "valor": 16352.94
      },
      {
-      "seccion": "Transcripción por OCR — T3MT: Suministros en media tensión",
-      "categoria": "",
-      "condicion": "",
-      "tension": null,
-      "concepto": "Precio variable por energía en valle",
-      "unidad": "",
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3BT (50–300 kW)",
+      "condicion": "desde 50 hasta menos de 300 kW",
+      "tension": "BT",
+      "concepto": "Energía",
+      "tramo": "pico",
+      "unidad": "$/kWh",
+      "valor": 140.0631
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3BT (50–300 kW)",
+      "condicion": "desde 50 hasta menos de 300 kW",
+      "tension": "BT",
+      "concepto": "Energía",
+      "tramo": "resto",
+      "unidad": "$/kWh",
+      "valor": 137.1814
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3BT (50–300 kW)",
+      "condicion": "desde 50 hasta menos de 300 kW",
+      "tension": "BT",
+      "concepto": "Energía",
+      "tramo": "valle",
+      "unidad": "$/kWh",
+      "valor": 136.8452
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3BT (300+ kW)",
+      "condicion": "desde 300 kW",
+      "tension": "BT",
+      "concepto": "Cargo fijo",
       "tramo": "",
-      "valor": 39.0586
+      "unidad": "$/mes",
+      "valor": 62328.6
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3BT (300+ kW)",
+      "condicion": "desde 300 kW",
+      "tension": "BT",
+      "concepto": "Potencia en pico",
+      "tramo": "",
+      "unidad": "$/kW-mes",
+      "valor": 26485.28
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3BT (300+ kW)",
+      "condicion": "desde 300 kW",
+      "tension": "BT",
+      "concepto": "Potencia fuera de pico",
+      "tramo": "",
+      "unidad": "$/kW-mes",
+      "valor": 16352.94
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3BT (300+ kW)",
+      "condicion": "desde 300 kW",
+      "tension": "BT",
+      "concepto": "Energía",
+      "tramo": "pico",
+      "unidad": "$/kWh",
+      "valor": 154.8125
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3BT (300+ kW)",
+      "condicion": "desde 300 kW",
+      "tension": "BT",
+      "concepto": "Energía",
+      "tramo": "resto",
+      "unidad": "$/kWh",
+      "valor": 151.598
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3BT (300+ kW)",
+      "condicion": "desde 300 kW",
+      "tension": "BT",
+      "concepto": "Energía",
+      "tramo": "valle",
+      "unidad": "$/kWh",
+      "valor": 151.2074
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3MT (50–300 kW)",
+      "condicion": "desde 50 hasta menos de 300 kW",
+      "tension": "MT",
+      "concepto": "Cargo fijo",
+      "tramo": "",
+      "unidad": "$/mes",
+      "valor": 90804.15
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3MT (50–300 kW)",
+      "condicion": "desde 50 hasta menos de 300 kW",
+      "tension": "MT",
+      "concepto": "Potencia en pico",
+      "tramo": "",
+      "unidad": "$/kW-mes",
+      "valor": 19116.83
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3MT (50–300 kW)",
+      "condicion": "desde 50 hasta menos de 300 kW",
+      "tension": "MT",
+      "concepto": "Potencia fuera de pico",
+      "tramo": "",
+      "unidad": "$/kW-mes",
+      "valor": 13194.21
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3MT (50–300 kW)",
+      "condicion": "desde 50 hasta menos de 300 kW",
+      "tension": "MT",
+      "concepto": "Energía",
+      "tramo": "pico",
+      "unidad": "$/kWh",
+      "valor": 136.9393
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3MT (50–300 kW)",
+      "condicion": "desde 50 hasta menos de 300 kW",
+      "tension": "MT",
+      "concepto": "Energía",
+      "tramo": "resto",
+      "unidad": "$/kWh",
+      "valor": 134.1235
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3MT (50–300 kW)",
+      "condicion": "desde 50 hasta menos de 300 kW",
+      "tension": "MT",
+      "concepto": "Energía",
+      "tramo": "valle",
+      "unidad": "$/kWh",
+      "valor": 133.7844
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3MT (300+ kW)",
+      "condicion": "desde 300 kW",
+      "tension": "MT",
+      "concepto": "Cargo fijo",
+      "tramo": "",
+      "unidad": "$/mes",
+      "valor": 90804.15
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3MT (300+ kW)",
+      "condicion": "desde 300 kW",
+      "tension": "MT",
+      "concepto": "Potencia en pico",
+      "tramo": "",
+      "unidad": "$/kW-mes",
+      "valor": 19116.83
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3MT (300+ kW)",
+      "condicion": "desde 300 kW",
+      "tension": "MT",
+      "concepto": "Potencia fuera de pico",
+      "tramo": "",
+      "unidad": "$/kW-mes",
+      "valor": 13194.21
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3MT (300+ kW)",
+      "condicion": "desde 300 kW",
+      "tension": "MT",
+      "concepto": "Energía",
+      "tramo": "pico",
+      "unidad": "$/kWh",
+      "valor": 151.3279
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3MT (300+ kW)",
+      "condicion": "desde 300 kW",
+      "tension": "MT",
+      "concepto": "Energía",
+      "tramo": "resto",
+      "unidad": "$/kWh",
+      "valor": 148.2045
+     },
+     {
+      "seccion": "Medianas y grandes demandas (T2 y T3)",
+      "categoria": "T3MT (300+ kW)",
+      "condicion": "desde 300 kW",
+      "tension": "MT",
+      "concepto": "Energía",
+      "tramo": "valle",
+      "unidad": "$/kWh",
+      "valor": 147.8289
      }
     ],
     "notas": [
-     "Transcripción por OCR: solo se muestran los montos que leyeron igual los dos motores de OCR y cuya columna es segura. Los conceptos sin un monto seguro figuran solo en el cuadro original completo. Los nombres de conceptos salen del OCR y pueden tener errores de tipeo. Ante cualquier duda, vale el documento original."
+     "Residencial (T1) — sin subsidio: T1R residencial",
+     "Medianas y grandes demandas (T2 y T3): Usuarios finales; límites de potencia según el cuadro OCEBA"
     ]
    },
-   "desactualizado": false
+   "desactualizado": true
   },
   {
    "id": "edea",
@@ -4366,11 +4442,11 @@
     }
    ],
    "intentos": [
-    "primary: OK https://www.edeaweb.com.ar/wp-content/uploads/2026/09/Edea_CuadroTarifario_Septiembre-1.pdf (2026-09, 7 tablas)",
+    "primary: LookupError: sin enlaces candidatos en https://www.edeaweb.com.ar/cuadro-tarifario/",
     "extra: OK https://web.archive.org/web/20260905143323id_/https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202609/IF-2026-27778457-GDEBA-GMOCEBA.pdf (2026-09, 4 tablas)",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "https://www.edeaweb.com.ar/cuadro-tarifario/",
@@ -4400,24 +4476,6 @@
    "ocr": false,
    "parser": "oceba",
    "periodo_documento": "2026-09",
-   "candidatos": [
-    {
-     "url": "https://www.edeaweb.com.ar/wp-content/uploads/2026/09/Edea_CuadroTarifario_Septiembre-1.pdf",
-     "titulo": "Cuadro Tarifario",
-     "origen": "Distribuidora",
-     "periodo": "2026-09",
-     "valores": true,
-     "usado": false
-    },
-    {
-     "url": "https://web.archive.org/web/20260905143323id_/https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202609/IF-2026-27778457-GDEBA-GMOCEBA.pdf",
-     "titulo": "Cuadro tarifario EDEA S.A. (OCEBA), consumos desde el 1 de Septiembre de 2026 — copia archivada",
-     "origen": "Ente regulador (OCEBA)",
-     "periodo": "2026-09",
-     "valores": true,
-     "usado": true
-    }
-   ],
    "archivo_nacional": {
     "url": null,
     "pagina": "https://www.argentina.gob.ar/economia/energia/energia-electrica/estadisticas/cuadros-tarifarios-edea",
@@ -7938,15 +7996,13 @@
     }
    ],
    "intentos": [
-    "parser: ModuleNotFoundError: No module named 'pdfplumber'",
-    "primary: OK https://www.edelap.com.ar/wp-content/uploads/2026/09/EDELAP-Cuadro-tarifario-Septiembre.pdf (2026-09, 1 tablas)",
-    "parser: ModuleNotFoundError: No module named 'pdfplumber'",
-    "known: OK https://www.edelap.com.ar/wp-content/uploads/2026/03/EDELAP-CT-102-2026.pdf (2026-03, 1 tablas)",
+    "primary: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "known: ValueError: el enlace devolvió una página HTML en vez del documento",
     "parser: ValueError: no se encontró la sección /^\\s*T1R - RESIDENCIAL\\s*$/",
     "extra: OK https://web.archive.org/web/20260905143945id_/https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202609/IF-2026-27777428-GDEBA-GMOCEBA.pdf (2026-09, 5 tablas)",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "https://www.edelap.com.ar/cuadro-tarifario/",
@@ -7960,32 +8016,6 @@
    "ocr": true,
    "parser": "oceba",
    "periodo_documento": "2026-09",
-   "candidatos": [
-    {
-     "url": "https://www.edelap.com.ar/wp-content/uploads/2026/09/EDELAP-Cuadro-tarifario-Septiembre.pdf",
-     "titulo": "EDELAP-Cuadro-tarifario-Septiembre.pdf",
-     "origen": "Distribuidora",
-     "periodo": "2026-09",
-     "valores": true,
-     "usado": false
-    },
-    {
-     "url": "https://www.edelap.com.ar/wp-content/uploads/2026/03/EDELAP-CT-102-2026.pdf",
-     "titulo": "EDELAP-CT-102-2026.pdf",
-     "origen": "Distribuidora",
-     "periodo": "2026-03",
-     "valores": true,
-     "usado": false
-    },
-    {
-     "url": "https://web.archive.org/web/20260905143945id_/https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202609/IF-2026-27777428-GDEBA-GMOCEBA.pdf",
-     "titulo": "Cuadro tarifario EDELAP S.A. (OCEBA), consumos desde el 1 de Septiembre de 2026 — copia archivada",
-     "origen": "Ente regulador (OCEBA)",
-     "periodo": "2026-09",
-     "valores": true,
-     "usado": true
-    }
-   ],
    "archivo_nacional": {
     "url": null,
     "pagina": "https://www.argentina.gob.ar/economia/energia/energia-electrica/estadisticas/cuadros-tarifarios-edelap",
@@ -11918,10 +11948,10 @@
    ],
    "intentos": [
     "primary: OK https://web.archive.org/web/20260905150353id_/https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202609/IF-2026-27778714-GDEBA-GMOCEBA.pdf (2026-09, 4 tablas)",
-    "extra: OK https://www.edensa.com.ar/wp-content/uploads/2026/09/EDEN-Cuadro-Tarifario-Septiembre.pdf (2026-09, 5 tablas)",
+    "extra: LookupError: sin enlaces candidatos en https://www.edensa.com.ar/cuadro-tarifario/",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "https://www.edensa.com.ar/cuadro-tarifario/",
@@ -11951,24 +11981,6 @@
    "ocr": false,
    "parser": "oceba",
    "periodo_documento": "2026-09",
-   "candidatos": [
-    {
-     "url": "https://web.archive.org/web/20260905150353id_/https://www.oceba.gba.gov.ar/nueva_web/adjuntos/ct202609/IF-2026-27778714-GDEBA-GMOCEBA.pdf",
-     "titulo": "Cuadro tarifario EDEN S.A. (OCEBA), consumos desde el 1 de Septiembre de 2026 — copia archivada",
-     "origen": "Ente regulador / organismo provincial",
-     "periodo": "2026-09",
-     "valores": true,
-     "usado": true
-    },
-    {
-     "url": "https://www.edensa.com.ar/wp-content/uploads/2026/09/EDEN-Cuadro-Tarifario-Septiembre.pdf",
-     "titulo": "Cuadro tarifario",
-     "origen": "Distribuidora",
-     "periodo": "2026-09",
-     "valores": true,
-     "usado": false
-    }
-   ],
    "archivo_nacional": {
     "url": null,
     "pagina": "https://www.argentina.gob.ar/economia/energia/energia-electrica/estadisticas/cuadros-tarifarios-eden",
@@ -12844,7 +12856,7 @@
     "known: OK https://www.ecsapem.com.ar/uploads/Cuadro_Tarifario_Octubre_2026_NO_SUBSIDIADO_Res_DP_341_26_6645b45857.pdf (2026-10, 1 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "https://www.ecsapem.com.ar/organization/rates"
@@ -15573,7 +15585,7 @@
     "primary: OK https://www.secheep.gob.ar/downloads/paginas/cuadros-tarifarios/Anexo-I-y-II-Cuadro-Tarifario-de-aplicacion-y-sin-subsidio-Diciembre-2026.pdf (2026-12, 9 tablas)",
     "se: ningún archivo descargable (9 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "https://www.secheep.gob.ar/cuadros-tarifarios.html"
@@ -15999,7 +16011,7 @@
    "intentos": [
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [],
     "nota": "La tabla de fuentes de referencia lista a DGSP como observación, sin links oficiales."
@@ -17406,10 +17418,10 @@
     }
    ],
    "intentos": [
-    "primary: LookupError: sin enlaces candidatos en https://www.epec.com.ar/cuadro-tarifario",
-    "known: OK https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-02102026-aplicacion-011026.pdf (2026-10, 1 tablas)",
-    "extra: OK https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-01122026-aplicacion-011226.pdf (2026-12, 1 tablas)",
-    "extra: OK https://www.epec.com.ar/docs/cuadro-tarifario/cuadro-tarifario-publicado-30102026-aplicacion-011126.pdf (2026-11, 1 tablas)",
+    "primary: ConnectTimeout: HTTPSConnectionPool(host='www.epec.com.ar', port=443): Max retries exceeded with url: /cuadro-tarifario (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.epec.com.ar', port=443) at 0x7fb52cad6",
+    "known: ConnectTimeout: HTTPSConnectionPool(host='www.epec.com.ar', port=443): Max retries exceeded with url: /docs/cuadro-tarifario/cuadro-tarifario-publicado-02102026-aplicacion-011026.pdf (Caused by ConnectTimeoutError(<H",
+    "extra: LookupError: EPEC: no se encontró el PDF del cuadro para este mes ni el siguiente",
+    "extra: ConnectTimeout: HTTPSConnectionPool(host='www.epec.com.ar', port=443): Max retries exceeded with url: /docs/cuadro-tarifario/cuadro-tarifario-publicado-30102026-aplicacion-011126.pdf (Caused by ConnectTimeoutError(<H",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
    "verificado": "2026-12-19T14:53:29+00:00",
@@ -17664,7 +17676,9 @@
      "Residencial (T1) — sin subsidio: Tarifa Nº 1 residencial sin SEF, acápites a), b), c), e), f) y h); energía mínima facturada 20 kWh/mes"
     ]
    },
-   "desactualizado": false
+   "desactualizado": false,
+   "ultimo_intento": "2026-12-20T15:04:54+00:00",
+   "ultimo_intento_fallido": true
   },
   {
    "id": "dpec",
@@ -19461,7 +19475,7 @@
     "extra: OK https://www.dpec.com.ar/es/articulo/1500/descarga/325/Anexo-BO-29589-13-11-2026---Dpec-EPREpdfpdf (2026-11, 0 tablas)",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "https://www.dpec.com.ar/1500/Cuadro-Tarifario"
@@ -20142,7 +20156,7 @@
     "primary: OK https://epre.gov.ar/web/wp-content/uploads/2026/12/resolucion-epre-205-26-anexo1.xlsx (2027-01, 4 tablas)",
     "se: ningún archivo descargable (4 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [],
     "nota": "El SharePoint de ENERSA no permite descargar el PDF sin iniciar sesión; el EPRE publica la misma resolución."
@@ -20366,7 +20380,7 @@
     "nota": "No se localizó un sitio web propio del EROSP.",
     "fuente": "https://www.argentina.gob.ar/energia/entes-reguladores-provinciales-de-energia-electrica-y-gas-natural"
    },
-   "ultimo_intento": "2026-12-19T14:53:29+00:00",
+   "ultimo_intento": "2026-12-20T15:04:54+00:00",
    "ultimo_intento_fallido": true,
    "inyeccion": null
   },
@@ -20759,7 +20773,7 @@
     "primary: OK https://www.ejesa.com.ar/info/pwa/blog/GetFile?fileId=UkgRLDps50w= (2026-11, 4 tablas)",
     "se: ningún archivo descargable (3 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "https://www.ejesa.com.ar/info/pwa/institucional/costos-del-servicio"
@@ -22071,7 +22085,7 @@
     }
    ],
    "intentos": [
-    "known: OK https://ejsedsa.com.ar/wp-content/uploads/2026/06/CT-EJSEDSA-WEB-_-Res-198-2026-_-Mayo-a-Octubre-2026.pdf (2026-10, 1 tablas)",
+    "known: ValueError: el enlace devolvió una página HTML en vez del documento",
     "se: ningún archivo descargable (2 enlaces con error)"
    ],
    "verificado": "2026-12-19T14:53:29+00:00",
@@ -22122,7 +22136,9 @@
    "simulador_ocr": null,
    "inyeccion": null,
    "normalizado": null,
-   "desactualizado": false
+   "desactualizado": false,
+   "ultimo_intento": "2026-12-20T15:04:54+00:00",
+   "ultimo_intento_fallido": true
   },
   {
    "id": "ape",
@@ -26011,7 +26027,7 @@
     "extra: OK docs/entregados/ape-res-42-26-usuarios-finales.pdf (2026-10, 16 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "docs/entregados/ape-res-41-26-cooperativas.pdf",
@@ -30759,7 +30775,7 @@
     "extra: OK https://www.edelar.com.ar/documentos/cuadro-tarifario.pdf (2026-11, 13 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "https://www.edelar.com.ar/clientes/pequenas-demandas",
@@ -31322,7 +31338,7 @@
     "primary: OK https://epremendoza.gob.ar/2019/informesT/cuadrosT-Vigentes/CT%20Res%20248-2026.pdf (2026-12, 2 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "pago_mensual": {
     "texto": "La factura presenta dos vencimientos, cada uno correspondiente a la mitad del monto total.",
     "url": "https://www.edemsa.com/informacion-comercial/"
@@ -32324,10 +32340,10 @@
    ],
    "intentos": [
     "primary: OK https://epremendoza.gob.ar/2019/informesT/cuadrosT-Vigentes/CT%20Res%20248-2026.pdf (2026-12, 2 tablas)",
-    "extra: OK https://www.edeste.com.ar/assets/pdf/cuadro-tarifario/CT-Vigente.pdf (2026-08, 2 tablas)",
+    "extra: ValueError: el enlace devolvió una página HTML en vez del documento",
     "se: ningún archivo descargable (3 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "pago_mensual": {
     "texto": "La factura se encuentra desdoblada con 2 vencimientos, cada uno corresponde a una mitad del monto total.",
     "url": "https://www.edeste.com.ar/preguntasfrecuentes.html"
@@ -32360,24 +32376,6 @@
    "escaneado": false,
    "ocr": false,
    "periodo_documento": "2026-12",
-   "candidatos": [
-    {
-     "url": "https://epremendoza.gob.ar/2019/informesT/cuadrosT-Vigentes/CT%20Res%20248-2026.pdf",
-     "titulo": "CUADROS TARIFARIOS. Vigencia 01 Diciembre 2026",
-     "origen": "Ente regulador / organismo provincial",
-     "periodo": "2026-12",
-     "valores": true,
-     "usado": true
-    },
-    {
-     "url": "https://www.edeste.com.ar/assets/pdf/cuadro-tarifario/CT-Vigente.pdf",
-     "titulo": "Cuadro tarifario vigente (EDESTE)",
-     "origen": "Distribuidora",
-     "periodo": "2026-08",
-     "valores": true,
-     "usado": false
-    }
-   ],
    "archivo_nacional": {
     "url": null,
     "pagina": "https://www.argentina.gob.ar/economia/energia/energia-electrica/estadisticas/cuadros-tarifarios-edeste",
@@ -33319,8 +33317,8 @@
     }
    ],
    "intentos": [
-    "primary: OK https://www.boletindigital.misiones.gov.ar/boletines/16681.pdf (2026-08, 1 tablas)",
-    "se: ningún archivo descargable (1 enlaces con error)"
+    "primary: ConnectTimeout: HTTPSConnectionPool(host='energia.misiones.gob.ar', port=443): Max retries exceeded with url: /cuadro-tarifario/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='energia.misiones.gob.ar', port=44",
+    "se: ReadTimeout: HTTPSConnectionPool(host='www.argentina.gob.ar', port=443): Read timed out. (read timeout=40)"
    ],
    "verificado": "2026-12-19T14:53:29+00:00",
    "oficiales": {
@@ -33822,7 +33820,9 @@
      "Residencial (T1) — sin subsidio: Categoría 1 Residencial, Cuadro N° 654 (sin subsidio)"
     ]
    },
-   "desactualizado": true
+   "desactualizado": true,
+   "ultimo_intento": "2026-12-20T15:04:54+00:00",
+   "ultimo_intento_fallido": true
   },
   {
    "id": "epen",
@@ -34688,7 +34688,7 @@
     "primary: OK https://www.epen.gov.ar/wp-content/uploads/2026/11/CT-consumos-09-2026.pdf (2026-09, 6 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "https://www.epen.gov.ar/index.php/cuadros-tarifarios/"
@@ -35589,8 +35589,8 @@
     }
    ],
    "intentos": [
-    "primary: OK https://www.edersa.com.ar/wp-content/uploads/2026/12/Cuadro-Tarifario-EdERSA-DICIEMBRE-2026.pdf (2026-12, 1 tablas)",
-    "se: ningún archivo descargable (4 enlaces con error)"
+    "primary: LookupError: sin enlaces candidatos en https://www.edersa.com.ar/usuarios/cuadro-tarifario/",
+    "se: ReadTimeout: HTTPSConnectionPool(host='www.argentina.gob.ar', port=443): Read timed out. (read timeout=40)"
    ],
    "verificado": "2026-12-19T14:53:29+00:00",
    "oficiales": {
@@ -35746,7 +35746,9 @@
      "Residencial (T1) — sin subsidio: el cuadro factura por bimestre; los límites de consumo son por bimestre."
     ]
    },
-   "desactualizado": false
+   "desactualizado": false,
+   "ultimo_intento": "2026-12-20T15:04:54+00:00",
+   "ultimo_intento_fallido": true
   },
   {
    "id": "edesa",
@@ -35973,8 +35975,8 @@
     }
    ],
    "intentos": [
-    "primary: OK https://www.edesa.com.ar/wp-content/uploads/2026/11/Cuadro_Tarifario_Noviembre_2026_EDESA.pdf (2026-11, 4 tablas)",
-    "extra: OK https://www.edesa.com.ar/wp-content/uploads/2026/10/Resol-Ente-1770-26-CT-EDESA-Octubre-2026.pdf (2026-10, 4 tablas)",
+    "primary: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "extra: LookupError: sin enlaces candidatos en https://www.edesa.com.ar/informacion-regulatoria/",
     "extra: LookupError: sin enlaces candidatos en https://ente.gob.ar/cuadros-tarifarios/",
     "se: ningún archivo descargable (5 enlaces con error)"
    ],
@@ -36234,7 +36236,9 @@
      "Residencial (T1) — sin subsidio: T1R, categoría según consumo mensual (cargo fijo y variable de la categoría)"
     ]
    },
-   "desactualizado": false
+   "desactualizado": false,
+   "ultimo_intento": "2026-12-20T15:04:54+00:00",
+   "ultimo_intento_fallido": true
   },
   {
    "id": "esj",
@@ -36661,7 +36665,7 @@
     }
    ],
    "intentos": [
-    "primary: OK https://www.naturgysj.com.ar/wp-content/uploads/2026/11/CT-01-11-2026-al-22-01-2027-ESJ.pdf (2026-11, 3 tablas)",
+    "primary: LookupError: sin enlaces candidatos en https://www.naturgysj.com.ar/hogar/cuadro-tarifario/",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
    "verificado": "2026-12-19T14:53:29+00:00",
@@ -37354,7 +37358,9 @@
      "Medianas y grandes demandas (T2 y T3): T2 SMP/CMP y T3 en BT y AT; T3 en media tensión queda afuera porque el cuadro no explica las variantes 'R' y 'B'"
     ]
    },
-   "desactualizado": false
+   "desactualizado": false,
+   "ultimo_intento": "2026-12-20T15:04:54+00:00",
+   "ultimo_intento_fallido": true
   },
   {
    "id": "edesal",
@@ -37917,7 +37923,7 @@
     "extra: OK docs/entregados/edesal-cuadro-tarifario-2026-09.pdf (2026-09, 3 tablas)",
     "se: ningún archivo descargable (9 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "https://oficinavirtualedesal.com.ar/ove/upload/CuadroTarifario.pdf"
@@ -39083,7 +39089,7 @@
     "extra: OK docs/entregados/spse-cuadro-tarifario-web-2026-11-04.pdf (2026-09, 5 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "https://spse.ar/atencion-cliente#cuadroTarifario"
@@ -39513,7 +39519,7 @@
     "primary: OK https://epe.santafe.gov.ar/institucional-api/download/906e6a53-e5c7-4255-a7bd-670de467372d (2026-12, 5 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [],
     "nota": "En las páginas de EPE hay que ir a Tarifas y después a Cuadro Tarifario (usuarios y grandes usuarios) o a Transparencia y después a Comparativas Tarifarias."
@@ -40757,9 +40763,8 @@
    ],
    "intentos": [
     "primary: ValueError: el enlace devolvió una página HTML en vez del documento",
-    "extra: OK http://enrese.com.ar/cuadrostarifarios/2026102Expte0531122026CTEperiodoNoviembre2026.pdf (2026-11, 7 tablas)",
-    "se: ningún archivo descargable (9 enlaces con error)",
-    "se mantiene el documento publicado (2026-11, texto extraíble): la fuente nueva es del mismo período y solo se lee por OCR"
+    "extra: LookupError: sin enlaces candidatos en http://enrese.com.ar/Cuadrotarifario.html",
+    "se: ningún archivo descargable (9 enlaces con error)"
    ],
    "verificado": "2026-12-01T11:14:33+00:00",
    "oficiales": {
@@ -41506,7 +41511,7 @@
     ]
    },
    "desactualizado": false,
-   "ultimo_intento": "2026-12-19T14:53:29+00:00",
+   "ultimo_intento": "2026-12-20T15:04:54+00:00",
    "ultimo_intento_fallido": true
   },
   {
@@ -42465,7 +42470,7 @@
     "extra: OK https://drive.usercontent.google.com/download?id=1BsRmjbJiGuBky0H5a1-vjgWG8S95g8YW&export=download&confirm=t (2026-10, 14 tablas)",
     "se: ningún archivo descargable (1 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "https://www.dpe.com.ar/usuarios/cuadro_tarifario/",
@@ -44116,7 +44121,7 @@
     "primary: OK https://www.edetsa.com/info/pwa/blog/GetFile?fileId=gUDk5szwrI0= (sin fecha, 42 tablas)",
     "se: ningún archivo descargable (8 enlaces con error)"
    ],
-   "verificado": "2026-12-19T14:53:29+00:00",
+   "verificado": "2026-12-20T15:04:54+00:00",
    "oficiales": {
     "links": [
      "https://www.edetsa.com/info/pwa/institucional/costos-del-servicio",
