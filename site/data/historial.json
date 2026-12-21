@@ -59646,5 +59646,219 @@
     ]
    }
   ]
+ },
+ {
+  "id": "edesa",
+  "detectado": "2026-12-21T18:39:40+00:00",
+  "sha256": "d032df86c910bd92f8a962b15fa9358241d3d5f00200d281e87a81339af34ec1",
+  "url": "https://www.edesa.com.ar/wp-content/uploads/2026/12/Cuadro_Tarifario_Diciembre_2026_EDESA.pdf",
+  "titulo": "Cuadro_Tarifario_Diciembre_2026_EDESA.pdf",
+  "vigencia": "Resolución ENRESP N° 2224/26",
+  "tablas": [
+   {
+    "titulo": "T1 - Pequeñas demandas residenciales",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "T1R1 [ 0 <= E <= 192]",
+      "unidad": null,
+      "valores": [
+       6107.95,
+       303.9628
+      ],
+      "columnas": [
+       "Cargo fijo ($/Mes)",
+       "Cargo variable ($/KWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "T1R2 (192 < E <= 500KWh/mes)",
+      "unidad": null,
+      "valores": [
+       11012.68,
+       318.1846
+      ],
+      "columnas": [
+       "Cargo fijo ($/Mes)",
+       "Cargo variable ($/KWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "T1R2 (500 < E <= 700KWh/mes)",
+      "unidad": null,
+      "valores": [
+       14752.17,
+       322.5987
+      ],
+      "columnas": [
+       "Cargo fijo ($/Mes)",
+       "Cargo variable ($/KWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "T1R2 (700 < E <= 1400KWh/mes)",
+      "unidad": null,
+      "valores": [
+       21658.33,
+       322.2539
+      ],
+      "columnas": [
+       "Cargo fijo ($/Mes)",
+       "Cargo variable ($/KWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "T1R2 ( E > 1400KWh/mes)",
+      "unidad": null,
+      "valores": [
+       31439.2,
+       323.2072
+      ],
+      "columnas": [
+       "Cargo fijo ($/Mes)",
+       "Cargo variable ($/KWh)"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "T1 - Residenciales electrodependientes",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "T1R1 [ 0 <= E <= 192]",
+      "unidad": null,
+      "valores": [
+       5399.87,
+       104.757
+      ],
+      "columnas": [
+       "Cargo fijo ($/Mes)",
+       "Cargo variable ($/KWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "T1R2 [192 < E <= 500KWh/mes]",
+      "unidad": null,
+      "valores": [
+       10163.95,
+       112.5051
+      ],
+      "columnas": [
+       "Cargo fijo ($/Mes)",
+       "Cargo variable ($/KWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "T1R2 [500 < E <= 700KWh/mes]",
+      "unidad": null,
+      "valores": [
+       13940.94,
+       121.6862
+      ],
+      "columnas": [
+       "Cargo fijo ($/Mes)",
+       "Cargo variable ($/KWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "T1R2 [700 < E <= 1400KWh/mes]",
+      "unidad": null,
+      "valores": [
+       18584.24,
+       123.7239
+      ],
+      "columnas": [
+       "Cargo fijo ($/Mes)",
+       "Cargo variable ($/KWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "T1R2 [E > 1400KWh/mes]",
+      "unidad": null,
+      "valores": [
+       28549.55,
+       131.035
+      ],
+      "columnas": [
+       "Cargo fijo ($/Mes)",
+       "Cargo variable ($/KWh)"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "T1 - Pequeñas demandas no residenciales",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "T1G1 (0 <= E <= 205 KWh/mes)",
+      "unidad": null,
+      "valores": [
+       6330.49,
+       317.0497
+      ],
+      "columnas": [
+       "Cargo fijo ($/Mes)",
+       "Cargo variable ($/KWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "T1G2 (205 < E < 2000 KWh/mes)",
+      "unidad": null,
+      "valores": [
+       17868.76,
+       361.634
+      ],
+      "columnas": [
+       "Cargo fijo ($/Mes)",
+       "Cargo variable ($/KWh)"
+      ]
+     },
+     {
+      "grupo": null,
+      "concepto": "T1G2 (E >= 2000KWh/mes)",
+      "unidad": null,
+      "valores": [
+       55313.55,
+       325.5607
+      ],
+      "columnas": [
+       "Cargo fijo ($/Mes)",
+       "Cargo variable ($/KWh)"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Tarifa 2 - Demandas > 10 < 50 kW",
+    "filas": [
+     {
+      "grupo": null,
+      "concepto": "BT - MD",
+      "unidad": null,
+      "valores": [
+       20394.21,
+       28663.37,
+       258.1436
+      ],
+      "columnas": [
+       "Cargo por máxima capacidad de suministro contratada ($/KW-mes)",
+       "Cargo fijo ($/Mes)",
+       "Cargo variable ($/KWh)"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]
